@@ -1,0 +1,1401 @@
+[2026-12-21 14:55:47] ### connection error: SocketAPIError: Error connecting to [AddrInfo(family=<AddressFamily.AF_INET: 2>, type=<SocketKind.SOCK_STREAM: 1>, proto=6, sockaddr=IPv4Sockaddr(address='<IP>', port=6053))]: [WinError 121] The semaphore timeout period has expired; retrying in 5 s
+[2026-12-21 14:56:13] ### connection error: SocketAPIError: Error connecting to [AddrInfo(family=<AddressFamily.AF_INET: 2>, type=<SocketKind.SOCK_STREAM: 1>, proto=6, sockaddr=IPv4Sockaddr(address='<IP>', port=6053))]: [WinError 121] The semaphore timeout period has expired; retrying in 5 s
+[2026-12-21 14:56:39] ### connection error: SocketAPIError: Error connecting to [AddrInfo(family=<AddressFamily.AF_INET: 2>, type=<SocketKind.SOCK_STREAM: 1>, proto=6, sockaddr=IPv4Sockaddr(address='<IP>', port=6053))]: [WinError 121] The semaphore timeout period has expired; retrying in 5 s
+[2026-12-21 14:57:05] ### connection error: SocketAPIError: Error connecting to [AddrInfo(family=<AddressFamily.AF_INET: 2>, type=<SocketKind.SOCK_STREAM: 1>, proto=6, sockaddr=IPv4Sockaddr(address='<IP>', port=6053))]: [WinError 121] The semaphore timeout period has expired; retrying in 5 s
+[2026-12-21 14:57:31] ### connection error: SocketAPIError: Error connecting to [AddrInfo(family=<AddressFamily.AF_INET: 2>, type=<SocketKind.SOCK_STREAM: 1>, proto=6, sockaddr=IPv4Sockaddr(address='<IP>', port=6053))]: [WinError 121] The semaphore timeout period has expired; retrying in 5 s
+[2026-12-21 14:57:57] ### connection error: SocketAPIError: Error connecting to [AddrInfo(family=<AddressFamily.AF_INET: 2>, type=<SocketKind.SOCK_STREAM: 1>, proto=6, sockaddr=IPv4Sockaddr(address='<IP>', port=6053))]: [WinError 121] The semaphore timeout period has expired; retrying in 5 s
+[2026-12-21 14:58:24] ### connection error: SocketAPIError: Error connecting to [AddrInfo(family=<AddressFamily.AF_INET: 2>, type=<SocketKind.SOCK_STREAM: 1>, proto=6, sockaddr=IPv4Sockaddr(address='<IP>', port=6053))]: [WinError 121] The semaphore timeout period has expired; retrying in 5 s
+[2026-12-21 14:58:30] ### connected to quietcool-lora-v3 (ESPHome 2026.12.2, compiled 2026-12-21 14:51:03 -0700)
+[2026-12-21 14:58:30] [I][app:167]: ESPHome version 2026.12.2 compiled on 2026-12-21 14:51:03 -0700
+[2026-12-21 14:58:30] [I][app:174]: ESP32 Chip: ESP32-S3 rev0.2, 2 core(s)
+[2026-12-21 14:58:30] [W][app:192]: Set flash_chip: generic under esp32 > framework > advanced to save IRAM
+[2026-12-21 14:58:30] [C][logger:410]: Logger:
+  Max Level: DEBUG
+  Initial Level: DEBUG
+[2026-12-21 14:58:30] [C][logger:417]:   Log Baud Rate: 115200
+  Hardware UART: USB_SERIAL_JTAG
+[2026-12-21 14:58:30] [C][logger:426]:   Task Log Buffer Size: 768 bytes
+[2026-12-21 14:58:30] [C][i2c:174]: I2C Bus:
+[2026-12-21 14:58:30] [C][i2c:175]:   SDA Pin: GPIO17
+  SCL Pin: GPIO18
+  Frequency: 400000 Hz
+[2026-12-21 14:58:30] [C][i2c:191]:   Recovery: bus successfully recovered
+[2026-12-21 14:58:30] [C][i2c:040]: Results from bus scan:
+[2026-12-21 14:58:30] [C][i2c:049]: Found device at address 0x3C
+[2026-12-21 14:58:30] [C][spi:066]: SPI bus:
+[2026-12-21 14:58:30] [C][spi:184]:   CLK Pin: GPIO9
+[2026-12-21 14:58:30] [C][spi:184]:   SDI Pin: GPIO11
+[2026-12-21 14:58:30] [C][spi:184]:   SDO Pin: GPIO10
+[2026-12-21 14:58:30] [C][spi:077]:   Using HW SPI: SPI2_HOST
+[2026-12-21 14:58:30] [C][switch.gpio:107]: GPIO Switch 'vext_power'
+  Restore Mode: always ON
+[2026-12-21 14:58:30] [C][switch.gpio:184]:   Pin: GPIO36
+[2026-12-21 14:58:30] [STATE] Fan State Known = True
+[2026-12-21 14:58:30] [STATE] Timer State Known = True
+[2026-12-21 14:58:30] [STATE] Fan Timer Remaining Known = False
+[2026-12-21 14:58:30] [STATE] Fan Confirmed Off = True
+[2026-12-21 14:58:30] [STATE] Controller Fault = False
+[2026-12-21 14:58:30] [STATE] Test: PRG Button (GPIO0) = False
+[2026-12-21 14:58:30] [STATE] QuietCool Fan = False
+[2026-12-21 14:58:30] [STATE] Test: Onboard LED (GPIO35, non-inverted) = False
+[2026-12-21 14:58:30] [STATE] Timer Remaining = nan
+[2026-12-21 14:58:30] [STATE] TX Count = 1.0
+[2026-12-21 14:58:30] [STATE] RX Valid Count = 3.0
+[2026-12-21 14:58:30] [STATE] RX Rejected Count = 0.0
+[2026-12-21 14:58:30] [STATE] Last RX RSSI = -80.5
+[2026-12-21 14:58:30] [STATE] Last RX Length = 6.0
+[2026-12-21 14:58:30] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 14:58:30] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 14:58:30] [STATE] Loop Stack Min Free = 10318.0
+[2026-12-21 14:58:30] [STATE] Heap Free = 244220.0
+[2026-12-21 14:58:30] [STATE] WiFi Signal = -47.0
+[2026-12-21 14:58:30] [STATE] Uptime = 302.892
+[2026-12-21 14:58:30] [STATE] Test: VBAT ADC Enable (GPIO37) = True
+[2026-12-21 14:58:30] [STATE] Command Confirmation Status = idle
+[2026-12-21 14:58:30] [STATE] Fan Evidence Source = boot_query
+[2026-12-21 14:58:30] [STATE] Last TX Command = <unknown>
+[2026-12-21 14:58:30] [STATE] Last Valid RX Frame = 0x90
+[2026-12-21 14:58:30] [STATE] Last Confirmed Fan State = off
+[2026-12-21 14:58:30] [STATE] Fan Speed Capability = 2
+[2026-12-21 14:58:30] [STATE] Remote Sender ID = 0xCB00E0C6
+[2026-12-21 14:58:30] [STATE] Diagnostic Timeline = 0.315 coff=0; 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90
+[2026-12-21 14:58:30] [STATE] Fan Speed Band = capability 2, listed 2, step 50.00%
+[2026-12-21 14:58:30] [STATE] Reset Reason = Reboot request from esphome.ota
+[2026-12-21 14:58:30] [STATE] ESPHome Version = 2026.12.2 (config hash 0x34906522, built 2026-12-21 14:51:03 -0700)
+[2026-12-21 14:58:30] [STATE] Fan Timer = None
+[2026-12-21 14:58:30] [C][switch.gpio:107]: GPIO Switch 'Test: VBAT ADC Enable (GPIO37)'
+  Restore Mode: always ON
+[2026-12-21 14:58:30] [C][switch.gpio:184]:   Pin: GPIO37
+[2026-12-21 14:58:30] [C][gpio.output:009]: Binary Output:
+[2026-12-21 14:58:30] [C][gpio.output:184]:   Pin: GPIO35
+[2026-12-21 14:58:30] [C][gpio.binary_sensor:206]: GPIO Binary Sensor 'Test: PRG Button (GPIO0)'
+[2026-12-21 14:58:30] [C][gpio.binary_sensor:184]:   Pin: GPIO0
+[2026-12-21 14:58:30] [C][gpio.binary_sensor:057]:   Mode: interrupt
+  Interrupt Type: ANY_EDGE
+[2026-12-21 14:58:30] [C][template.sensor:017]: Template Sensor 'Last RX RSSI'
+  State Class: 'measurement'
+  Unit of Measurement: 'dBm'
+  Accuracy Decimals: 1
+[2026-12-21 14:58:30] [C][template.sensor:222]:   Device Class: 'signal_strength'
+[2026-12-21 14:58:30] [C][template.sensor:368]:   Update Interval: 60.000s
+[2026-12-21 14:58:30] [C][template.sensor:017]: Template Sensor 'Last RX Length'
+  State Class: ''
+  Unit of Measurement: 'bytes'
+  Accuracy Decimals: 0
+[2026-12-21 14:58:30] [C][template.sensor:368]:   Update Interval: 60.000s
+[2026-12-21 14:58:30] [C][template.sensor:017]: Template Sensor 'Loop Stack Min Free'
+  State Class: ''
+  Unit of Measurement: 'B'
+  Accuracy Decimals: 0
+[2026-12-21 14:58:30] [C][template.sensor:368]:   Update Interval: 30.000s
+[2026-12-21 14:58:30] [C][uptime.sensor:017]: Uptime Sensor 'Uptime'
+  State Class: 'total_increasing'
+  Unit of Measurement: 's'
+  Accuracy Decimals: 0
+[2026-12-21 14:58:30] [C][uptime.sensor:222]:   Device Class: 'duration'
+[2026-12-21 14:58:30] [C][uptime.sensor:214]:   Icon: 'mdi:timer-outline'
+[2026-12-21 14:58:30] [C][uptime.sensor:019]:   Type: Seconds
+[2026-12-21 14:58:30] [C][light:106]: Light 'Test: Onboard LED (GPIO35, non-inverted)'
+[2026-12-21 14:58:30] [C][quietcool.fan:206]: QuietCool Confirmed Fan 'QuietCool Fan'
+[2026-12-21 14:58:30] [C][quietcool.fan:303]:   Speed: YES
+  Speed count: 2
+[2026-12-21 14:58:30] [C][quietcool.timer:012]: QuietCool Fan Timer
+[2026-12-21 14:58:30] [C][quietcool.timer:013]:   Every option transmits: a duration starts the fan (at LOW if stopped); None means run continuously and will restart a fan whose timer expired.
+[2026-12-21 14:58:30] [C][version.text_sensor:206]: Version Text Sensor 'ESPHome Version'
+[2026-12-21 14:58:30] [C][version.text_sensor:214]:   Icon: 'mdi:new-box'
+[2026-12-21 14:58:30] [C][wifi_info:206]: IP Address 'IP Address'
+[2026-12-21 14:58:30] [C][adc:017]: ADC Sensor 'Test: VBAT ADC Raw (GPIO1)'
+  State Class: 'measurement'
+  Unit of Measurement: 'V'
+  Accuracy Decimals: 3
+[2026-12-21 14:58:30] [C][adc:222]:   Device Class: 'voltage'
+[2026-12-21 14:58:30] [C][adc:184]:   Pin: GPIO1
+[2026-12-21 14:58:30] [C][adc:118]:   Channel:       0
+  Unit:          ADC1
+  Attenuation:   12 dB
+  Samples:       1
+  Sampling mode: average
+  Setup Status:
+    Handle Init:  OK
+    Config:       OK
+    Calibration:  OK
+    Overall Init: OK
+[2026-12-21 14:58:30] [C][adc:368]:   Update Interval: 10.000s
+[2026-12-21 14:58:30] [C][quietcool.button:206]: QuietCool Controller Button 'Refresh Fan State'
+[2026-12-21 14:58:30] [C][quietcool.button:206]: QuietCool Controller Button 'Learn Remote ID'
+[2026-12-21 14:58:30] [C][quietcool.button:206]: QuietCool Controller Button 'Forget Remote ID'
+[2026-12-21 14:58:30] [C][ssd1306_i2c:018]: I2C SSD1306
+  Rotations: 0 °
+  Dimensions: 128px x 64px
+[2026-12-21 14:58:30] [C][ssd1306_i2c:019]:   Model: SSD1306 128x64
+  External VCC: NO
+  Flip X: YES
+  Flip Y: YES
+  Offset X: 0
+  Offset Y: 0
+  Inverted Color: NO
+[2026-12-21 14:58:30] [C][ssd1306_i2c:029]:   Address: 0x3C
+[2026-12-21 14:58:30] [C][ssd1306_i2c:184]:   Reset Pin: GPIO21
+[2026-12-21 14:58:30] [C][ssd1306_i2c:368]:   Update Interval: 1.000s
+[2026-12-21 14:58:30] [C][sx126x:215]: SX126x:
+  Ready for operation: YES
+[2026-12-21 14:58:30] [C][sx126x:184]:   CS Pin: GPIO8
+[2026-12-21 14:58:30] [C][sx126x:184]:   BUSY Pin: GPIO13
+[2026-12-21 14:58:30] [C][sx126x:184]:   RST Pin: GPIO12
+[2026-12-21 14:58:30] [C][sx126x:184]:   DIO1 Pin: GPIO14
+[2026-12-21 14:58:30] [C][sx126x:221]:   HW Version: SX1261 V2D 2D02
+  Requested configuration:
+  Frequency: 433920000 Hz
+  Bandwidth: 58600 Hz
+  PA Power: 17 dBm
+  PA Ramp: 40 us
+  Payload Length: 0
+  CRC Enable: FALSE
+  Rx Start: TRUE
+[2026-12-21 14:58:30] [C][sx126x:246]:   Modulation: FSK
+  Deviation: 10000 Hz
+  Shaping: NONE
+  Preamble Size: 8
+  Preamble Detect: 0
+  Bitrate: 2400b/s
+[2026-12-21 14:58:30] [C][sx126x:273]:   Sync Value: 0x2dd4
+[2026-12-21 14:58:30] [C][sx126x:277]:   Whitening Enable: FALSE
+[2026-12-21 14:58:30] [C][network:052]: Network:
+  TCP send buffer: 5760 bytes
+[2026-12-21 14:58:30] [C][captive_portal:134]: Captive Portal:
+[2026-12-21 14:58:30] [C][wifi:1817]: WiFi:
+  Local MAC: <MAC>
+  Connected: YES
+[2026-12-21 14:58:30] [C][wifi:1504]:   IP Address: <IP>
+[2026-12-21 14:58:30] [C][wifi:1515]:   SSID: '<SSID>'
+  BSSID: <MAC>
+  Hostname: 'quietcool-lora-v3'
+  Signal strength: -47 dB ▂▄▆█
+  Channel: 6
+  Subnet: 255.255.255.0
+  Gateway: <IP>
+  DNS1: <IP>
+  DNS2: 0.0.0.0
+[2026-12-21 14:58:30] [C][esphome.ota:132]: Over-The-Air updates:
+  Address: <IP>:3232
+  Version: 2
+  Encryption: required
+[2026-12-21 14:58:30] [C][safe_mode:058]: Safe Mode:
+  Successful after: 60s
+  Invoke after: 10 attempts
+  Duration: 300s
+[2026-12-21 14:58:30] [C][safe_mode:075]:   Bootloader rollback: supported
+[2026-12-21 14:58:31] [C][web_server.ota:244]: Web Server OTA
+[2026-12-21 14:58:31] [C][api:397]: Server:
+  Address: <IP>:6053
+  Listen backlog: 4
+  Max connections: 5
+[2026-12-21 14:58:31] [C][api:404]:   Noise encryption: YES
+[2026-12-21 14:58:31] [C][wifi_signal.sensor:017]: WiFi Signal 'WiFi Signal'
+  State Class: 'measurement'
+  Unit of Measurement: 'dBm'
+  Accuracy Decimals: 0
+[2026-12-21 14:58:31] [C][wifi_signal.sensor:222]:   Device Class: 'signal_strength'
+[2026-12-21 14:58:31] [C][mdns:336]: mDNS:
+  Hostname: quietcool-lora-v3
+[2026-12-21 14:58:31] [C][debug:017]: Debug component:
+[2026-12-21 14:58:31] [C][debug:017]:   Free space on heap 'Heap Free'
+    State Class: 'measurement'
+    Unit of Measurement: 'B'
+    Accuracy Decimals: 0
+[2026-12-21 14:58:31] [C][debug:214]:     Icon: 'mdi:counter'
+[2026-12-21 14:58:31] [D][debug:031]: ESPHome version 2026.12.2
+[2026-12-21 14:58:31] [D][debug:035]: Free Heap Size: 236912 bytes
+[2026-12-21 14:58:31] [D][debug:044]: Uptime: 0d 00h 05m 12s
+[2026-12-21 14:58:31] [D][debug:260]: ESP32 debug info:
+  Chip: ESP32-S3
+  Cores: 2
+  Revision: 2
+  CPU Frequency: 240 MHz
+  ESP-IDF Version: v6.1.1
+  EFuse MAC: <MAC>
+  Reset Reason: Reboot request from esphome.ota
+  Wakeup Cause: undefined
+[2026-12-21 14:58:31] [D][debug:280]:   Framework: ESP-IDF
+[2026-12-21 14:58:31] [C][debug:163]: Partition table:
+  Name         Type Subtype  Address    Size      
+[2026-12-21 14:58:31] [C][debug:170]:   otadata      1    0        0x00009000 0x00002000
+[2026-12-21 14:58:31] [C][debug:170]:   phy_init     1    1        0x0000B000 0x00001000
+[2026-12-21 14:58:31] [C][debug:170]:   app0         0    16       0x00010000 0x001C0000
+[2026-12-21 14:58:31] [C][debug:170]:   app1         0    17       0x001D0000 0x001C0000
+[2026-12-21 14:58:31] [C][debug:170]:   nvs          1    2        0x00390000 0x00070000
+[2026-12-21 14:58:31] [C][quietcool:164]: QuietCool confirmation controller
+[2026-12-21 14:58:31] [STATE] Battery Voltage (x4.9) = 0.01
+[2026-12-21 14:58:31] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.002
+[2026-12-21 14:58:41] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 14:58:41] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 14:58:51] [STATE] Battery Voltage (x4.9) = 0.01
+[2026-12-21 14:58:51] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.002
+[2026-12-21 14:58:53] [STATE] Heap Free = 243416.0
+[2026-12-21 14:59:01] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-21 14:59:01] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-21 14:59:21] [STATE] Uptime = 362.892
+[2026-12-21 14:59:41] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 14:59:41] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 14:59:53] [STATE] Heap Free = 243388.0
+[2026-12-21 15:00:01] [STATE] Battery Voltage (x4.9) = 0.01
+[2026-12-21 15:00:01] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.002
+[2026-12-21 15:00:08] [I][qc.rx:212]: RX #4: 6 bytes rssi=-50.0 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:00:08] [D][quietcool.timeline:679]: 410.222 coff=0
+[2026-12-21 15:00:08] [D][quietcool.timeline:679]: 410.222 coff=0
+[2026-12-21 15:00:08] [I][qc.rx:212]: RX #5: 6 bytes rssi=-50.5 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:00:08] [D][quietcool.timeline:679]: 410.302 wake
+[2026-12-21 15:00:09] [STATE] Last RX RSSI = -50.5
+[2026-12-21 15:00:09] [STATE] Fan State Known = False
+[2026-12-21 15:00:09] [STATE] Timer State Known = False
+[2026-12-21 15:00:09] [STATE] Fan Confirmed Off = False
+[2026-12-21 15:00:09] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:09] [STATE] Fan Evidence Source = unavailable
+[2026-12-21 15:00:09] [STATE] Last Confirmed Fan State = unknown
+[2026-12-21 15:00:09] [STATE] Diagnostic Timeline = 0.315 coff=0; 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake
+[2026-12-21 15:00:09] [STATE] RX Valid Count = 4.0
+[2026-12-21 15:00:09] [I][qc.rx:212]: RX #6: 6 bytes rssi=-50.5 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:00:09] [D][quietcool.timeline:679]: 410.302 wake x2
+[2026-12-21 15:00:09] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:09] [STATE] Diagnostic Timeline = 0.315 coff=0; 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2
+[2026-12-21 15:00:09] [I][qc.rx:212]: RX #7: 6 bytes rssi=-78.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:00:09] [D][quietcool.timeline:679]: 410.671 rx 90
+[2026-12-21 15:00:09] [STATE] Last RX RSSI = -78.5
+[2026-12-21 15:00:09] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:09] [STATE] Diagnostic Timeline = 0.315 coff=0; 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90
+[2026-12-21 15:00:09] [I][qc.rx:212]: RX #8: 6 bytes rssi=-78.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:00:09] [D][quietcool.timeline:679]: 410.671 rx 90 x2
+[2026-12-21 15:00:09] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:09] [STATE] Diagnostic Timeline = 0.315 coff=0; 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x2
+[2026-12-21 15:00:09] [I][qc.rx:212]: RX #9: 6 bytes rssi=-77.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:00:09] [D][quietcool.timeline:679]: 410.671 rx 90 x3
+[2026-12-21 15:00:09] [STATE] Last RX RSSI = -77.5
+[2026-12-21 15:00:09] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:09] [STATE] Diagnostic Timeline = 0.315 coff=0; 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3
+[2026-12-21 15:00:10] [STATE] RX Valid Count = 9.0
+[2026-12-21 15:00:11] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 15:00:11] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 15:00:12] [I][qc.rx:212]: RX #10: 6 bytes rssi=-52.0 dBm snr=nan dB: CB.00.E0.C6.91.91 (6)
+[2026-12-21 15:00:12] [D][quietcool.timeline:679]: 414.126 rx 91
+[2026-12-21 15:00:12] [I][qc.rx:212]: RX #11: 6 bytes rssi=-51.5 dBm snr=nan dB: CB.00.E0.C6.91.91 (6)
+[2026-12-21 15:00:12] [D][quietcool.timeline:679]: 414.126 rx 91 x2
+[2026-12-21 15:00:12] [STATE] Last RX RSSI = -51.5
+[2026-12-21 15:00:12] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:12] [STATE] Diagnostic Timeline = 0.315 coff=0; 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x2
+[2026-12-21 15:00:12] [STATE] Last Valid RX Frame = 0x91
+[2026-12-21 15:00:12] [STATE] RX Valid Count = 10.0
+[2026-12-21 15:00:12] [I][qc.rx:212]: RX #12: 6 bytes rssi=-52.5 dBm snr=nan dB: CB.00.E0.C6.91.91 (6)
+[2026-12-21 15:00:12] [D][quietcool.timeline:679]: 414.126 rx 91 x3
+[2026-12-21 15:00:13] [STATE] Last RX RSSI = -52.5
+[2026-12-21 15:00:13] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:13] [STATE] Diagnostic Timeline = 0.315 coff=0; 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x3
+[2026-12-21 15:00:13] [I][qc.rx:212]: RX #13: 6 bytes rssi=-75.5 dBm snr=nan dB: CB.00.E0.C6.91.91 (6)
+[2026-12-21 15:00:13] [D][quietcool.timeline:679]: 414.126 rx 91 x4
+[2026-12-21 15:00:13] [STATE] Last RX RSSI = -75.5
+[2026-12-21 15:00:13] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:13] [STATE] Diagnostic Timeline = 0.315 coff=0; 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x4
+[2026-12-21 15:00:13] [I][qc.rx:212]: RX #14: 6 bytes rssi=-76.0 dBm snr=nan dB: CB.00.E0.C6.91.91 (6)
+[2026-12-21 15:00:13] [D][quietcool.timeline:679]: 414.126 rx 91 x5
+[2026-12-21 15:00:13] [STATE] Last RX RSSI = -76.0
+[2026-12-21 15:00:13] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:13] [STATE] Diagnostic Timeline = 0.315 coff=0; 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x5
+[2026-12-21 15:00:13] [I][qc.rx:212]: RX #15: 6 bytes rssi=-76.0 dBm snr=nan dB: CB.00.E0.C6.91.91 (6)
+[2026-12-21 15:00:13] [D][quietcool.timeline:679]: 414.126 rx 91 x6
+[2026-12-21 15:00:13] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:13] [STATE] Diagnostic Timeline = 0.315 coff=0; 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6
+[2026-12-21 15:00:13] [STATE] RX Valid Count = 15.0
+[2026-12-21 15:00:20] [STATE] WiFi Signal = -52.0
+[2026-12-21 15:00:21] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-21 15:00:21] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-21 15:00:21] [STATE] Uptime = 422.892
+[2026-12-21 15:00:23] [STATE] Heap Free = 242920.0
+[2026-12-21 15:00:24] [D][quietcool.timeline:679]: 425.999 tx rq
+[2026-12-21 15:00:24] [STATE] TX Count = 2.0
+[2026-12-21 15:00:24] [STATE] Diagnostic Timeline = 0.315 coff=0; 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq
+[2026-12-21 15:00:25] [I][qc.rx:212]: RX #16: 6 bytes rssi=-80.0 dBm snr=nan dB: CB.00.E0.C6.91.91 (6)
+[2026-12-21 15:00:25] [D][quietcool.timeline:679]: 426.391 rx 91*
+[2026-12-21 15:00:25] [STATE] Last RX RSSI = -80.0
+[2026-12-21 15:00:25] [STATE] Diagnostic Timeline = 0.315 coff=0; 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91*
+[2026-12-21 15:00:25] [STATE] RX Valid Count = 16.0
+[2026-12-21 15:00:25] [I][qc.rx:212]: RX #17: 6 bytes rssi=-80.0 dBm snr=nan dB: CB.00.E0.C6.91.91 (6)
+[2026-12-21 15:00:25] [D][quietcool.timeline:679]: 426.391 rx 91* x2
+[2026-12-21 15:00:25] [STATE] Diagnostic Timeline = 0.315 coff=0; 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2
+[2026-12-21 15:00:25] [I][qc.rx:212]: RX #18: 6 bytes rssi=-80.0 dBm snr=nan dB: CB.00.E0.C6.91.91 (6)
+[2026-12-21 15:00:25] [D][quietcool.timeline:679]: 426.651 rx 91
+[2026-12-21 15:00:25] [STATE] Diagnostic Timeline = 0.315 coff=0; 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91
+[2026-12-21 15:00:26] [STATE] RX Valid Count = 18.0
+[2026-12-21 15:00:26] [I][qc.rx:212]: RX #19: 6 bytes rssi=-51.5 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:00:26] [D][quietcool.timeline:679]: 427.618 wake
+[2026-12-21 15:00:26] [I][qc.rx:212]: RX #20: 6 bytes rssi=-51.5 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:00:26] [D][quietcool.timeline:679]: 427.618 wake x2
+[2026-12-21 15:00:26] [STATE] Last RX RSSI = -51.5
+[2026-12-21 15:00:26] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:26] [STATE] Diagnostic Timeline = 0.315 coff=0; 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x2
+[2026-12-21 15:00:26] [I][qc.rx:212]: RX #21: 6 bytes rssi=-51.5 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:00:26] [D][quietcool.timeline:679]: 427.618 wake x3
+[2026-12-21 15:00:26] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:26] [STATE] Diagnostic Timeline = 0.315 coff=0; 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3
+[2026-12-21 15:00:26] [I][qc.rx:212]: RX #22: 6 bytes rssi=-78.0 dBm snr=nan dB: CB.00.E0.C6.91.91 (6)
+[2026-12-21 15:00:26] [D][quietcool.timeline:679]: 428.068 rx 91
+[2026-12-21 15:00:26] [STATE] Last RX RSSI = -78.0
+[2026-12-21 15:00:26] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:26] [STATE] Diagnostic Timeline = 0.315 coff=0; 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91
+[2026-12-21 15:00:26] [I][qc.rx:212]: RX #23: 6 bytes rssi=-79.0 dBm snr=nan dB: CB.00.E0.C6.91.91 (6)
+[2026-12-21 15:00:26] [D][quietcool.timeline:679]: 428.068 rx 91 x2
+[2026-12-21 15:00:26] [STATE] Last RX RSSI = -79.0
+[2026-12-21 15:00:26] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:26] [STATE] Diagnostic Timeline = 0.315 coff=0; 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x2
+[2026-12-21 15:00:26] [I][qc.rx:212]: RX #24: 6 bytes rssi=-79.0 dBm snr=nan dB: CB.00.E0.C6.91.91 (6)
+[2026-12-21 15:00:26] [D][quietcool.timeline:679]: 428.068 rx 91 x3
+[2026-12-21 15:00:27] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:27] [STATE] Diagnostic Timeline = 0.315 coff=0; 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3
+[2026-12-21 15:00:27] [STATE] RX Valid Count = 24.0
+[2026-12-21 15:00:30] [I][qc.rx:212]: RX #25: 6 bytes rssi=-57.0 dBm snr=nan dB: CB.00.E0.C6.92.92 (6)
+[2026-12-21 15:00:30] [D][quietcool.timeline:679]: 431.453 rx 92
+[2026-12-21 15:00:30] [I][qc.rx:212]: RX #26: 6 bytes rssi=-56.0 dBm snr=nan dB: CB.00.E0.C6.92.92 (6)
+[2026-12-21 15:00:30] [D][quietcool.timeline:679]: 431.453 rx 92 x2
+[2026-12-21 15:00:30] [STATE] Last RX RSSI = -56.0
+[2026-12-21 15:00:30] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:30] [STATE] Diagnostic Timeline = 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x2
+[2026-12-21 15:00:30] [STATE] Last Valid RX Frame = 0x92
+[2026-12-21 15:00:30] [STATE] RX Valid Count = 25.0
+[2026-12-21 15:00:30] [I][qc.rx:212]: RX #27: 6 bytes rssi=-57.0 dBm snr=nan dB: CB.00.E0.C6.92.92 (6)
+[2026-12-21 15:00:30] [D][quietcool.timeline:679]: 431.453 rx 92 x3
+[2026-12-21 15:00:30] [STATE] Last RX RSSI = -57.0
+[2026-12-21 15:00:30] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:30] [STATE] Diagnostic Timeline = 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x3
+[2026-12-21 15:00:30] [I][qc.rx:212]: RX #28: 6 bytes rssi=-79.0 dBm snr=nan dB: CB.00.E0.C6.92.92 (6)
+[2026-12-21 15:00:30] [D][quietcool.timeline:679]: 431.453 rx 92 x4
+[2026-12-21 15:00:30] [STATE] Last RX RSSI = -79.0
+[2026-12-21 15:00:30] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:30] [STATE] Diagnostic Timeline = 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x4
+[2026-12-21 15:00:30] [I][qc.rx:212]: RX #29: 6 bytes rssi=-79.0 dBm snr=nan dB: CB.00.E0.C6.92.92 (6)
+[2026-12-21 15:00:30] [D][quietcool.timeline:679]: 431.453 rx 92 x5
+[2026-12-21 15:00:30] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:30] [STATE] Diagnostic Timeline = 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x5
+[2026-12-21 15:00:30] [I][qc.rx:212]: RX #30: 6 bytes rssi=-79.0 dBm snr=nan dB: CB.00.E0.C6.92.92 (6)
+[2026-12-21 15:00:30] [D][quietcool.timeline:679]: 431.453 rx 92 x6
+[2026-12-21 15:00:30] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:30] [STATE] Diagnostic Timeline = 0.493 tx boot; 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6
+[2026-12-21 15:00:31] [STATE] RX Valid Count = 30.0
+[2026-12-21 15:00:41] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 15:00:41] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 15:00:41] [W][sx126x:173]: Packet send failed: radio busy
+[2026-12-21 15:00:41] [I][qc.rx:212]: RX #31: 6 bytes rssi=-52.0 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:00:41] [D][quietcool.timeline:679]: 443.210 wake
+[2026-12-21 15:00:41] [I][qc.rx:212]: RX #32: 6 bytes rssi=-52.0 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:00:41] [D][quietcool.timeline:679]: 443.210 wake x2
+[2026-12-21 15:00:41] [STATE] Last RX RSSI = -52.0
+[2026-12-21 15:00:41] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:41] [STATE] Diagnostic Timeline = 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x2
+[2026-12-21 15:00:41] [STATE] RX Valid Count = 31.0
+[2026-12-21 15:00:42] [I][qc.rx:212]: RX #33: 6 bytes rssi=-51.5 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:00:42] [D][quietcool.timeline:679]: 443.210 wake x3
+[2026-12-21 15:00:42] [STATE] Last RX RSSI = -51.5
+[2026-12-21 15:00:42] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:42] [STATE] Diagnostic Timeline = 0.882 rx 90* x2; 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3
+[2026-12-21 15:00:42] [I][qc.rx:212]: RX #34: 6 bytes rssi=-78.0 dBm snr=nan dB: CB.00.E0.C6.92.92 (6)
+[2026-12-21 15:00:42] [D][quietcool.timeline:679]: 443.654 rx 92
+[2026-12-21 15:00:42] [STATE] Last RX RSSI = -78.0
+[2026-12-21 15:00:42] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:42] [STATE] Diagnostic Timeline = 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92
+[2026-12-21 15:00:42] [I][qc.rx:212]: RX #35: 6 bytes rssi=-77.5 dBm snr=nan dB: CB.00.E0.C6.92.92 (6)
+[2026-12-21 15:00:42] [D][quietcool.timeline:679]: 443.654 rx 92 x2
+[2026-12-21 15:00:42] [STATE] Last RX RSSI = -77.5
+[2026-12-21 15:00:42] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:42] [STATE] Diagnostic Timeline = 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x2
+[2026-12-21 15:00:42] [I][qc.rx:212]: RX #36: 6 bytes rssi=-79.0 dBm snr=nan dB: CB.00.E0.C6.92.92 (6)
+[2026-12-21 15:00:42] [D][quietcool.timeline:679]: 443.654 rx 92 x3
+[2026-12-21 15:00:42] [STATE] Last RX RSSI = -79.0
+[2026-12-21 15:00:42] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:42] [STATE] Diagnostic Timeline = 1.013 coff=1; 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3
+[2026-12-21 15:00:43] [STATE] RX Valid Count = 36.0
+[2026-12-21 15:00:45] [I][qc.rx:212]: RX #37: 6 bytes rssi=-56.5 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:00:45] [D][quietcool.timeline:679]: 446.968 rx 94
+[2026-12-21 15:00:45] [I][qc.rx:212]: RX #38: 6 bytes rssi=-57.5 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:00:45] [D][quietcool.timeline:679]: 446.968 rx 94 x2
+[2026-12-21 15:00:45] [STATE] Last RX RSSI = -57.5
+[2026-12-21 15:00:45] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:45] [STATE] Diagnostic Timeline = 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x2
+[2026-12-21 15:00:45] [STATE] Last Valid RX Frame = 0x94
+[2026-12-21 15:00:45] [STATE] RX Valid Count = 37.0
+[2026-12-21 15:00:45] [I][qc.rx:212]: RX #39: 6 bytes rssi=-57.0 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:00:45] [D][quietcool.timeline:679]: 446.968 rx 94 x3
+[2026-12-21 15:00:45] [STATE] Last RX RSSI = -57.0
+[2026-12-21 15:00:45] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:45] [STATE] Diagnostic Timeline = 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x3
+[2026-12-21 15:00:46] [I][qc.rx:212]: RX #40: 6 bytes rssi=-77.5 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:00:46] [D][quietcool.timeline:679]: 446.968 rx 94 x4
+[2026-12-21 15:00:46] [STATE] Last RX RSSI = -77.5
+[2026-12-21 15:00:46] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:46] [STATE] Diagnostic Timeline = 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x4
+[2026-12-21 15:00:46] [I][qc.rx:212]: RX #41: 6 bytes rssi=-78.0 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:00:46] [D][quietcool.timeline:679]: 446.968 rx 94 x5
+[2026-12-21 15:00:46] [STATE] Last RX RSSI = -78.0
+[2026-12-21 15:00:46] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:46] [STATE] Diagnostic Timeline = 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x5
+[2026-12-21 15:00:46] [I][qc.rx:212]: RX #42: 6 bytes rssi=-79.0 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:00:46] [D][quietcool.timeline:679]: 446.968 rx 94 x6
+[2026-12-21 15:00:46] [STATE] Last RX RSSI = -79.0
+[2026-12-21 15:00:46] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:46] [STATE] Diagnostic Timeline = 1.141 rx 90; 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6
+[2026-12-21 15:00:46] [STATE] RX Valid Count = 42.0
+[2026-12-21 15:00:53] [STATE] Heap Free = 242676.0
+[2026-12-21 15:00:57] [D][quietcool.timeline:679]: 458.849 tx rq
+[2026-12-21 15:00:57] [STATE] TX Count = 3.0
+[2026-12-21 15:00:57] [STATE] Diagnostic Timeline = 410.221 wake; 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq
+[2026-12-21 15:00:57] [I][qc.rx:212]: RX #43: 6 bytes rssi=-56.5 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:00:57] [D][quietcool.timeline:679]: 459.269 wake
+[2026-12-21 15:00:58] [STATE] Last RX RSSI = -56.5
+[2026-12-21 15:00:58] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:58] [STATE] Diagnostic Timeline = 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake
+[2026-12-21 15:00:58] [STATE] RX Valid Count = 43.0
+[2026-12-21 15:00:58] [I][qc.rx:212]: RX #44: 6 bytes rssi=-56.5 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:00:58] [D][quietcool.timeline:679]: 459.269 wake x2
+[2026-12-21 15:00:58] [I][qc.rx:212]: RX #45: 6 bytes rssi=-56.0 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:00:58] [D][quietcool.timeline:679]: 459.269 wake x3
+[2026-12-21 15:00:58] [STATE] Last RX RSSI = -56.0
+[2026-12-21 15:00:58] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:58] [STATE] Diagnostic Timeline = 410.222 coff=0; 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3
+[2026-12-21 15:00:58] [I][qc.rx:212]: RX #46: 6 bytes rssi=-79.0 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:00:58] [D][quietcool.timeline:679]: 459.502 rx 94
+[2026-12-21 15:00:58] [STATE] Last RX RSSI = -79.0
+[2026-12-21 15:00:58] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:58] [STATE] Diagnostic Timeline = 410.302 wake x2; 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94
+[2026-12-21 15:00:59] [STATE] RX Valid Count = 46.0
+[2026-12-21 15:00:59] [I][qc.rx:212]: RX #47: 6 bytes rssi=-53.0 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:00:59] [D][quietcool.timeline:679]: 460.732 wake
+[2026-12-21 15:00:59] [I][qc.rx:212]: RX #48: 6 bytes rssi=-53.0 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:00:59] [D][quietcool.timeline:679]: 460.732 wake x2
+[2026-12-21 15:00:59] [STATE] Last RX RSSI = -53.0
+[2026-12-21 15:00:59] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:59] [STATE] Diagnostic Timeline = 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x2
+[2026-12-21 15:00:59] [I][qc.rx:212]: RX #49: 6 bytes rssi=-54.0 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:00:59] [D][quietcool.timeline:679]: 460.732 wake x3
+[2026-12-21 15:00:59] [STATE] Last RX RSSI = -54.0
+[2026-12-21 15:00:59] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:59] [STATE] Diagnostic Timeline = 410.671 rx 90 x3; 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3
+[2026-12-21 15:00:59] [I][qc.rx:212]: RX #50: 6 bytes rssi=-78.5 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:00:59] [D][quietcool.timeline:679]: 461.183 rx 94
+[2026-12-21 15:00:59] [STATE] Last RX RSSI = -78.5
+[2026-12-21 15:00:59] [STATE] Timer Remaining = nan
+[2026-12-21 15:00:59] [STATE] Diagnostic Timeline = 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94
+[2026-12-21 15:00:59] [I][qc.rx:212]: RX #51: 6 bytes rssi=-79.0 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:00:59] [D][quietcool.timeline:679]: 461.183 rx 94 x2
+[2026-12-21 15:01:00] [STATE] RX Valid Count = 50.0
+[2026-12-21 15:01:00] [STATE] Last RX RSSI = -79.0
+[2026-12-21 15:01:00] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:00] [STATE] Diagnostic Timeline = 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x2
+[2026-12-21 15:01:00] [I][qc.rx:212]: RX #52: 6 bytes rssi=-77.5 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:01:00] [D][quietcool.timeline:679]: 461.183 rx 94 x3
+[2026-12-21 15:01:00] [STATE] Last RX RSSI = -77.5
+[2026-12-21 15:01:00] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:00] [STATE] Diagnostic Timeline = 414.126 rx 91 x6; 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3
+[2026-12-21 15:01:01] [STATE] RX Valid Count = 52.0
+[2026-12-21 15:01:01] [STATE] Battery Voltage (x4.9) = 0.01
+[2026-12-21 15:01:01] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.002
+[2026-12-21 15:01:02] [I][qc.rx:212]: RX #53: 6 bytes rssi=-53.5 dBm snr=nan dB: CB.00.E0.C6.98.98 (6)
+[2026-12-21 15:01:02] [D][quietcool.timeline:679]: 464.216 rx 98
+[2026-12-21 15:01:02] [I][qc.rx:212]: RX #54: 6 bytes rssi=-54.0 dBm snr=nan dB: CB.00.E0.C6.98.98 (6)
+[2026-12-21 15:01:02] [D][quietcool.timeline:679]: 464.216 rx 98 x2
+[2026-12-21 15:01:02] [STATE] Last RX RSSI = -54.0
+[2026-12-21 15:01:02] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:02] [STATE] Diagnostic Timeline = 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x2
+[2026-12-21 15:01:02] [STATE] Last Valid RX Frame = 0x98
+[2026-12-21 15:01:02] [STATE] RX Valid Count = 53.0
+[2026-12-21 15:01:03] [I][qc.rx:212]: RX #55: 6 bytes rssi=-53.0 dBm snr=nan dB: CB.00.E0.C6.98.98 (6)
+[2026-12-21 15:01:03] [D][quietcool.timeline:679]: 464.216 rx 98 x3
+[2026-12-21 15:01:03] [STATE] Last RX RSSI = -53.0
+[2026-12-21 15:01:03] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:03] [STATE] Diagnostic Timeline = 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x3
+[2026-12-21 15:01:03] [I][qc.rx:212]: RX #56: 6 bytes rssi=-79.5 dBm snr=nan dB: CB.00.E0.C6.98.98 (6)
+[2026-12-21 15:01:03] [D][quietcool.timeline:679]: 464.216 rx 98 x4
+[2026-12-21 15:01:03] [STATE] Last RX RSSI = -79.5
+[2026-12-21 15:01:03] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:03] [STATE] Diagnostic Timeline = 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x4
+[2026-12-21 15:01:03] [I][qc.rx:212]: RX #57: 6 bytes rssi=-80.0 dBm snr=nan dB: CB.00.E0.C6.98.98 (6)
+[2026-12-21 15:01:03] [D][quietcool.timeline:679]: 464.216 rx 98 x5
+[2026-12-21 15:01:03] [STATE] Last RX RSSI = -80.0
+[2026-12-21 15:01:03] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:03] [STATE] Diagnostic Timeline = 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x5
+[2026-12-21 15:01:03] [I][qc.rx:212]: RX #58: 6 bytes rssi=-78.0 dBm snr=nan dB: CB.00.E0.C6.98.98 (6)
+[2026-12-21 15:01:03] [D][quietcool.timeline:679]: 464.216 rx 98 x6
+[2026-12-21 15:01:03] [STATE] Last RX RSSI = -78.0
+[2026-12-21 15:01:03] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:03] [STATE] Diagnostic Timeline = 425.999 tx rq; 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6
+[2026-12-21 15:01:04] [STATE] RX Valid Count = 58.0
+[2026-12-21 15:01:11] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 15:01:11] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 15:01:14] [I][qc.rx:212]: RX #59: 6 bytes rssi=-53.5 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:01:14] [D][quietcool.timeline:679]: 475.710 wake
+[2026-12-21 15:01:14] [I][qc.rx:212]: RX #60: 6 bytes rssi=-55.0 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:01:14] [D][quietcool.timeline:679]: 475.710 wake x2
+[2026-12-21 15:01:14] [STATE] Last RX RSSI = -55.0
+[2026-12-21 15:01:14] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:14] [STATE] Diagnostic Timeline = 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x2
+[2026-12-21 15:01:14] [STATE] RX Valid Count = 59.0
+[2026-12-21 15:01:14] [I][qc.rx:212]: RX #61: 6 bytes rssi=-53.5 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:01:14] [D][quietcool.timeline:679]: 475.710 wake x3
+[2026-12-21 15:01:14] [STATE] Last RX RSSI = -53.5
+[2026-12-21 15:01:14] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:14] [STATE] Diagnostic Timeline = 426.391 rx 91* x2; 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3
+[2026-12-21 15:01:14] [I][qc.rx:212]: RX #62: 6 bytes rssi=-80.0 dBm snr=nan dB: CB.00.E0.C6.98.98 (6)
+[2026-12-21 15:01:14] [D][quietcool.timeline:679]: 476.161 rx 98
+[2026-12-21 15:01:14] [STATE] Last RX RSSI = -80.0
+[2026-12-21 15:01:14] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:14] [STATE] Diagnostic Timeline = 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98
+[2026-12-21 15:01:14] [I][qc.rx:212]: RX #63: 6 bytes rssi=-79.5 dBm snr=nan dB: CB.00.E0.C6.98.98 (6)
+[2026-12-21 15:01:14] [D][quietcool.timeline:679]: 476.161 rx 98 x2
+[2026-12-21 15:01:15] [STATE] Last RX RSSI = -79.5
+[2026-12-21 15:01:15] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:15] [STATE] Diagnostic Timeline = 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x2
+[2026-12-21 15:01:15] [I][qc.rx:212]: RX #64: 6 bytes rssi=-80.0 dBm snr=nan dB: CB.00.E0.C6.98.98 (6)
+[2026-12-21 15:01:15] [D][quietcool.timeline:679]: 476.161 rx 98 x3
+[2026-12-21 15:01:15] [STATE] Last RX RSSI = -80.0
+[2026-12-21 15:01:15] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:15] [STATE] Diagnostic Timeline = 426.651 rx 91; 427.618 wake x3; 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3
+[2026-12-21 15:01:15] [STATE] RX Valid Count = 64.0
+[2026-12-21 15:01:18] [I][qc.rx:212]: RX #65: 6 bytes rssi=-53.0 dBm snr=nan dB: CB.00.E0.C6.9C.9C (6)
+[2026-12-21 15:01:18] [D][quietcool.timeline:679]: 479.565 rx 9C
+[2026-12-21 15:01:18] [I][qc.rx:212]: RX #66: 6 bytes rssi=-53.0 dBm snr=nan dB: CB.00.E0.C6.9C.9C (6)
+[2026-12-21 15:01:18] [D][quietcool.timeline:679]: 479.565 rx 9C x2
+[2026-12-21 15:01:18] [STATE] Last RX RSSI = -53.0
+[2026-12-21 15:01:18] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:18] [STATE] Diagnostic Timeline = 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x2
+[2026-12-21 15:01:18] [STATE] Last Valid RX Frame = 0x9C
+[2026-12-21 15:01:18] [STATE] RX Valid Count = 65.0
+[2026-12-21 15:01:18] [I][qc.rx:212]: RX #67: 6 bytes rssi=-53.0 dBm snr=nan dB: CB.00.E0.C6.9C.9C (6)
+[2026-12-21 15:01:18] [D][quietcool.timeline:679]: 479.565 rx 9C x3
+[2026-12-21 15:01:18] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:18] [STATE] Diagnostic Timeline = 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x3
+[2026-12-21 15:01:18] [I][qc.rx:212]: RX #68: 6 bytes rssi=-78.5 dBm snr=nan dB: CB.00.E0.C6.9C.9C (6)
+[2026-12-21 15:01:18] [D][quietcool.timeline:679]: 479.565 rx 9C x4
+[2026-12-21 15:01:18] [STATE] Last RX RSSI = -78.5
+[2026-12-21 15:01:18] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:18] [STATE] Diagnostic Timeline = 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x4
+[2026-12-21 15:01:18] [I][qc.rx:212]: RX #69: 6 bytes rssi=-80.0 dBm snr=nan dB: CB.00.E0.C6.9C.9C (6)
+[2026-12-21 15:01:18] [D][quietcool.timeline:679]: 479.565 rx 9C x5
+[2026-12-21 15:01:18] [STATE] Last RX RSSI = -80.0
+[2026-12-21 15:01:18] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:18] [STATE] Diagnostic Timeline = 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x5
+[2026-12-21 15:01:18] [I][qc.rx:212]: RX #70: 6 bytes rssi=-79.5 dBm snr=nan dB: CB.00.E0.C6.9C.9C (6)
+[2026-12-21 15:01:18] [D][quietcool.timeline:679]: 479.565 rx 9C x6
+[2026-12-21 15:01:19] [STATE] Last RX RSSI = -79.5
+[2026-12-21 15:01:19] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:19] [STATE] Diagnostic Timeline = 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6
+[2026-12-21 15:01:19] [STATE] RX Valid Count = 70.0
+[2026-12-21 15:01:20] [STATE] WiFi Signal = -46.0
+[2026-12-21 15:01:21] [STATE] Uptime = 482.892
+[2026-12-21 15:01:30] [D][quietcool.timeline:679]: 491.482 tx rq
+[2026-12-21 15:01:30] [STATE] TX Count = 4.0
+[2026-12-21 15:01:30] [STATE] Diagnostic Timeline = 428.068 rx 91 x3; 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq
+[2026-12-21 15:01:30] [I][qc.rx:212]: RX #71: 6 bytes rssi=-54.5 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:01:30] [D][quietcool.timeline:679]: 491.610 wake
+[2026-12-21 15:01:30] [STATE] Last RX RSSI = -54.5
+[2026-12-21 15:01:30] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:30] [STATE] Diagnostic Timeline = 431.453 rx 92 x6; 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake
+[2026-12-21 15:01:30] [STATE] RX Valid Count = 71.0
+[2026-12-21 15:01:30] [I][qc.rx:212]: RX #72: 6 bytes rssi=-80.0 dBm snr=nan dB: CB.00.E0.C6.9C.9C (6)
+[2026-12-21 15:01:30] [D][quietcool.timeline:679]: 491.840 rx 9C
+[2026-12-21 15:01:30] [STATE] Last RX RSSI = -80.0
+[2026-12-21 15:01:30] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:30] [STATE] Diagnostic Timeline = 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C
+[2026-12-21 15:01:30] [I][qc.rx:212]: RX #73: 6 bytes rssi=-80.5 dBm snr=nan dB: CB.00.E0.C6.9C.9C (6)
+[2026-12-21 15:01:30] [D][quietcool.timeline:679]: 491.840 rx 9C x2
+[2026-12-21 15:01:30] [STATE] Last RX RSSI = -80.5
+[2026-12-21 15:01:30] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:30] [STATE] Diagnostic Timeline = 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x2
+[2026-12-21 15:01:30] [I][qc.rx:212]: RX #74: 6 bytes rssi=-79.5 dBm snr=nan dB: CB.00.E0.C6.9C.9C (6)
+[2026-12-21 15:01:30] [D][quietcool.timeline:679]: 491.840 rx 9C x3
+[2026-12-21 15:01:30] [STATE] Last RX RSSI = -79.5
+[2026-12-21 15:01:30] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:30] [STATE] Diagnostic Timeline = 443.210 wake x3; 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3
+[2026-12-21 15:01:31] [STATE] RX Valid Count = 74.0
+[2026-12-21 15:01:33] [I][qc.rx:212]: RX #75: 6 bytes rssi=-53.5 dBm snr=nan dB: CB.00.E0.C6.9F.9F (6)
+[2026-12-21 15:01:33] [D][quietcool.timeline:679]: 495.287 rx 9F
+[2026-12-21 15:01:34] [I][qc.rx:212]: RX #76: 6 bytes rssi=-53.0 dBm snr=nan dB: CB.00.E0.C6.9F.9F (6)
+[2026-12-21 15:01:34] [D][quietcool.timeline:679]: 495.287 rx 9F x2
+[2026-12-21 15:01:34] [STATE] Last RX RSSI = -53.0
+[2026-12-21 15:01:34] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:34] [STATE] Diagnostic Timeline = 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x2
+[2026-12-21 15:01:34] [STATE] Last Valid RX Frame = 0x9F
+[2026-12-21 15:01:34] [STATE] RX Valid Count = 75.0
+[2026-12-21 15:01:34] [I][qc.rx:212]: RX #77: 6 bytes rssi=-54.0 dBm snr=nan dB: CB.00.E0.C6.9F.9F (6)
+[2026-12-21 15:01:34] [D][quietcool.timeline:679]: 495.287 rx 9F x3
+[2026-12-21 15:01:34] [STATE] Last RX RSSI = -54.0
+[2026-12-21 15:01:34] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:34] [STATE] Diagnostic Timeline = 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x3
+[2026-12-21 15:01:34] [I][qc.rx:212]: RX #78: 6 bytes rssi=-80.5 dBm snr=nan dB: CB.00.E0.C6.9F.9F (6)
+[2026-12-21 15:01:34] [D][quietcool.timeline:679]: 495.287 rx 9F x4
+[2026-12-21 15:01:34] [STATE] Last RX RSSI = -80.5
+[2026-12-21 15:01:34] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:34] [STATE] Diagnostic Timeline = 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x4
+[2026-12-21 15:01:34] [I][qc.rx:212]: RX #79: 6 bytes rssi=-80.0 dBm snr=nan dB: CB.00.E0.C6.9F.9F (6)
+[2026-12-21 15:01:34] [D][quietcool.timeline:679]: 495.287 rx 9F x5
+[2026-12-21 15:01:34] [STATE] Last RX RSSI = -80.0
+[2026-12-21 15:01:34] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:34] [STATE] Diagnostic Timeline = 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x5
+[2026-12-21 15:01:34] [I][qc.rx:212]: RX #80: 6 bytes rssi=-80.5 dBm snr=nan dB: CB.00.E0.C6.9F.9F (6)
+[2026-12-21 15:01:34] [D][quietcool.timeline:679]: 495.287 rx 9F x6
+[2026-12-21 15:01:34] [STATE] Last RX RSSI = -80.5
+[2026-12-21 15:01:34] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:34] [STATE] Diagnostic Timeline = 443.654 rx 92 x3; 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x6
+[2026-12-21 15:01:35] [STATE] RX Valid Count = 80.0
+[2026-12-21 15:01:45] [I][qc.rx:212]: RX #81: 6 bytes rssi=-53.0 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:01:45] [D][quietcool.timeline:679]: 506.716 wake
+[2026-12-21 15:01:45] [I][qc.rx:212]: RX #82: 6 bytes rssi=-52.5 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:01:45] [D][quietcool.timeline:679]: 506.716 wake x2
+[2026-12-21 15:01:45] [STATE] Last RX RSSI = -52.5
+[2026-12-21 15:01:45] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:45] [STATE] Diagnostic Timeline = 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x6; 506.716 wake x2
+[2026-12-21 15:01:45] [STATE] RX Valid Count = 81.0
+[2026-12-21 15:01:45] [I][qc.rx:212]: RX #83: 6 bytes rssi=-52.0 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:01:45] [D][quietcool.timeline:679]: 506.716 wake x3
+[2026-12-21 15:01:45] [STATE] Last RX RSSI = -52.0
+[2026-12-21 15:01:45] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:45] [STATE] Diagnostic Timeline = 446.968 rx 94 x6; 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x6; 506.716 wake x3
+[2026-12-21 15:01:45] [I][qc.rx:212]: RX #84: 6 bytes rssi=-80.0 dBm snr=nan dB: CB.00.E0.C6.9F.9F (6)
+[2026-12-21 15:01:45] [D][quietcool.timeline:679]: 507.167 rx 9F
+[2026-12-21 15:01:45] [STATE] Last RX RSSI = -80.0
+[2026-12-21 15:01:45] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:45] [STATE] Diagnostic Timeline = 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x6; 506.716 wake x3; 507.167 rx 9F
+[2026-12-21 15:01:45] [I][qc.rx:212]: RX #85: 6 bytes rssi=-79.0 dBm snr=nan dB: CB.00.E0.C6.9F.9F (6)
+[2026-12-21 15:01:45] [D][quietcool.timeline:679]: 507.167 rx 9F x2
+[2026-12-21 15:01:46] [STATE] Last RX RSSI = -79.0
+[2026-12-21 15:01:46] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:46] [STATE] Diagnostic Timeline = 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x6; 506.716 wake x3; 507.167 rx 9F x2
+[2026-12-21 15:01:46] [I][qc.rx:212]: RX #86: 6 bytes rssi=-79.5 dBm snr=nan dB: CB.00.E0.C6.9F.9F (6)
+[2026-12-21 15:01:46] [D][quietcool.timeline:679]: 507.167 rx 9F x3
+[2026-12-21 15:01:46] [STATE] Last RX RSSI = -79.5
+[2026-12-21 15:01:46] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:46] [STATE] Diagnostic Timeline = 458.849 tx rq; 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x6; 506.716 wake x3; 507.167 rx 9F x3
+[2026-12-21 15:01:46] [STATE] RX Valid Count = 86.0
+[2026-12-21 15:01:49] [I][qc.rx:212]: RX #87: 6 bytes rssi=-52.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:01:49] [D][quietcool.timeline:679]: 510.491 rx 90
+[2026-12-21 15:01:49] [I][qc.rx:212]: RX #88: 6 bytes rssi=-53.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:01:49] [D][quietcool.timeline:679]: 510.491 rx 90 x2
+[2026-12-21 15:01:49] [STATE] Last RX RSSI = -53.0
+[2026-12-21 15:01:49] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:49] [STATE] Diagnostic Timeline = 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x6; 506.716 wake x3; 507.167 rx 9F x3; 510.491 rx 90 x2
+[2026-12-21 15:01:49] [STATE] Last Valid RX Frame = 0x90
+[2026-12-21 15:01:49] [STATE] RX Valid Count = 87.0
+[2026-12-21 15:01:49] [I][qc.rx:212]: RX #89: 6 bytes rssi=-53.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:01:49] [D][quietcool.timeline:679]: 510.491 rx 90 x3
+[2026-12-21 15:01:49] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:49] [STATE] Diagnostic Timeline = 459.269 wake x3; 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x6; 506.716 wake x3; 507.167 rx 9F x3; 510.491 rx 90 x3
+[2026-12-21 15:01:49] [I][qc.rx:212]: RX #90: 6 bytes rssi=-79.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:01:49] [D][quietcool.timeline:679]: 511.054 rx 90
+[2026-12-21 15:01:49] [STATE] Last RX RSSI = -79.0
+[2026-12-21 15:01:49] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:49] [STATE] Diagnostic Timeline = 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x6; 506.716 wake x3; 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90
+[2026-12-21 15:01:49] [I][qc.rx:212]: RX #91: 6 bytes rssi=-78.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:01:49] [D][quietcool.timeline:679]: 511.054 rx 90 x2
+[2026-12-21 15:01:49] [STATE] Last RX RSSI = -78.5
+[2026-12-21 15:01:49] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:49] [STATE] Diagnostic Timeline = 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x6; 506.716 wake x3; 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90 x2
+[2026-12-21 15:01:50] [I][qc.rx:212]: RX #92: 6 bytes rssi=-79.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:01:50] [D][quietcool.timeline:679]: 511.054 rx 90 x3
+[2026-12-21 15:01:50] [STATE] Last RX RSSI = -79.5
+[2026-12-21 15:01:50] [STATE] Timer Remaining = nan
+[2026-12-21 15:01:50] [STATE] Diagnostic Timeline = 459.502 rx 94; 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x6; 506.716 wake x3; 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90 x3
+[2026-12-21 15:01:50] [STATE] RX Valid Count = 92.0
+[2026-12-21 15:01:51] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-21 15:01:51] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-21 15:01:53] [STATE] Heap Free = 242712.0
+[2026-12-21 15:02:01] [D][quietcool.timeline:679]: 522.544 tx rq
+[2026-12-21 15:02:01] [STATE] TX Count = 5.0
+[2026-12-21 15:02:01] [STATE] Diagnostic Timeline = 460.732 wake x3; 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x6; 506.716 wake x3; 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90 x3; 522.544 tx rq
+[2026-12-21 15:02:01] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 15:02:01] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 15:02:01] [I][qc.rx:212]: RX #93: 6 bytes rssi=-79.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:02:01] [D][quietcool.timeline:679]: 522.937 rx 90*
+[2026-12-21 15:02:01] [STATE] Last RX RSSI = -79.0
+[2026-12-21 15:02:01] [STATE] Diagnostic Timeline = 461.183 rx 94 x3; 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x6; 506.716 wake x3; 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90 x3; 522.544 tx rq; 522.937 rx 90*
+[2026-12-21 15:02:01] [STATE] RX Valid Count = 93.0
+[2026-12-21 15:02:01] [I][qc.rx:212]: RX #94: 6 bytes rssi=-78.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:02:01] [D][quietcool.timeline:679]: 522.937 rx 90* x2
+[2026-12-21 15:02:01] [STATE] Last RX RSSI = -78.0
+[2026-12-21 15:02:01] [STATE] Diagnostic Timeline = 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x6; 506.716 wake x3; 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90 x3; 522.544 tx rq; 522.937 rx 90* x2
+[2026-12-21 15:02:01] [I][qc.rx:212]: RX #95: 6 bytes rssi=-79.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:02:01] [D][quietcool.timeline:679]: 523.196 rx 90
+[2026-12-21 15:02:01] [STATE] Last RX RSSI = -79.0
+[2026-12-21 15:02:01] [STATE] Diagnostic Timeline = 464.216 rx 98 x6; 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x6; 506.716 wake x3; 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90 x3; 522.544 tx rq; 522.937 rx 90* x2; 523.196 rx 90
+[2026-12-21 15:02:02] [STATE] RX Valid Count = 95.0
+[2026-12-21 15:02:11] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-21 15:02:11] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-21 15:02:13] [D][quietcool.timeline:679]: 534.368 tx rq
+[2026-12-21 15:02:13] [STATE] TX Count = 6.0
+[2026-12-21 15:02:13] [STATE] Diagnostic Timeline = 475.710 wake x3; 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x6; 506.716 wake x3; 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90 x3; 522.544 tx rq; 522.937 rx 90* x2; 523.196 rx 90; 534.368 tx rq
+[2026-12-21 15:02:13] [I][qc.rx:212]: RX #96: 6 bytes rssi=-80.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:02:13] [D][quietcool.timeline:679]: 534.759 rx 90*
+[2026-12-21 15:02:13] [STATE] Last RX RSSI = -80.5
+[2026-12-21 15:02:13] [STATE] Diagnostic Timeline = 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x6; 506.716 wake x3; 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90 x3; 522.544 tx rq; 522.937 rx 90* x2; 523.196 rx 90; 534.368 tx rq; 534.759 rx 90*
+[2026-12-21 15:02:13] [STATE] RX Valid Count = 96.0
+[2026-12-21 15:02:13] [I][qc.rx:212]: RX #97: 6 bytes rssi=-80.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:02:13] [D][quietcool.timeline:679]: 534.759 rx 90* x2
+[2026-12-21 15:02:13] [STATE] Diagnostic Timeline = 476.161 rx 98 x3; 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x6; 506.716 wake x3; 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90 x3; 522.544 tx rq; 522.937 rx 90* x2; 523.196 rx 90; 534.368 tx rq; 534.759 rx 90* x2
+[2026-12-21 15:02:13] [I][qc.rx:212]: RX #98: 6 bytes rssi=-79.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:02:13] [D][quietcool.timeline:679]: 535.019 rx 90
+[2026-12-21 15:02:13] [STATE] Last RX RSSI = -79.5
+[2026-12-21 15:02:13] [STATE] Diagnostic Timeline = 479.565 rx 9C x6; 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x6; 506.716 wake x3; 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90 x3; 522.544 tx rq; 522.937 rx 90* x2; 523.196 rx 90; 534.368 tx rq; 534.759 rx 90* x2; 535.019 rx 90
+[2026-12-21 15:02:14] [STATE] RX Valid Count = 98.0
+[2026-12-21 15:02:15] [D][quietcool.timeline:679]: 536.746 coff=1
+[2026-12-21 15:02:15] [STATE] Fan State Known = True
+[2026-12-21 15:02:15] [STATE] Timer State Known = True
+[2026-12-21 15:02:15] [STATE] Fan Confirmed Off = True
+[2026-12-21 15:02:15] [STATE] Timer Remaining = nan
+[2026-12-21 15:02:15] [STATE] Fan Evidence Source = recovery_query
+[2026-12-21 15:02:15] [STATE] Last Confirmed Fan State = off
+[2026-12-21 15:02:15] [STATE] Diagnostic Timeline = 491.482 tx rq; 491.610 wake; 491.840 rx 9C x3; 495.287 rx 9F x6; 506.716 wake x3; 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90 x3; 522.544 tx rq; 522.937 rx 90* x2; 523.196 rx 90; 534.368 tx rq; 534.759 rx 90* x2; 535.019 rx 90; 536.746 coff=1
+[2026-12-21 15:02:21] [STATE] Battery Voltage (x4.9) = 0.01
+[2026-12-21 15:02:21] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.002
+[2026-12-21 15:02:21] [STATE] Uptime = 542.892
+[2026-12-21 15:02:22] [STATE] Loop Stack Min Free = 9710.0
+[2026-12-21 15:02:31] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 15:02:31] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 15:03:01] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-21 15:03:01] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-21 15:03:11] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 15:03:11] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 15:03:20] [STATE] WiFi Signal = -47.0
+[2026-12-21 15:03:21] [STATE] Battery Voltage (x4.9) = 0.01
+[2026-12-21 15:03:21] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.002
+[2026-12-21 15:03:21] [STATE] Uptime = 602.892
+[2026-12-21 15:03:23] [D][wifi:2861]: Roam check skipped, signal good (-46 dBm, attempt 2/3)
+[2026-12-21 15:03:31] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-21 15:03:31] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-21 15:03:41] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 15:03:41] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 15:03:48] [I][qc.rx:212]: RX #99: 6 bytes rssi=-54.0 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:03:48] [D][quietcool.timeline:679]: 629.438 coff=0
+[2026-12-21 15:03:48] [D][quietcool.timeline:679]: 629.438 coff=0
+[2026-12-21 15:03:48] [I][qc.rx:212]: RX #100: 6 bytes rssi=-54.0 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:03:48] [D][quietcool.timeline:679]: 629.515 wake
+[2026-12-21 15:03:48] [STATE] Last RX RSSI = -54.0
+[2026-12-21 15:03:48] [STATE] Fan State Known = False
+[2026-12-21 15:03:48] [STATE] Timer State Known = False
+[2026-12-21 15:03:48] [STATE] Fan Confirmed Off = False
+[2026-12-21 15:03:48] [STATE] Timer Remaining = nan
+[2026-12-21 15:03:48] [STATE] Fan Evidence Source = unavailable
+[2026-12-21 15:03:48] [STATE] Last Confirmed Fan State = unknown
+[2026-12-21 15:03:48] [STATE] Diagnostic Timeline = 495.287 rx 9F x6; 506.716 wake x3; 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90 x3; 522.544 tx rq; 522.937 rx 90* x2; 523.196 rx 90; 534.368 tx rq; 534.759 rx 90* x2; 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake
+[2026-12-21 15:03:48] [STATE] RX Valid Count = 99.0
+[2026-12-21 15:03:48] [I][qc.rx:212]: RX #101: 6 bytes rssi=-54.0 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:03:48] [D][quietcool.timeline:679]: 629.515 wake x2
+[2026-12-21 15:03:48] [STATE] Timer Remaining = nan
+[2026-12-21 15:03:48] [STATE] Diagnostic Timeline = 495.287 rx 9F x6; 506.716 wake x3; 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90 x3; 522.544 tx rq; 522.937 rx 90* x2; 523.196 rx 90; 534.368 tx rq; 534.759 rx 90* x2; 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2
+[2026-12-21 15:03:48] [I][qc.rx:212]: RX #102: 6 bytes rssi=-78.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:03:48] [D][quietcool.timeline:679]: 629.885 rx 90
+[2026-12-21 15:03:48] [STATE] Last RX RSSI = -78.5
+[2026-12-21 15:03:48] [STATE] Timer Remaining = nan
+[2026-12-21 15:03:48] [STATE] Diagnostic Timeline = 506.716 wake x3; 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90 x3; 522.544 tx rq; 522.937 rx 90* x2; 523.196 rx 90; 534.368 tx rq; 534.759 rx 90* x2; 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90
+[2026-12-21 15:03:48] [I][qc.rx:212]: RX #103: 6 bytes rssi=-79.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:03:48] [D][quietcool.timeline:679]: 629.885 rx 90 x2
+[2026-12-21 15:03:48] [STATE] Last RX RSSI = -79.0
+[2026-12-21 15:03:48] [STATE] Timer Remaining = nan
+[2026-12-21 15:03:48] [STATE] Diagnostic Timeline = 506.716 wake x3; 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90 x3; 522.544 tx rq; 522.937 rx 90* x2; 523.196 rx 90; 534.368 tx rq; 534.759 rx 90* x2; 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x2
+[2026-12-21 15:03:48] [I][qc.rx:212]: RX #104: 6 bytes rssi=-77.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:03:48] [D][quietcool.timeline:679]: 629.885 rx 90 x3
+[2026-12-21 15:03:48] [STATE] Last RX RSSI = -77.5
+[2026-12-21 15:03:48] [STATE] Timer Remaining = nan
+[2026-12-21 15:03:48] [STATE] Diagnostic Timeline = 506.716 wake x3; 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90 x3; 522.544 tx rq; 522.937 rx 90* x2; 523.196 rx 90; 534.368 tx rq; 534.759 rx 90* x2; 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3
+[2026-12-21 15:03:49] [STATE] RX Valid Count = 104.0
+[2026-12-21 15:03:55] [I][qc.rx:212]: RX #105: 6 bytes rssi=-54.0 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:03:55] [D][quietcool.timeline:679]: 636.990 rx 94
+[2026-12-21 15:03:55] [I][qc.rx:212]: RX #106: 6 bytes rssi=-54.0 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:03:55] [D][quietcool.timeline:679]: 636.990 rx 94 x2
+[2026-12-21 15:03:55] [STATE] Last RX RSSI = -54.0
+[2026-12-21 15:03:55] [STATE] Timer Remaining = nan
+[2026-12-21 15:03:55] [STATE] Diagnostic Timeline = 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90 x3; 522.544 tx rq; 522.937 rx 90* x2; 523.196 rx 90; 534.368 tx rq; 534.759 rx 90* x2; 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x2
+[2026-12-21 15:03:55] [STATE] Last Valid RX Frame = 0x94
+[2026-12-21 15:03:55] [STATE] RX Valid Count = 105.0
+[2026-12-21 15:03:55] [I][qc.rx:212]: RX #107: 6 bytes rssi=-53.5 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:03:55] [D][quietcool.timeline:679]: 636.990 rx 94 x3
+[2026-12-21 15:03:55] [STATE] Last RX RSSI = -53.5
+[2026-12-21 15:03:55] [STATE] Timer Remaining = nan
+[2026-12-21 15:03:55] [STATE] Diagnostic Timeline = 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90 x3; 522.544 tx rq; 522.937 rx 90* x2; 523.196 rx 90; 534.368 tx rq; 534.759 rx 90* x2; 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x3
+[2026-12-21 15:03:56] [I][qc.rx:212]: RX #108: 6 bytes rssi=-76.0 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:03:56] [D][quietcool.timeline:679]: 636.990 rx 94 x4
+[2026-12-21 15:03:56] [STATE] Last RX RSSI = -76.0
+[2026-12-21 15:03:56] [STATE] Timer Remaining = nan
+[2026-12-21 15:03:56] [STATE] Diagnostic Timeline = 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90 x3; 522.544 tx rq; 522.937 rx 90* x2; 523.196 rx 90; 534.368 tx rq; 534.759 rx 90* x2; 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x4
+[2026-12-21 15:03:56] [I][qc.rx:212]: RX #109: 6 bytes rssi=-76.5 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:03:56] [D][quietcool.timeline:679]: 636.990 rx 94 x5
+[2026-12-21 15:03:56] [STATE] Last RX RSSI = -76.5
+[2026-12-21 15:03:56] [STATE] Timer Remaining = nan
+[2026-12-21 15:03:56] [STATE] Diagnostic Timeline = 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90 x3; 522.544 tx rq; 522.937 rx 90* x2; 523.196 rx 90; 534.368 tx rq; 534.759 rx 90* x2; 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x5
+[2026-12-21 15:03:56] [I][qc.rx:212]: RX #110: 6 bytes rssi=-76.5 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:03:56] [D][quietcool.timeline:679]: 636.990 rx 94 x6
+[2026-12-21 15:03:56] [STATE] Timer Remaining = nan
+[2026-12-21 15:03:56] [STATE] Diagnostic Timeline = 507.167 rx 9F x3; 510.491 rx 90 x3; 511.054 rx 90 x3; 522.544 tx rq; 522.937 rx 90* x2; 523.196 rx 90; 534.368 tx rq; 534.759 rx 90* x2; 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x6
+[2026-12-21 15:03:56] [STATE] RX Valid Count = 110.0
+[2026-12-21 15:04:07] [D][quietcool.timeline:679]: 648.868 tx rq
+[2026-12-21 15:04:07] [STATE] TX Count = 7.0
+[2026-12-21 15:04:07] [STATE] Diagnostic Timeline = 510.491 rx 90 x3; 511.054 rx 90 x3; 522.544 tx rq; 522.937 rx 90* x2; 523.196 rx 90; 534.368 tx rq; 534.759 rx 90* x2; 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x6; 648.868 tx rq
+[2026-12-21 15:04:07] [I][qc.rx:212]: RX #111: 6 bytes rssi=-80.0 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:04:07] [D][quietcool.timeline:679]: 649.260 rx 94*
+[2026-12-21 15:04:08] [STATE] Last RX RSSI = -80.0
+[2026-12-21 15:04:08] [STATE] Diagnostic Timeline = 511.054 rx 90 x3; 522.544 tx rq; 522.937 rx 90* x2; 523.196 rx 90; 534.368 tx rq; 534.759 rx 90* x2; 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94*
+[2026-12-21 15:04:08] [STATE] RX Valid Count = 111.0
+[2026-12-21 15:04:08] [I][qc.rx:212]: RX #112: 6 bytes rssi=-80.5 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:04:08] [D][quietcool.timeline:679]: 649.260 rx 94* x2
+[2026-12-21 15:04:08] [STATE] Last RX RSSI = -80.5
+[2026-12-21 15:04:08] [STATE] Diagnostic Timeline = 511.054 rx 90 x3; 522.544 tx rq; 522.937 rx 90* x2; 523.196 rx 90; 534.368 tx rq; 534.759 rx 90* x2; 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94* x2
+[2026-12-21 15:04:08] [I][qc.rx:212]: RX #113: 6 bytes rssi=-80.5 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:04:08] [D][quietcool.timeline:679]: 649.520 rx 94
+[2026-12-21 15:04:08] [STATE] Diagnostic Timeline = 522.544 tx rq; 522.937 rx 90* x2; 523.196 rx 90; 534.368 tx rq; 534.759 rx 90* x2; 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94
+[2026-12-21 15:04:09] [STATE] RX Valid Count = 113.0
+[2026-12-21 15:04:19] [D][quietcool.timeline:679]: 660.687 tx rq
+[2026-12-21 15:04:19] [STATE] TX Count = 8.0
+[2026-12-21 15:04:19] [STATE] Diagnostic Timeline = 522.937 rx 90* x2; 523.196 rx 90; 534.368 tx rq; 534.759 rx 90* x2; 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq
+[2026-12-21 15:04:19] [I][qc.rx:212]: RX #114: 6 bytes rssi=-82.0 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:04:19] [D][quietcool.timeline:679]: 661.080 rx 94*
+[2026-12-21 15:04:19] [STATE] Last RX RSSI = -82.0
+[2026-12-21 15:04:19] [STATE] Diagnostic Timeline = 523.196 rx 90; 534.368 tx rq; 534.759 rx 90* x2; 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94*
+[2026-12-21 15:04:19] [STATE] RX Valid Count = 114.0
+[2026-12-21 15:04:19] [I][qc.rx:212]: RX #115: 6 bytes rssi=-81.0 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:04:19] [D][quietcool.timeline:679]: 661.080 rx 94* x2
+[2026-12-21 15:04:19] [STATE] Last RX RSSI = -81.0
+[2026-12-21 15:04:19] [STATE] Diagnostic Timeline = 523.196 rx 90; 534.368 tx rq; 534.759 rx 90* x2; 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2
+[2026-12-21 15:04:19] [I][qc.rx:212]: RX #116: 6 bytes rssi=-81.0 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:04:19] [D][quietcool.timeline:679]: 661.338 rx 94
+[2026-12-21 15:04:20] [STATE] Diagnostic Timeline = 534.368 tx rq; 534.759 rx 90* x2; 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94
+[2026-12-21 15:04:20] [STATE] WiFi Signal = -49.0
+[2026-12-21 15:04:20] [STATE] RX Valid Count = 116.0
+[2026-12-21 15:04:21] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-21 15:04:21] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-21 15:04:21] [STATE] Uptime = 662.892
+[2026-12-21 15:04:21] [STATE] QuietCool Fan = True
+[2026-12-21 15:04:21] [STATE] Fan Timer = 4 hours
+[2026-12-21 15:04:21] [STATE] Fan State Known = True
+[2026-12-21 15:04:21] [STATE] Timer State Known = True
+[2026-12-21 15:04:21] [STATE] Timer Remaining = nan
+[2026-12-21 15:04:21] [STATE] Fan Evidence Source = recovery_query
+[2026-12-21 15:04:21] [STATE] Last Confirmed Fan State = low 4h
+[2026-12-21 15:04:51] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 15:04:51] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 15:05:01] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-21 15:05:01] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-21 15:05:11] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 15:05:11] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 15:05:16] [I][qc.rx:212]: RX #117: 6 bytes rssi=-54.5 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:05:16] [D][quietcool.timeline:679]: 717.875 wake
+[2026-12-21 15:05:16] [I][qc.rx:212]: RX #118: 6 bytes rssi=-55.5 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:05:16] [D][quietcool.timeline:679]: 717.875 wake x2
+[2026-12-21 15:05:16] [STATE] Last RX RSSI = -55.5
+[2026-12-21 15:05:16] [STATE] Fan State Known = False
+[2026-12-21 15:05:16] [STATE] Timer State Known = False
+[2026-12-21 15:05:16] [STATE] Timer Remaining = nan
+[2026-12-21 15:05:16] [STATE] Fan Evidence Source = unavailable
+[2026-12-21 15:05:16] [STATE] Last Confirmed Fan State = unknown
+[2026-12-21 15:05:16] [STATE] Diagnostic Timeline = 534.759 rx 90* x2; 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x2
+[2026-12-21 15:05:16] [STATE] RX Valid Count = 117.0
+[2026-12-21 15:05:16] [I][qc.rx:212]: RX #119: 6 bytes rssi=-54.0 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:05:16] [D][quietcool.timeline:679]: 717.875 wake x3
+[2026-12-21 15:05:16] [STATE] Last RX RSSI = -54.0
+[2026-12-21 15:05:16] [STATE] Timer Remaining = nan
+[2026-12-21 15:05:16] [STATE] Diagnostic Timeline = 534.759 rx 90* x2; 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3
+[2026-12-21 15:05:16] [I][qc.rx:212]: RX #120: 6 bytes rssi=-80.5 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:05:16] [D][quietcool.timeline:679]: 718.326 rx 94
+[2026-12-21 15:05:17] [STATE] Last RX RSSI = -80.5
+[2026-12-21 15:05:17] [STATE] Timer Remaining = nan
+[2026-12-21 15:05:17] [STATE] Diagnostic Timeline = 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94
+[2026-12-21 15:05:17] [I][qc.rx:212]: RX #121: 6 bytes rssi=-78.5 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:05:17] [D][quietcool.timeline:679]: 718.326 rx 94 x2
+[2026-12-21 15:05:17] [I][qc.rx:212]: RX #122: 6 bytes rssi=-79.5 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:05:17] [D][quietcool.timeline:679]: 718.326 rx 94 x3
+[2026-12-21 15:05:17] [STATE] Last RX RSSI = -79.5
+[2026-12-21 15:05:17] [STATE] Timer Remaining = nan
+[2026-12-21 15:05:17] [STATE] Diagnostic Timeline = 535.019 rx 90; 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3
+[2026-12-21 15:05:17] [STATE] RX Valid Count = 122.0
+[2026-12-21 15:05:20] [I][qc.rx:212]: RX #123: 6 bytes rssi=-53.0 dBm snr=nan dB: CB.00.E0.C6.34.34 (6)
+[2026-12-21 15:05:20] [D][quietcool.timeline:679]: 721.690 rx 34
+[2026-12-21 15:05:20] [I][qc.rx:212]: RX #124: 6 bytes rssi=-53.0 dBm snr=nan dB: CB.00.E0.C6.34.34 (6)
+[2026-12-21 15:05:20] [D][quietcool.timeline:679]: 721.690 rx 34 x2
+[2026-12-21 15:05:20] [STATE] Last RX RSSI = -53.0
+[2026-12-21 15:05:20] [STATE] Timer Remaining = nan
+[2026-12-21 15:05:20] [STATE] Diagnostic Timeline = 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x2
+[2026-12-21 15:05:20] [STATE] Last Valid RX Frame = 0x34
+[2026-12-21 15:05:20] [STATE] RX Valid Count = 123.0
+[2026-12-21 15:05:20] [I][qc.rx:212]: RX #125: 6 bytes rssi=-52.5 dBm snr=nan dB: CB.00.E0.C6.34.34 (6)
+[2026-12-21 15:05:20] [D][quietcool.timeline:679]: 721.690 rx 34 x3
+[2026-12-21 15:05:20] [STATE] Last RX RSSI = -52.5
+[2026-12-21 15:05:20] [STATE] Timer Remaining = nan
+[2026-12-21 15:05:20] [STATE] Diagnostic Timeline = 536.746 coff=1; 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3
+[2026-12-21 15:05:20] [STATE] WiFi Signal = -56.0
+[2026-12-21 15:05:20] [I][qc.rx:212]: RX #126: 6 bytes rssi=-79.5 dBm snr=nan dB: CB.00.E0.C6.B4.B4 (6)
+[2026-12-21 15:05:20] [D][quietcool.timeline:679]: 722.253 rx B4
+[2026-12-21 15:05:21] [STATE] Last RX RSSI = -79.5
+[2026-12-21 15:05:21] [STATE] Timer Remaining = nan
+[2026-12-21 15:05:21] [STATE] Diagnostic Timeline = 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4
+[2026-12-21 15:05:21] [STATE] Last Valid RX Frame = 0xB4
+[2026-12-21 15:05:21] [I][qc.rx:212]: RX #127: 6 bytes rssi=-78.5 dBm snr=nan dB: CB.00.E0.C6.B4.B4 (6)
+[2026-12-21 15:05:21] [D][quietcool.timeline:679]: 722.253 rx B4 x2
+[2026-12-21 15:05:21] [STATE] Last RX RSSI = -78.5
+[2026-12-21 15:05:21] [STATE] Timer Remaining = nan
+[2026-12-21 15:05:21] [STATE] Diagnostic Timeline = 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x2
+[2026-12-21 15:05:21] [I][qc.rx:212]: RX #128: 6 bytes rssi=-79.5 dBm snr=nan dB: CB.00.E0.C6.B4.B4 (6)
+[2026-12-21 15:05:21] [D][quietcool.timeline:679]: 722.253 rx B4 x3
+[2026-12-21 15:05:21] [STATE] Last RX RSSI = -79.5
+[2026-12-21 15:05:21] [STATE] Timer Remaining = nan
+[2026-12-21 15:05:21] [STATE] Diagnostic Timeline = 629.436 wake; 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3
+[2026-12-21 15:05:21] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-21 15:05:21] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-21 15:05:21] [STATE] RX Valid Count = 128.0
+[2026-12-21 15:05:21] [STATE] Uptime = 722.892
+[2026-12-21 15:05:31] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 15:05:31] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 15:05:32] [D][quietcool.timeline:679]: 733.722 tx rq
+[2026-12-21 15:05:32] [STATE] TX Count = 9.0
+[2026-12-21 15:05:32] [STATE] Diagnostic Timeline = 629.438 coff=0; 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq
+[2026-12-21 15:05:32] [I][qc.rx:212]: RX #129: 6 bytes rssi=-75.5 dBm snr=nan dB: CB.00.E0.C6.B4.B4 (6)
+[2026-12-21 15:05:32] [D][quietcool.timeline:679]: 734.113 rx B4*
+[2026-12-21 15:05:32] [STATE] Last RX RSSI = -75.5
+[2026-12-21 15:05:32] [STATE] Diagnostic Timeline = 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4*
+[2026-12-21 15:05:32] [STATE] RX Valid Count = 129.0
+[2026-12-21 15:05:32] [I][qc.rx:212]: RX #130: 6 bytes rssi=-77.0 dBm snr=nan dB: CB.00.E0.C6.B4.B4 (6)
+[2026-12-21 15:05:32] [D][quietcool.timeline:679]: 734.113 rx B4* x2
+[2026-12-21 15:05:32] [STATE] Last RX RSSI = -77.0
+[2026-12-21 15:05:32] [STATE] Diagnostic Timeline = 629.515 wake x2; 629.885 rx 90 x3; 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2
+[2026-12-21 15:05:33] [I][qc.rx:212]: RX #131: 6 bytes rssi=-75.5 dBm snr=nan dB: CB.00.E0.C6.B4.B4 (6)
+[2026-12-21 15:05:33] [D][quietcool.timeline:679]: 734.375 rx B4
+[2026-12-21 15:05:33] [STATE] Last RX RSSI = -75.5
+[2026-12-21 15:05:33] [STATE] Diagnostic Timeline = 629.885 rx 90 x3; 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4
+[2026-12-21 15:05:33] [STATE] RX Valid Count = 131.0
+[2026-12-21 15:05:42] [I][qc.rx:212]: RX #132: 6 bytes rssi=-55.5 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:05:42] [D][quietcool.timeline:679]: 743.581 wake
+[2026-12-21 15:05:42] [I][qc.rx:212]: RX #133: 6 bytes rssi=-56.0 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:05:42] [D][quietcool.timeline:679]: 743.581 wake x2
+[2026-12-21 15:05:42] [STATE] Last RX RSSI = -56.0
+[2026-12-21 15:05:42] [STATE] Timer Remaining = nan
+[2026-12-21 15:05:42] [STATE] Diagnostic Timeline = 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x2
+[2026-12-21 15:05:42] [STATE] RX Valid Count = 132.0
+[2026-12-21 15:05:42] [I][qc.rx:212]: RX #134: 6 bytes rssi=-55.5 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:05:42] [D][quietcool.timeline:679]: 743.581 wake x3
+[2026-12-21 15:05:42] [STATE] Last RX RSSI = -55.5
+[2026-12-21 15:05:42] [STATE] Timer Remaining = nan
+[2026-12-21 15:05:42] [STATE] Diagnostic Timeline = 636.990 rx 94 x6; 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3
+[2026-12-21 15:05:42] [I][qc.rx:212]: RX #135: 6 bytes rssi=-75.0 dBm snr=nan dB: CB.00.E0.C6.B4.B4 (6)
+[2026-12-21 15:05:42] [D][quietcool.timeline:679]: 744.031 rx B4
+[2026-12-21 15:05:42] [STATE] Last RX RSSI = -75.0
+[2026-12-21 15:05:42] [STATE] Timer Remaining = nan
+[2026-12-21 15:05:42] [STATE] Diagnostic Timeline = 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4
+[2026-12-21 15:05:42] [I][qc.rx:212]: RX #136: 6 bytes rssi=-75.0 dBm snr=nan dB: CB.00.E0.C6.B4.B4 (6)
+[2026-12-21 15:05:42] [D][quietcool.timeline:679]: 744.031 rx B4 x2
+[2026-12-21 15:05:42] [STATE] Timer Remaining = nan
+[2026-12-21 15:05:42] [STATE] Diagnostic Timeline = 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x2
+[2026-12-21 15:05:42] [I][qc.rx:212]: RX #137: 6 bytes rssi=-76.5 dBm snr=nan dB: CB.00.E0.C6.B4.B4 (6)
+[2026-12-21 15:05:42] [D][quietcool.timeline:679]: 744.031 rx B4 x3
+[2026-12-21 15:05:43] [STATE] Last RX RSSI = -76.5
+[2026-12-21 15:05:43] [STATE] Timer Remaining = nan
+[2026-12-21 15:05:43] [STATE] Diagnostic Timeline = 648.868 tx rq; 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3
+[2026-12-21 15:05:43] [STATE] RX Valid Count = 137.0
+[2026-12-21 15:05:46] [I][qc.rx:212]: RX #138: 6 bytes rssi=-55.5 dBm snr=nan dB: CB.00.E0.C6.14.14 (6)
+[2026-12-21 15:05:46] [D][quietcool.timeline:679]: 747.951 rx 14
+[2026-12-21 15:05:46] [I][qc.rx:212]: RX #139: 6 bytes rssi=-55.0 dBm snr=nan dB: CB.00.E0.C6.14.14 (6)
+[2026-12-21 15:05:46] [D][quietcool.timeline:679]: 747.951 rx 14 x2
+[2026-12-21 15:05:46] [STATE] Last RX RSSI = -55.0
+[2026-12-21 15:05:46] [STATE] Timer Remaining = nan
+[2026-12-21 15:05:46] [STATE] Diagnostic Timeline = 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x2
+[2026-12-21 15:05:46] [STATE] Last Valid RX Frame = 0x14
+[2026-12-21 15:05:46] [STATE] RX Valid Count = 138.0
+[2026-12-21 15:05:46] [I][qc.rx:212]: RX #140: 6 bytes rssi=-55.5 dBm snr=nan dB: CB.00.E0.C6.14.14 (6)
+[2026-12-21 15:05:46] [D][quietcool.timeline:679]: 747.951 rx 14 x3
+[2026-12-21 15:05:46] [STATE] Last RX RSSI = -55.5
+[2026-12-21 15:05:46] [STATE] Timer Remaining = nan
+[2026-12-21 15:05:46] [STATE] Diagnostic Timeline = 649.260 rx 94* x2; 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3
+[2026-12-21 15:05:47] [I][qc.rx:212]: RX #141: 6 bytes rssi=-79.0 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:05:47] [D][quietcool.timeline:679]: 748.567 rx 94
+[2026-12-21 15:05:47] [STATE] Last RX RSSI = -79.0
+[2026-12-21 15:05:47] [STATE] Timer Remaining = nan
+[2026-12-21 15:05:47] [STATE] Diagnostic Timeline = 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94
+[2026-12-21 15:05:47] [STATE] Last Valid RX Frame = 0x94
+[2026-12-21 15:05:47] [I][qc.rx:212]: RX #142: 6 bytes rssi=-79.0 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:05:47] [D][quietcool.timeline:679]: 748.567 rx 94 x2
+[2026-12-21 15:05:47] [STATE] Timer Remaining = nan
+[2026-12-21 15:05:47] [STATE] Diagnostic Timeline = 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x2
+[2026-12-21 15:05:47] [I][qc.rx:212]: RX #143: 6 bytes rssi=-79.5 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:05:47] [D][quietcool.timeline:679]: 748.567 rx 94 x3
+[2026-12-21 15:05:47] [STATE] Last RX RSSI = -79.5
+[2026-12-21 15:05:47] [STATE] Timer Remaining = nan
+[2026-12-21 15:05:47] [STATE] Diagnostic Timeline = 649.520 rx 94; 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3
+[2026-12-21 15:05:47] [STATE] RX Valid Count = 143.0
+[2026-12-21 15:05:51] [STATE] Battery Voltage (x4.9) = 0.01
+[2026-12-21 15:05:51] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.002
+[2026-12-21 15:05:58] [D][quietcool.timeline:679]: 760.060 tx rq
+[2026-12-21 15:05:58] [STATE] TX Count = 10.0
+[2026-12-21 15:05:58] [STATE] Diagnostic Timeline = 660.687 tx rq; 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq
+[2026-12-21 15:05:59] [I][qc.rx:212]: RX #144: 6 bytes rssi=-80.5 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:05:59] [D][quietcool.timeline:679]: 760.451 rx 94*
+[2026-12-21 15:05:59] [STATE] Last RX RSSI = -80.5
+[2026-12-21 15:05:59] [STATE] Diagnostic Timeline = 661.080 rx 94* x2; 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94*
+[2026-12-21 15:05:59] [STATE] RX Valid Count = 144.0
+[2026-12-21 15:05:59] [I][qc.rx:212]: RX #145: 6 bytes rssi=-80.0 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:05:59] [D][quietcool.timeline:679]: 760.451 rx 94* x2
+[2026-12-21 15:05:59] [STATE] Last RX RSSI = -80.0
+[2026-12-21 15:05:59] [STATE] Diagnostic Timeline = 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94* x2
+[2026-12-21 15:05:59] [I][qc.rx:212]: RX #146: 6 bytes rssi=-82.0 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:05:59] [D][quietcool.timeline:679]: 760.711 rx 94
+[2026-12-21 15:05:59] [STATE] Last RX RSSI = -82.0
+[2026-12-21 15:05:59] [STATE] Diagnostic Timeline = 661.338 rx 94; 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94
+[2026-12-21 15:06:00] [STATE] RX Valid Count = 146.0
+[2026-12-21 15:06:11] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-21 15:06:11] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-21 15:06:20] [STATE] WiFi Signal = -54.0
+[2026-12-21 15:06:21] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 15:06:21] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 15:06:21] [STATE] Uptime = 782.892
+[2026-12-21 15:06:23] [STATE] Heap Free = 242676.0
+[2026-12-21 15:06:53] [STATE] Heap Free = 242712.0
+[2026-12-21 15:07:21] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-21 15:07:21] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-21 15:07:21] [STATE] Uptime = 842.892
+[2026-12-21 15:07:23] [STATE] Heap Free = 242676.0
+[2026-12-21 15:07:31] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 15:07:31] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 15:07:41] [STATE] Battery Voltage (x4.9) = 0.01
+[2026-12-21 15:07:41] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.002
+[2026-12-21 15:07:51] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 15:07:51] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 15:07:53] [STATE] Heap Free = 242712.0
+[2026-12-21 15:08:11] [STATE] Battery Voltage (x4.9) = 0.015
+[2026-12-21 15:08:11] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.003
+[2026-12-21 15:08:20] [STATE] WiFi Signal = -53.0
+[2026-12-21 15:08:21] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-21 15:08:21] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-21 15:08:21] [STATE] Uptime = 902.892
+[2026-12-21 15:08:23] [STATE] Heap Free = 242676.0
+[2026-12-21 15:08:23] [D][wifi:2866]: Roam scan (-54 dBm, attempt 3/3)
+[2026-12-21 15:08:24] [D][quietcool.timeline:679]: 905.312 tx hb
+[2026-12-21 15:08:24] [STATE] TX Count = 11.0
+[2026-12-21 15:08:24] [STATE] Diagnostic Timeline = 717.875 wake x3; 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb
+[2026-12-21 15:08:24] [I][qc.rx:212]: RX #147: 6 bytes rssi=-80.5 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:08:24] [D][quietcool.timeline:679]: 905.694 rx 94*
+[2026-12-21 15:08:24] [STATE] Last RX RSSI = -80.5
+[2026-12-21 15:08:24] [STATE] Diagnostic Timeline = 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb; 905.694 rx 94*
+[2026-12-21 15:08:24] [STATE] RX Valid Count = 147.0
+[2026-12-21 15:08:24] [I][qc.rx:212]: RX #148: 6 bytes rssi=-81.5 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:08:24] [D][quietcool.timeline:679]: 905.694 rx 94* x2
+[2026-12-21 15:08:24] [STATE] Last RX RSSI = -81.5
+[2026-12-21 15:08:24] [STATE] Fan State Known = True
+[2026-12-21 15:08:24] [STATE] Timer State Known = True
+[2026-12-21 15:08:24] [STATE] Timer Remaining = nan
+[2026-12-21 15:08:24] [STATE] Fan Evidence Source = heartbeat_query
+[2026-12-21 15:08:24] [STATE] Last Confirmed Fan State = low 4h
+[2026-12-21 15:08:24] [STATE] Diagnostic Timeline = 718.326 rx 94 x3; 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb; 905.694 rx 94* x2
+[2026-12-21 15:08:24] [I][qc.rx:212]: RX #149: 6 bytes rssi=-81.5 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:08:24] [D][quietcool.timeline:679]: 905.953 rx 94
+[2026-12-21 15:08:24] [STATE] Diagnostic Timeline = 721.690 rx 34 x3; 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb; 905.694 rx 94* x2; 905.953 rx 94
+[2026-12-21 15:08:25] [STATE] RX Valid Count = 149.0
+[2026-12-21 15:08:41] [STATE] Battery Voltage (x4.9) = 0.01
+[2026-12-21 15:08:41] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.002
+[2026-12-21 15:08:51] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-21 15:08:51] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-21 15:08:53] [STATE] Heap Free = 242712.0
+[2026-12-21 15:09:01] [STATE] Battery Voltage (x4.9) = 0.01
+[2026-12-21 15:09:01] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.002
+[2026-12-21 15:09:13] [I][qc.rx:212]: RX #150: 6 bytes rssi=-54.0 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:09:13] [D][quietcool.timeline:679]: 955.229 wake
+[2026-12-21 15:09:13] [I][qc.rx:212]: RX #151: 6 bytes rssi=-54.0 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:09:13] [D][quietcool.timeline:679]: 955.229 wake x2
+[2026-12-21 15:09:13] [STATE] Last RX RSSI = -54.0
+[2026-12-21 15:09:13] [STATE] Fan State Known = False
+[2026-12-21 15:09:13] [STATE] Timer State Known = False
+[2026-12-21 15:09:13] [STATE] Timer Remaining = nan
+[2026-12-21 15:09:13] [STATE] Fan Evidence Source = unavailable
+[2026-12-21 15:09:13] [STATE] Last Confirmed Fan State = unknown
+[2026-12-21 15:09:13] [STATE] Diagnostic Timeline = 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb; 905.694 rx 94* x2; 905.953 rx 94; 955.229 wake x2
+[2026-12-21 15:09:13] [STATE] RX Valid Count = 150.0
+[2026-12-21 15:09:14] [I][qc.rx:212]: RX #152: 6 bytes rssi=-54.5 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:09:14] [D][quietcool.timeline:679]: 955.229 wake x3
+[2026-12-21 15:09:14] [STATE] Last RX RSSI = -54.5
+[2026-12-21 15:09:14] [STATE] Timer Remaining = nan
+[2026-12-21 15:09:14] [STATE] Diagnostic Timeline = 722.253 rx B4 x3; 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb; 905.694 rx 94* x2; 905.953 rx 94; 955.229 wake x3
+[2026-12-21 15:09:14] [I][qc.rx:212]: RX #153: 6 bytes rssi=-80.5 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:09:14] [D][quietcool.timeline:679]: 955.679 rx 94
+[2026-12-21 15:09:14] [STATE] Last RX RSSI = -80.5
+[2026-12-21 15:09:14] [STATE] Timer Remaining = nan
+[2026-12-21 15:09:14] [STATE] Diagnostic Timeline = 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb; 905.694 rx 94* x2; 905.953 rx 94; 955.229 wake x3; 955.679 rx 94
+[2026-12-21 15:09:14] [I][qc.rx:212]: RX #154: 6 bytes rssi=-79.5 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:09:14] [D][quietcool.timeline:679]: 955.679 rx 94 x2
+[2026-12-21 15:09:14] [STATE] Last RX RSSI = -79.5
+[2026-12-21 15:09:14] [STATE] Timer Remaining = nan
+[2026-12-21 15:09:14] [STATE] Diagnostic Timeline = 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb; 905.694 rx 94* x2; 905.953 rx 94; 955.229 wake x3; 955.679 rx 94 x2
+[2026-12-21 15:09:14] [I][qc.rx:212]: RX #155: 6 bytes rssi=-81.5 dBm snr=nan dB: CB.00.E0.C6.94.94 (6)
+[2026-12-21 15:09:14] [D][quietcool.timeline:679]: 955.679 rx 94 x3
+[2026-12-21 15:09:14] [STATE] Last RX RSSI = -81.5
+[2026-12-21 15:09:14] [STATE] Timer Remaining = nan
+[2026-12-21 15:09:14] [STATE] Diagnostic Timeline = 733.722 tx rq; 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb; 905.694 rx 94* x2; 905.953 rx 94; 955.229 wake x3; 955.679 rx 94 x3
+[2026-12-21 15:09:15] [STATE] RX Valid Count = 155.0
+[2026-12-21 15:09:19] [I][qc.rx:212]: RX #156: 6 bytes rssi=-51.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:09:19] [D][quietcool.timeline:679]: 961.288 rx 90
+[2026-12-21 15:09:20] [I][qc.rx:212]: RX #157: 6 bytes rssi=-51.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:09:20] [D][quietcool.timeline:679]: 961.288 rx 90 x2
+[2026-12-21 15:09:20] [STATE] Last RX RSSI = -51.5
+[2026-12-21 15:09:20] [STATE] Timer Remaining = nan
+[2026-12-21 15:09:20] [STATE] Diagnostic Timeline = 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb; 905.694 rx 94* x2; 905.953 rx 94; 955.229 wake x3; 955.679 rx 94 x3; 961.288 rx 90 x2
+[2026-12-21 15:09:20] [STATE] Last Valid RX Frame = 0x90
+[2026-12-21 15:09:20] [STATE] RX Valid Count = 156.0
+[2026-12-21 15:09:20] [I][qc.rx:212]: RX #158: 6 bytes rssi=-51.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:09:20] [D][quietcool.timeline:679]: 961.288 rx 90 x3
+[2026-12-21 15:09:20] [STATE] Timer Remaining = nan
+[2026-12-21 15:09:20] [STATE] Diagnostic Timeline = 734.113 rx B4* x2; 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb; 905.694 rx 94* x2; 905.953 rx 94; 955.229 wake x3; 955.679 rx 94 x3; 961.288 rx 90 x3
+[2026-12-21 15:09:20] [I][qc.rx:212]: RX #159: 6 bytes rssi=-80.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:09:20] [D][quietcool.timeline:679]: 961.852 rx 90
+[2026-12-21 15:09:20] [STATE] Last RX RSSI = -80.5
+[2026-12-21 15:09:20] [STATE] Timer Remaining = nan
+[2026-12-21 15:09:20] [STATE] Diagnostic Timeline = 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb; 905.694 rx 94* x2; 905.953 rx 94; 955.229 wake x3; 955.679 rx 94 x3; 961.288 rx 90 x3; 961.852 rx 90
+[2026-12-21 15:09:20] [I][qc.rx:212]: RX #160: 6 bytes rssi=-80.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:09:20] [D][quietcool.timeline:679]: 961.852 rx 90 x2
+[2026-12-21 15:09:20] [STATE] Timer Remaining = nan
+[2026-12-21 15:09:20] [STATE] Diagnostic Timeline = 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb; 905.694 rx 94* x2; 905.953 rx 94; 955.229 wake x3; 955.679 rx 94 x3; 961.288 rx 90 x3; 961.852 rx 90 x2
+[2026-12-21 15:09:20] [STATE] WiFi Signal = -52.0
+[2026-12-21 15:09:20] [I][qc.rx:212]: RX #161: 6 bytes rssi=-80.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:09:20] [D][quietcool.timeline:679]: 961.852 rx 90 x3
+[2026-12-21 15:09:20] [STATE] Last RX RSSI = -80.0
+[2026-12-21 15:09:20] [STATE] Timer Remaining = nan
+[2026-12-21 15:09:20] [STATE] Diagnostic Timeline = 734.375 rx B4; 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb; 905.694 rx 94* x2; 905.953 rx 94; 955.229 wake x3; 955.679 rx 94 x3; 961.288 rx 90 x3; 961.852 rx 90 x3
+[2026-12-21 15:09:21] [STATE] RX Valid Count = 161.0
+[2026-12-21 15:09:21] [STATE] Uptime = 962.892
+[2026-12-21 15:09:31] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 15:09:31] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 15:09:32] [D][quietcool.timeline:679]: 973.318 tx rq
+[2026-12-21 15:09:32] [STATE] TX Count = 12.0
+[2026-12-21 15:09:32] [STATE] Diagnostic Timeline = 743.581 wake x3; 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb; 905.694 rx 94* x2; 905.953 rx 94; 955.229 wake x3; 955.679 rx 94 x3; 961.288 rx 90 x3; 961.852 rx 90 x3; 973.318 tx rq
+[2026-12-21 15:09:32] [I][qc.rx:212]: RX #162: 6 bytes rssi=-80.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:09:32] [D][quietcool.timeline:679]: 973.713 rx 90*
+[2026-12-21 15:09:32] [STATE] Last RX RSSI = -80.5
+[2026-12-21 15:09:32] [STATE] Diagnostic Timeline = 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb; 905.694 rx 94* x2; 905.953 rx 94; 955.229 wake x3; 955.679 rx 94 x3; 961.288 rx 90 x3; 961.852 rx 90 x3; 973.318 tx rq; 973.713 rx 90*
+[2026-12-21 15:09:32] [STATE] RX Valid Count = 162.0
+[2026-12-21 15:09:32] [I][qc.rx:212]: RX #163: 6 bytes rssi=-79.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:09:32] [D][quietcool.timeline:679]: 973.713 rx 90* x2
+[2026-12-21 15:09:32] [STATE] Last RX RSSI = -79.5
+[2026-12-21 15:09:32] [STATE] Diagnostic Timeline = 744.031 rx B4 x3; 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb; 905.694 rx 94* x2; 905.953 rx 94; 955.229 wake x3; 955.679 rx 94 x3; 961.288 rx 90 x3; 961.852 rx 90 x3; 973.318 tx rq; 973.713 rx 90* x2
+[2026-12-21 15:09:32] [I][qc.rx:212]: RX #164: 6 bytes rssi=-80.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:09:32] [D][quietcool.timeline:679]: 973.970 rx 90
+[2026-12-21 15:09:32] [STATE] Last RX RSSI = -80.5
+[2026-12-21 15:09:32] [STATE] Diagnostic Timeline = 747.951 rx 14 x3; 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb; 905.694 rx 94* x2; 905.953 rx 94; 955.229 wake x3; 955.679 rx 94 x3; 961.288 rx 90 x3; 961.852 rx 90 x3; 973.318 tx rq; 973.713 rx 90* x2; 973.970 rx 90
+[2026-12-21 15:09:33] [STATE] RX Valid Count = 164.0
+[2026-12-21 15:09:43] [D][quietcool.timeline:679]: 985.131 tx rq
+[2026-12-21 15:09:43] [STATE] TX Count = 13.0
+[2026-12-21 15:09:43] [STATE] Diagnostic Timeline = 748.567 rx 94 x3; 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb; 905.694 rx 94* x2; 905.953 rx 94; 955.229 wake x3; 955.679 rx 94 x3; 961.288 rx 90 x3; 961.852 rx 90 x3; 973.318 tx rq; 973.713 rx 90* x2; 973.970 rx 90; 985.131 tx rq
+[2026-12-21 15:09:44] [I][qc.rx:212]: RX #165: 6 bytes rssi=-81.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:09:44] [D][quietcool.timeline:679]: 985.523 rx 90*
+[2026-12-21 15:09:44] [STATE] Last RX RSSI = -81.0
+[2026-12-21 15:09:44] [STATE] Diagnostic Timeline = 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb; 905.694 rx 94* x2; 905.953 rx 94; 955.229 wake x3; 955.679 rx 94 x3; 961.288 rx 90 x3; 961.852 rx 90 x3; 973.318 tx rq; 973.713 rx 90* x2; 973.970 rx 90; 985.131 tx rq; 985.523 rx 90*
+[2026-12-21 15:09:44] [STATE] RX Valid Count = 165.0
+[2026-12-21 15:09:44] [I][qc.rx:212]: RX #166: 6 bytes rssi=-81.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:09:44] [D][quietcool.timeline:679]: 985.523 rx 90* x2
+[2026-12-21 15:09:44] [STATE] Diagnostic Timeline = 760.060 tx rq; 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb; 905.694 rx 94* x2; 905.953 rx 94; 955.229 wake x3; 955.679 rx 94 x3; 961.288 rx 90 x3; 961.852 rx 90 x3; 973.318 tx rq; 973.713 rx 90* x2; 973.970 rx 90; 985.131 tx rq; 985.523 rx 90* x2
+[2026-12-21 15:09:44] [I][qc.rx:212]: RX #167: 6 bytes rssi=-80.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:09:44] [D][quietcool.timeline:679]: 985.784 rx 90
+[2026-12-21 15:09:44] [STATE] Last RX RSSI = -80.0
+[2026-12-21 15:09:44] [STATE] Diagnostic Timeline = 760.451 rx 94* x2; 760.711 rx 94; 905.312 tx hb; 905.694 rx 94* x2; 905.953 rx 94; 955.229 wake x3; 955.679 rx 94 x3; 961.288 rx 90 x3; 961.852 rx 90 x3; 973.318 tx rq; 973.713 rx 90* x2; 973.970 rx 90; 985.131 tx rq; 985.523 rx 90* x2; 985.784 rx 90
+[2026-12-21 15:09:45] [STATE] RX Valid Count = 167.0
+[2026-12-21 15:09:46] [D][quietcool.timeline:679]: 987.523 coff=1
+[2026-12-21 15:09:46] [STATE] QuietCool Fan = False
+[2026-12-21 15:09:46] [STATE] Fan Timer = None
+[2026-12-21 15:09:46] [STATE] Fan State Known = True
+[2026-12-21 15:09:46] [STATE] Timer State Known = True
+[2026-12-21 15:09:46] [STATE] Fan Confirmed Off = True
+[2026-12-21 15:09:46] [STATE] Timer Remaining = nan
+[2026-12-21 15:09:46] [STATE] Fan Evidence Source = recovery_query
+[2026-12-21 15:09:46] [STATE] Last Confirmed Fan State = off
+[2026-12-21 15:09:46] [STATE] Diagnostic Timeline = 760.711 rx 94; 905.312 tx hb; 905.694 rx 94* x2; 905.953 rx 94; 955.229 wake x3; 955.679 rx 94 x3; 961.288 rx 90 x3; 961.852 rx 90 x3; 973.318 tx rq; 973.713 rx 90* x2; 973.970 rx 90; 985.131 tx rq; 985.523 rx 90* x2; 985.784 rx 90; 987.523 coff=1
+[2026-12-21 15:09:51] [STATE] Battery Voltage (x4.9) = 0.01
+[2026-12-21 15:09:51] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.002
+[2026-12-21 15:10:01] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-21 15:10:01] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-21 15:10:11] [STATE] Battery Voltage (x4.9) = 0.01
+[2026-12-21 15:10:11] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.002
+[2026-12-21 15:10:20] [STATE] WiFi Signal = -54.0
+[2026-12-21 15:10:21] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-21 15:10:21] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-21 15:10:21] [STATE] Uptime = 1022.892
+[2026-12-21 15:10:23] [STATE] Heap Free = 242676.0
+[2026-12-21 15:10:41] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 15:10:41] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 15:11:09] [I][qc.rx:212]: RX #168: 6 bytes rssi=-50.5 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:11:09] [D][quietcool.timeline:679]: 1070.584 coff=0
+[2026-12-21 15:11:09] [D][quietcool.timeline:679]: 1070.584 coff=0
+[2026-12-21 15:11:09] [I][qc.rx:212]: RX #169: 6 bytes rssi=-51.0 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:11:09] [D][quietcool.timeline:679]: 1070.662 wake
+[2026-12-21 15:11:09] [STATE] Last RX RSSI = -51.0
+[2026-12-21 15:11:09] [STATE] Fan State Known = False
+[2026-12-21 15:11:09] [STATE] Timer State Known = False
+[2026-12-21 15:11:09] [STATE] Fan Confirmed Off = False
+[2026-12-21 15:11:09] [STATE] Timer Remaining = nan
+[2026-12-21 15:11:09] [STATE] Fan Evidence Source = unavailable
+[2026-12-21 15:11:09] [STATE] Last Confirmed Fan State = unknown
+[2026-12-21 15:11:09] [STATE] Diagnostic Timeline = 905.953 rx 94; 955.229 wake x3; 955.679 rx 94 x3; 961.288 rx 90 x3; 961.852 rx 90 x3; 973.318 tx rq; 973.713 rx 90* x2; 973.970 rx 90; 985.131 tx rq; 985.523 rx 90* x2; 985.784 rx 90; 987.523 coff=1; 1070.584 wake; 1070.584 coff=0; 1070.662 wake
+[2026-12-21 15:11:09] [STATE] RX Valid Count = 168.0
+[2026-12-21 15:11:09] [I][qc.rx:212]: RX #170: 6 bytes rssi=-51.5 dBm snr=nan dB: CB.00.E0.C6.66.66 (6)
+[2026-12-21 15:11:09] [D][quietcool.timeline:679]: 1070.662 wake x2
+[2026-12-21 15:11:09] [STATE] Last RX RSSI = -51.5
+[2026-12-21 15:11:09] [STATE] Timer Remaining = nan
+[2026-12-21 15:11:09] [STATE] Diagnostic Timeline = 905.953 rx 94; 955.229 wake x3; 955.679 rx 94 x3; 961.288 rx 90 x3; 961.852 rx 90 x3; 973.318 tx rq; 973.713 rx 90* x2; 973.970 rx 90; 985.131 tx rq; 985.523 rx 90* x2; 985.784 rx 90; 987.523 coff=1; 1070.584 wake; 1070.584 coff=0; 1070.662 wake x2
+[2026-12-21 15:11:09] [I][qc.rx:212]: RX #171: 6 bytes rssi=-79.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:11:09] [D][quietcool.timeline:679]: 1071.034 rx 90
+[2026-12-21 15:11:09] [STATE] Last RX RSSI = -79.5
+[2026-12-21 15:11:09] [STATE] Timer Remaining = nan
+[2026-12-21 15:11:09] [STATE] Diagnostic Timeline = 955.229 wake x3; 955.679 rx 94 x3; 961.288 rx 90 x3; 961.852 rx 90 x3; 973.318 tx rq; 973.713 rx 90* x2; 973.970 rx 90; 985.131 tx rq; 985.523 rx 90* x2; 985.784 rx 90; 987.523 coff=1; 1070.584 wake; 1070.584 coff=0; 1070.662 wake x2; 1071.034 rx 90
+[2026-12-21 15:11:09] [I][qc.rx:212]: RX #172: 6 bytes rssi=-79.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:11:09] [D][quietcool.timeline:679]: 1071.034 rx 90 x2
+[2026-12-21 15:11:09] [STATE] Timer Remaining = nan
+[2026-12-21 15:11:09] [STATE] Diagnostic Timeline = 955.229 wake x3; 955.679 rx 94 x3; 961.288 rx 90 x3; 961.852 rx 90 x3; 973.318 tx rq; 973.713 rx 90* x2; 973.970 rx 90; 985.131 tx rq; 985.523 rx 90* x2; 985.784 rx 90; 987.523 coff=1; 1070.584 wake; 1070.584 coff=0; 1070.662 wake x2; 1071.034 rx 90 x2
+[2026-12-21 15:11:09] [I][qc.rx:212]: RX #173: 6 bytes rssi=-79.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:11:09] [D][quietcool.timeline:679]: 1071.034 rx 90 x3
+[2026-12-21 15:11:10] [STATE] Timer Remaining = nan
+[2026-12-21 15:11:10] [STATE] Diagnostic Timeline = 955.229 wake x3; 955.679 rx 94 x3; 961.288 rx 90 x3; 961.852 rx 90 x3; 973.318 tx rq; 973.713 rx 90* x2; 973.970 rx 90; 985.131 tx rq; 985.523 rx 90* x2; 985.784 rx 90; 987.523 coff=1; 1070.584 wake; 1070.584 coff=0; 1070.662 wake x2; 1071.034 rx 90 x3
+[2026-12-21 15:11:10] [STATE] RX Valid Count = 173.0
+[2026-12-21 15:11:11] [STATE] Battery Voltage (x4.9) = 0.01
+[2026-12-21 15:11:11] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.002
+[2026-12-21 15:11:20] [STATE] WiFi Signal = -55.0
+[2026-12-21 15:11:21] [D][quietcool.timeline:679]: 1082.494 tx rq
+[2026-12-21 15:11:21] [STATE] TX Count = 14.0
+[2026-12-21 15:11:21] [STATE] Diagnostic Timeline = 955.679 rx 94 x3; 961.288 rx 90 x3; 961.852 rx 90 x3; 973.318 tx rq; 973.713 rx 90* x2; 973.970 rx 90; 985.131 tx rq; 985.523 rx 90* x2; 985.784 rx 90; 987.523 coff=1; 1070.584 wake; 1070.584 coff=0; 1070.662 wake x2; 1071.034 rx 90 x3; 1082.494 tx rq
+[2026-12-21 15:11:21] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-21 15:11:21] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-21 15:11:21] [I][qc.rx:212]: RX #174: 6 bytes rssi=-80.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:11:21] [D][quietcool.timeline:679]: 1082.852 rx 90*
+[2026-12-21 15:11:21] [STATE] Last RX RSSI = -80.0
+[2026-12-21 15:11:21] [STATE] Diagnostic Timeline = 961.288 rx 90 x3; 961.852 rx 90 x3; 973.318 tx rq; 973.713 rx 90* x2; 973.970 rx 90; 985.131 tx rq; 985.523 rx 90* x2; 985.784 rx 90; 987.523 coff=1; 1070.584 wake; 1070.584 coff=0; 1070.662 wake x2; 1071.034 rx 90 x3; 1082.494 tx rq; 1082.852 rx 90*
+[2026-12-21 15:11:21] [STATE] RX Valid Count = 174.0
+[2026-12-21 15:11:21] [STATE] Uptime = 1082.892
+[2026-12-21 15:11:21] [I][qc.rx:212]: RX #175: 6 bytes rssi=-79.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:11:21] [D][quietcool.timeline:679]: 1082.852 rx 90* x2
+[2026-12-21 15:11:21] [STATE] Last RX RSSI = -79.5
+[2026-12-21 15:11:21] [STATE] Diagnostic Timeline = 961.288 rx 90 x3; 961.852 rx 90 x3; 973.318 tx rq; 973.713 rx 90* x2; 973.970 rx 90; 985.131 tx rq; 985.523 rx 90* x2; 985.784 rx 90; 987.523 coff=1; 1070.584 wake; 1070.584 coff=0; 1070.662 wake x2; 1071.034 rx 90 x3; 1082.494 tx rq; 1082.852 rx 90* x2
+[2026-12-21 15:11:21] [I][qc.rx:212]: RX #176: 6 bytes rssi=-79.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:11:21] [D][quietcool.timeline:679]: 1083.113 rx 90
+[2026-12-21 15:11:21] [STATE] Diagnostic Timeline = 961.852 rx 90 x3; 973.318 tx rq; 973.713 rx 90* x2; 973.970 rx 90; 985.131 tx rq; 985.523 rx 90* x2; 985.784 rx 90; 987.523 coff=1; 1070.584 wake; 1070.584 coff=0; 1070.662 wake x2; 1071.034 rx 90 x3; 1082.494 tx rq; 1082.852 rx 90* x2; 1083.113 rx 90
+[2026-12-21 15:11:22] [STATE] RX Valid Count = 176.0
+[2026-12-21 15:11:23] [STATE] Heap Free = 242712.0
+[2026-12-21 15:11:31] [STATE] Battery Voltage (x4.9) = 0.01
+[2026-12-21 15:11:31] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.002
+[2026-12-21 15:11:32] [D][quietcool.timeline:679]: 1094.281 tx rq
+[2026-12-21 15:11:33] [STATE] TX Count = 15.0
+[2026-12-21 15:11:33] [STATE] Diagnostic Timeline = 973.318 tx rq; 973.713 rx 90* x2; 973.970 rx 90; 985.131 tx rq; 985.523 rx 90* x2; 985.784 rx 90; 987.523 coff=1; 1070.584 wake; 1070.584 coff=0; 1070.662 wake x2; 1071.034 rx 90 x3; 1082.494 tx rq; 1082.852 rx 90* x2; 1083.113 rx 90; 1094.281 tx rq
+[2026-12-21 15:11:33] [I][qc.rx:212]: RX #177: 6 bytes rssi=-79.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:11:33] [D][quietcool.timeline:679]: 1094.673 rx 90*
+[2026-12-21 15:11:33] [STATE] Diagnostic Timeline = 973.713 rx 90* x2; 973.970 rx 90; 985.131 tx rq; 985.523 rx 90* x2; 985.784 rx 90; 987.523 coff=1; 1070.584 wake; 1070.584 coff=0; 1070.662 wake x2; 1071.034 rx 90 x3; 1082.494 tx rq; 1082.852 rx 90* x2; 1083.113 rx 90; 1094.281 tx rq; 1094.673 rx 90*
+[2026-12-21 15:11:33] [STATE] RX Valid Count = 177.0
+[2026-12-21 15:11:33] [I][qc.rx:212]: RX #178: 6 bytes rssi=-81.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:11:33] [D][quietcool.timeline:679]: 1094.673 rx 90* x2
+[2026-12-21 15:11:33] [STATE] Last RX RSSI = -81.0
+[2026-12-21 15:11:33] [STATE] Diagnostic Timeline = 973.713 rx 90* x2; 973.970 rx 90; 985.131 tx rq; 985.523 rx 90* x2; 985.784 rx 90; 987.523 coff=1; 1070.584 wake; 1070.584 coff=0; 1070.662 wake x2; 1071.034 rx 90 x3; 1082.494 tx rq; 1082.852 rx 90* x2; 1083.113 rx 90; 1094.281 tx rq; 1094.673 rx 90* x2
+[2026-12-21 15:11:33] [I][qc.rx:212]: RX #179: 6 bytes rssi=-81.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:11:33] [D][quietcool.timeline:679]: 1094.934 rx 90
+[2026-12-21 15:11:33] [STATE] Last RX RSSI = -81.5
+[2026-12-21 15:11:33] [STATE] Diagnostic Timeline = 973.970 rx 90; 985.131 tx rq; 985.523 rx 90* x2; 985.784 rx 90; 987.523 coff=1; 1070.584 wake; 1070.584 coff=0; 1070.662 wake x2; 1071.034 rx 90 x3; 1082.494 tx rq; 1082.852 rx 90* x2; 1083.113 rx 90; 1094.281 tx rq; 1094.673 rx 90* x2; 1094.934 rx 90
+[2026-12-21 15:11:34] [STATE] RX Valid Count = 179.0
+[2026-12-21 15:11:35] [D][quietcool.timeline:679]: 1096.672 coff=1
+[2026-12-21 15:11:35] [STATE] Fan State Known = True
+[2026-12-21 15:11:35] [STATE] Timer State Known = True
+[2026-12-21 15:11:35] [STATE] Fan Confirmed Off = True
+[2026-12-21 15:11:35] [STATE] Timer Remaining = nan
+[2026-12-21 15:11:35] [STATE] Fan Evidence Source = recovery_query
+[2026-12-21 15:11:35] [STATE] Last Confirmed Fan State = off
+[2026-12-21 15:11:35] [STATE] Diagnostic Timeline = 985.131 tx rq; 985.523 rx 90* x2; 985.784 rx 90; 987.523 coff=1; 1070.584 wake; 1070.584 coff=0; 1070.662 wake x2; 1071.034 rx 90 x3; 1082.494 tx rq; 1082.852 rx 90* x2; 1083.113 rx 90; 1094.281 tx rq; 1094.673 rx 90* x2; 1094.934 rx 90; 1096.672 coff=1
+[2026-12-21 15:11:41] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 15:11:41] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 15:11:53] [STATE] Heap Free = 242676.0
+[2026-12-21 15:12:01] [STATE] Battery Voltage (x4.9) = 0.01
+[2026-12-21 15:12:01] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.002
+[2026-12-21 15:12:11] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 15:12:11] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 15:12:20] [STATE] WiFi Signal = -53.0
+[2026-12-21 15:12:21] [STATE] Uptime = 1142.892
+[2026-12-21 15:12:31] [STATE] Battery Voltage (x4.9) = 0.01
+[2026-12-21 15:12:31] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.002
+[2026-12-21 15:12:41] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-21 15:12:41] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-21 15:12:51] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 15:12:51] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 15:12:53] [STATE] Heap Free = 242712.0
+[2026-12-21 15:13:11] [D][quietcool.fan:087]: FanCall queued: state=ON speed=1; awaiting confirmation
+[2026-12-21 15:13:11] [D][quietcool.core:259]: event=request_accepted state=command_pending
+[2026-12-21 15:13:11] [D][quietcool.timeline:679]: 1192.546 coff=0
+[2026-12-21 15:13:11] [STATE] Command Confirmation Status = pending
+[2026-12-21 15:13:11] [STATE] Fan State Known = False
+[2026-12-21 15:13:11] [STATE] Timer State Known = False
+[2026-12-21 15:13:11] [STATE] Fan Confirmed Off = False
+[2026-12-21 15:13:11] [STATE] Timer Remaining = nan
+[2026-12-21 15:13:11] [STATE] Fan Evidence Source = unavailable
+[2026-12-21 15:13:11] [STATE] Last Confirmed Fan State = unknown
+[2026-12-21 15:13:11] [STATE] Diagnostic Timeline = 985.523 rx 90* x2; 985.784 rx 90; 987.523 coff=1; 1070.584 wake; 1070.584 coff=0; 1070.662 wake x2; 1071.034 rx 90 x3; 1082.494 tx rq; 1082.852 rx 90* x2; 1083.113 rx 90; 1094.281 tx rq; 1094.673 rx 90* x2; 1094.934 rx 90; 1096.672 coff=1; 1192.546 coff=0
+[2026-12-21 15:13:11] [D][quietcool.timeline:679]: 1192.704 tx 9F
+[2026-12-21 15:13:11] [STATE] TX Count = 16.0
+[2026-12-21 15:13:11] [STATE] Last TX Command = 0x9F
+[2026-12-21 15:13:11] [STATE] Diagnostic Timeline = 985.784 rx 90; 987.523 coff=1; 1070.584 wake; 1070.584 coff=0; 1070.662 wake x2; 1071.034 rx 90 x3; 1082.494 tx rq; 1082.852 rx 90* x2; 1083.113 rx 90; 1094.281 tx rq; 1094.673 rx 90* x2; 1094.934 rx 90; 1096.672 coff=1; 1192.546 coff=0; 1192.704 tx 9F
+[2026-12-21 15:13:11] [I][qc.rx:212]: RX #180: 6 bytes rssi=-76.0 dBm snr=nan dB: CB.00.E0.C6.9F.9F (6)
+[2026-12-21 15:13:11] [D][quietcool.core:259]: event=diagnostic state=post_command_listening
+[2026-12-21 15:13:11] [D][quietcool.timeline:679]: 1193.091 rx 9F*
+[2026-12-21 15:13:11] [STATE] Last RX RSSI = -76.0
+[2026-12-21 15:13:11] [STATE] Diagnostic Timeline = 987.523 coff=1; 1070.584 wake; 1070.584 coff=0; 1070.662 wake x2; 1071.034 rx 90 x3; 1082.494 tx rq; 1082.852 rx 90* x2; 1083.113 rx 90; 1094.281 tx rq; 1094.673 rx 90* x2; 1094.934 rx 90; 1096.672 coff=1; 1192.546 coff=0; 1192.704 tx 9F; 1193.091 rx 9F*
+[2026-12-21 15:13:11] [STATE] Last Valid RX Frame = 0x9F
+[2026-12-21 15:13:11] [STATE] RX Valid Count = 180.0
+[2026-12-21 15:13:11] [I][qc.rx:212]: RX #181: 6 bytes rssi=-77.0 dBm snr=nan dB: CB.00.E0.C6.9F.9F (6)
+[2026-12-21 15:13:11] [D][quietcool.timeline:679]: 1193.091 rx 9F* x2
+[2026-12-21 15:13:11] [STATE] Last RX RSSI = -77.0
+[2026-12-21 15:13:11] [STATE] Diagnostic Timeline = 1070.584 wake; 1070.584 coff=0; 1070.662 wake x2; 1071.034 rx 90 x3; 1082.494 tx rq; 1082.852 rx 90* x2; 1083.113 rx 90; 1094.281 tx rq; 1094.673 rx 90* x2; 1094.934 rx 90; 1096.672 coff=1; 1192.546 coff=0; 1192.704 tx 9F; 1193.091 rx 9F* x2
+[2026-12-21 15:13:11] [I][qc.rx:212]: RX #182: 6 bytes rssi=-77.5 dBm snr=nan dB: CB.00.E0.C6.9F.9F (6)
+[2026-12-21 15:13:12] [I][quietcool.core:257]: event=transaction_finished state=post_command_listening
+[2026-12-21 15:13:12] [D][quietcool.timeline:679]: 1193.091 rx 9F* x3
+[2026-12-21 15:13:12] [STATE] Last RX RSSI = -77.5
+[2026-12-21 15:13:12] [STATE] QuietCool Fan = True
+[2026-12-21 15:13:12] [STATE] Fan State Known = True
+[2026-12-21 15:13:12] [STATE] Timer State Known = True
+[2026-12-21 15:13:12] [STATE] Timer Remaining = nan
+[2026-12-21 15:13:12] [STATE] Fan Evidence Source = post_command
+[2026-12-21 15:13:12] [STATE] Last Confirmed Fan State = low
+[2026-12-21 15:13:12] [STATE] Command Confirmation Status = confirmed
+[2026-12-21 15:13:12] [STATE] Diagnostic Timeline = 1070.584 wake; 1070.584 coff=0; 1070.662 wake x2; 1071.034 rx 90 x3; 1082.494 tx rq; 1082.852 rx 90* x2; 1083.113 rx 90; 1094.281 tx rq; 1094.673 rx 90* x2; 1094.934 rx 90; 1096.672 coff=1; 1192.546 coff=0; 1192.704 tx 9F; 1193.091 rx 9F* x3
+[2026-12-21 15:13:12] [STATE] RX Valid Count = 182.0
+[2026-12-21 15:13:20] [STATE] WiFi Signal = -54.0
+[2026-12-21 15:13:21] [STATE] Battery Voltage (x4.9) = 0.01
+[2026-12-21 15:13:21] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.002
+[2026-12-21 15:13:21] [STATE] Uptime = 1202.892
+[2026-12-21 15:13:22] [STATE] Loop Stack Min Free = 9326.0
+[2026-12-21 15:13:23] [STATE] Heap Free = 242700.0
+[2026-12-21 15:13:32] [D][quietcool.fan:087]: FanCall queued: state=OFF speed=1; awaiting confirmation
+[2026-12-21 15:13:32] [D][quietcool.core:259]: event=request_accepted state=command_pending
+[2026-12-21 15:13:32] [STATE] Command Confirmation Status = pending
+[2026-12-21 15:13:32] [STATE] Fan State Known = False
+[2026-12-21 15:13:32] [STATE] Timer State Known = False
+[2026-12-21 15:13:32] [STATE] Timer Remaining = nan
+[2026-12-21 15:13:32] [STATE] Fan Evidence Source = unavailable
+[2026-12-21 15:13:32] [STATE] Last Confirmed Fan State = unknown
+[2026-12-21 15:13:32] [D][quietcool.timeline:679]: 1213.996 tx 90
+[2026-12-21 15:13:32] [STATE] TX Count = 17.0
+[2026-12-21 15:13:32] [STATE] Last TX Command = 0x90
+[2026-12-21 15:13:32] [STATE] Diagnostic Timeline = 1070.584 coff=0; 1070.662 wake x2; 1071.034 rx 90 x3; 1082.494 tx rq; 1082.852 rx 90* x2; 1083.113 rx 90; 1094.281 tx rq; 1094.673 rx 90* x2; 1094.934 rx 90; 1096.672 coff=1; 1192.546 coff=0; 1192.704 tx 9F; 1193.091 rx 9F* x3; 1213.996 tx 90
+[2026-12-21 15:13:33] [I][qc.rx:212]: RX #183: 6 bytes rssi=-81.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:13:33] [D][quietcool.timeline:679]: 1214.501 rx 90*
+[2026-12-21 15:13:33] [STATE] Last RX RSSI = -81.0
+[2026-12-21 15:13:33] [STATE] Diagnostic Timeline = 1070.662 wake x2; 1071.034 rx 90 x3; 1082.494 tx rq; 1082.852 rx 90* x2; 1083.113 rx 90; 1094.281 tx rq; 1094.673 rx 90* x2; 1094.934 rx 90; 1096.672 coff=1; 1192.546 coff=0; 1192.704 tx 9F; 1193.091 rx 9F* x3; 1213.996 tx 90; 1214.501 rx 90*
+[2026-12-21 15:13:33] [STATE] Last Valid RX Frame = 0x90
+[2026-12-21 15:13:33] [STATE] RX Valid Count = 183.0
+[2026-12-21 15:13:33] [I][qc.rx:212]: RX #184: 6 bytes rssi=-80.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:13:33] [D][quietcool.timeline:679]: 1214.651 coff=1
+[2026-12-21 15:13:33] [I][quietcool.core:257]: event=transaction_finished state=post_command_listening
+[2026-12-21 15:13:33] [D][quietcool.timeline:679]: 1214.651 coff=1
+[2026-12-21 15:13:33] [STATE] Last RX RSSI = -80.5
+[2026-12-21 15:13:33] [STATE] QuietCool Fan = False
+[2026-12-21 15:13:33] [STATE] Fan State Known = True
+[2026-12-21 15:13:33] [STATE] Timer State Known = True
+[2026-12-21 15:13:33] [STATE] Fan Confirmed Off = True
+[2026-12-21 15:13:33] [STATE] Timer Remaining = nan
+[2026-12-21 15:13:33] [STATE] Fan Evidence Source = post_command
+[2026-12-21 15:13:33] [STATE] Last Confirmed Fan State = off
+[2026-12-21 15:13:33] [STATE] Diagnostic Timeline = 1071.034 rx 90 x3; 1082.494 tx rq; 1082.852 rx 90* x2; 1083.113 rx 90; 1094.281 tx rq; 1094.673 rx 90* x2; 1094.934 rx 90; 1096.672 coff=1; 1192.546 coff=0; 1192.704 tx 9F; 1193.091 rx 9F* x3; 1213.996 tx 90; 1214.501 rx 90* x2; 1214.651 coff=1
+[2026-12-21 15:13:33] [STATE] Command Confirmation Status = confirmed
+[2026-12-21 15:13:33] [I][qc.rx:212]: RX #185: 6 bytes rssi=-81.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-21 15:13:33] [D][quietcool.timeline:679]: 1214.801 rx 90
+[2026-12-21 15:13:33] [STATE] Last RX RSSI = -81.0
+[2026-12-21 15:13:33] [STATE] Diagnostic Timeline = 1082.494 tx rq; 1082.852 rx 90* x2; 1083.113 rx 90; 1094.281 tx rq; 1094.673 rx 90* x2; 1094.934 rx 90; 1096.672 coff=1; 1192.546 coff=0; 1192.704 tx 9F; 1193.091 rx 9F* x3; 1213.996 tx 90; 1214.501 rx 90* x2; 1214.651 coff=1; 1214.801 rx 90
+[2026-12-21 15:13:34] [STATE] RX Valid Count = 185.0
+[2026-12-21 15:13:51] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-21 15:13:51] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-21 15:14:01] [STATE] Battery Voltage (x4.9) = 0.01
+[2026-12-21 15:14:01] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.002
