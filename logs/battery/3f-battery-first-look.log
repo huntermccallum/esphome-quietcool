@@ -1,0 +1,427 @@
+[2026-12-22 15:36:12] ### connected to quietcool-lora-v3 (ESPHome 2026.12.2, compiled 2026-12-21 14:51:03 -0700)
+[2026-12-22 15:36:12] [I][app:167]: ESPHome version 2026.12.2 compiled on 2026-12-21 14:51:03 -0700
+[2026-12-22 15:36:12] [I][app:174]: ESP32 Chip: ESP32-S3 rev0.2, 2 core(s)
+[2026-12-22 15:36:12] [W][app:192]: Set flash_chip: generic under esp32 > framework > advanced to save IRAM
+[2026-12-22 15:36:12] [C][logger:410]: Logger:
+  Max Level: DEBUG
+  Initial Level: DEBUG
+[2026-12-22 15:36:12] [C][logger:417]:   Log Baud Rate: 115200
+  Hardware UART: USB_SERIAL_JTAG
+[2026-12-22 15:36:12] [C][logger:426]:   Task Log Buffer Size: 768 bytes
+[2026-12-22 15:36:12] [C][i2c:174]: I2C Bus:
+[2026-12-22 15:36:12] [C][i2c:175]:   SDA Pin: GPIO17
+  SCL Pin: GPIO18
+  Frequency: 400000 Hz
+[2026-12-22 15:36:12] [C][i2c:191]:   Recovery: bus successfully recovered
+[2026-12-22 15:36:12] [C][i2c:040]: Results from bus scan:
+[2026-12-22 15:36:12] [C][i2c:049]: Found device at address 0x3C
+[2026-12-22 15:36:12] [C][spi:066]: SPI bus:
+[2026-12-22 15:36:12] [C][spi:184]:   CLK Pin: GPIO9
+[2026-12-22 15:36:12] [C][spi:184]:   SDI Pin: GPIO11
+[2026-12-22 15:36:12] [C][spi:184]:   SDO Pin: GPIO10
+[2026-12-22 15:36:12] [C][spi:077]:   Using HW SPI: SPI2_HOST
+[2026-12-22 15:36:12] [C][switch.gpio:107]: GPIO Switch 'vext_power'
+  Restore Mode: always ON
+[2026-12-22 15:36:12] [C][switch.gpio:184]:   Pin: GPIO36
+[2026-12-22 15:36:12] [C][switch.gpio:107]: GPIO Switch 'Test: VBAT ADC Enable (GPIO37)'
+  Restore Mode: always ON
+[2026-12-22 15:36:12] [C][switch.gpio:184]:   Pin: GPIO37
+[2026-12-22 15:36:12] [C][gpio.output:009]: Binary Output:
+[2026-12-22 15:36:12] [C][gpio.output:184]:   Pin: GPIO35
+[2026-12-22 15:36:12] [C][gpio.binary_sensor:206]: GPIO Binary Sensor 'Test: PRG Button (GPIO0)'
+[2026-12-22 15:36:12] [C][gpio.binary_sensor:184]:   Pin: GPIO0
+[2026-12-22 15:36:12] [C][gpio.binary_sensor:057]:   Mode: interrupt
+  Interrupt Type: ANY_EDGE
+[2026-12-22 15:36:12] [STATE] Fan State Known = True
+[2026-12-22 15:36:12] [STATE] Timer State Known = True
+[2026-12-22 15:36:12] [STATE] Fan Timer Remaining Known = False
+[2026-12-22 15:36:12] [STATE] Fan Confirmed Off = True
+[2026-12-22 15:36:12] [STATE] Controller Fault = False
+[2026-12-22 15:36:12] [STATE] Test: PRG Button (GPIO0) = False
+[2026-12-22 15:36:12] [STATE] QuietCool Fan = False
+[2026-12-22 15:36:12] [STATE] Test: Onboard LED (GPIO35, non-inverted) = False
+[2026-12-22 15:36:12] [STATE] Timer Remaining = nan
+[2026-12-22 15:36:12] [STATE] TX Count = 1.0
+[2026-12-22 15:36:12] [STATE] RX Valid Count = 3.0
+[2026-12-22 15:36:12] [STATE] RX Rejected Count = 1.0
+[2026-12-22 15:36:12] [STATE] Last RX RSSI = -110.0
+[2026-12-22 15:36:12] [STATE] Last RX Length = 89.0
+[2026-12-22 15:36:12] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-22 15:36:12] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-22 15:36:12] [STATE] Loop Stack Min Free = 10318.0
+[2026-12-22 15:36:12] [STATE] Heap Free = 243400.0
+[2026-12-22 15:36:12] [STATE] WiFi Signal = -60.0
+[2026-12-22 15:36:12] [STATE] Uptime = 183.75
+[2026-12-22 15:36:12] [STATE] Test: VBAT ADC Enable (GPIO37) = True
+[2026-12-22 15:36:12] [STATE] Command Confirmation Status = idle
+[2026-12-22 15:36:12] [STATE] Fan Evidence Source = boot_query
+[2026-12-22 15:36:12] [STATE] Last TX Command = <unknown>
+[2026-12-22 15:36:12] [STATE] Last Valid RX Frame = 0x90
+[2026-12-22 15:36:12] [STATE] Last Confirmed Fan State = off
+[2026-12-22 15:36:12] [STATE] Fan Speed Capability = 2
+[2026-12-22 15:36:12] [STATE] Remote Sender ID = 0xCB00E0C6
+[2026-12-22 15:36:12] [STATE] Diagnostic Timeline = 0.311 coff=0; 0.454 tx boot; 0.842 rx 90* x2; 0.973 coff=1; 1.102 rx 90
+[2026-12-22 15:36:12] [STATE] Fan Speed Band = capability 2, listed 2, step 50.00%
+[2026-12-22 15:36:12] [STATE] Reset Reason = power-on event
+[2026-12-22 15:36:12] [STATE] ESPHome Version = 2026.12.2 (config hash 0x34906522, built 2026-12-21 14:51:03 -0700)
+[2026-12-22 15:36:12] [STATE] Fan Timer = None
+[2026-12-22 15:36:12] [C][template.sensor:017]: Template Sensor 'Last RX RSSI'
+  State Class: 'measurement'
+  Unit of Measurement: 'dBm'
+  Accuracy Decimals: 1
+[2026-12-22 15:36:12] [C][template.sensor:222]:   Device Class: 'signal_strength'
+[2026-12-22 15:36:12] [C][template.sensor:368]:   Update Interval: 60.000s
+[2026-12-22 15:36:12] [C][template.sensor:017]: Template Sensor 'Last RX Length'
+  State Class: ''
+  Unit of Measurement: 'bytes'
+  Accuracy Decimals: 0
+[2026-12-22 15:36:12] [C][template.sensor:368]:   Update Interval: 60.000s
+[2026-12-22 15:36:12] [C][template.sensor:017]: Template Sensor 'Loop Stack Min Free'
+  State Class: ''
+  Unit of Measurement: 'B'
+  Accuracy Decimals: 0
+[2026-12-22 15:36:12] [C][template.sensor:368]:   Update Interval: 30.000s
+[2026-12-22 15:36:12] [C][uptime.sensor:017]: Uptime Sensor 'Uptime'
+  State Class: 'total_increasing'
+  Unit of Measurement: 's'
+  Accuracy Decimals: 0
+[2026-12-22 15:36:12] [C][uptime.sensor:222]:   Device Class: 'duration'
+[2026-12-22 15:36:12] [C][uptime.sensor:214]:   Icon: 'mdi:timer-outline'
+[2026-12-22 15:36:12] [C][uptime.sensor:019]:   Type: Seconds
+[2026-12-22 15:36:12] [C][light:106]: Light 'Test: Onboard LED (GPIO35, non-inverted)'
+[2026-12-22 15:36:12] [C][quietcool.fan:206]: QuietCool Confirmed Fan 'QuietCool Fan'
+[2026-12-22 15:36:12] [C][quietcool.fan:303]:   Speed: YES
+  Speed count: 2
+[2026-12-22 15:36:12] [C][quietcool.timer:012]: QuietCool Fan Timer
+[2026-12-22 15:36:12] [C][quietcool.timer:013]:   Every option transmits: a duration starts the fan (at LOW if stopped); None means run continuously and will restart a fan whose timer expired.
+[2026-12-22 15:36:13] [C][version.text_sensor:206]: Version Text Sensor 'ESPHome Version'
+[2026-12-22 15:36:13] [C][version.text_sensor:214]:   Icon: 'mdi:new-box'
+[2026-12-22 15:36:13] [C][wifi_info:206]: IP Address 'IP Address'
+[2026-12-22 15:36:13] [C][adc:017]: ADC Sensor 'Test: VBAT ADC Raw (GPIO1)'
+  State Class: 'measurement'
+  Unit of Measurement: 'V'
+  Accuracy Decimals: 3
+[2026-12-22 15:36:13] [C][adc:222]:   Device Class: 'voltage'
+[2026-12-22 15:36:13] [C][adc:184]:   Pin: GPIO1
+[2026-12-22 15:36:13] [C][adc:118]:   Channel:       0
+  Unit:          ADC1
+  Attenuation:   12 dB
+  Samples:       1
+  Sampling mode: average
+  Setup Status:
+    Handle Init:  OK
+    Config:       OK
+    Calibration:  OK
+    Overall Init: OK
+[2026-12-22 15:36:13] [C][adc:368]:   Update Interval: 10.000s
+[2026-12-22 15:36:13] [C][quietcool.button:206]: QuietCool Controller Button 'Refresh Fan State'
+[2026-12-22 15:36:13] [C][quietcool.button:206]: QuietCool Controller Button 'Learn Remote ID'
+[2026-12-22 15:36:13] [C][quietcool.button:206]: QuietCool Controller Button 'Forget Remote ID'
+[2026-12-22 15:36:13] [C][ssd1306_i2c:018]: I2C SSD1306
+  Rotations: 0 °
+  Dimensions: 128px x 64px
+[2026-12-22 15:36:13] [C][ssd1306_i2c:019]:   Model: SSD1306 128x64
+  External VCC: NO
+  Flip X: YES
+  Flip Y: YES
+  Offset X: 0
+  Offset Y: 0
+  Inverted Color: NO
+[2026-12-22 15:36:13] [C][ssd1306_i2c:029]:   Address: 0x3C
+[2026-12-22 15:36:13] [C][ssd1306_i2c:184]:   Reset Pin: GPIO21
+[2026-12-22 15:36:13] [C][ssd1306_i2c:368]:   Update Interval: 1.000s
+[2026-12-22 15:36:13] [C][sx126x:215]: SX126x:
+  Ready for operation: YES
+[2026-12-22 15:36:13] [C][sx126x:184]:   CS Pin: GPIO8
+[2026-12-22 15:36:13] [C][sx126x:184]:   BUSY Pin: GPIO13
+[2026-12-22 15:36:13] [C][sx126x:184]:   RST Pin: GPIO12
+[2026-12-22 15:36:13] [C][sx126x:184]:   DIO1 Pin: GPIO14
+[2026-12-22 15:36:13] [C][sx126x:221]:   HW Version: SX1261 V2D 2D02
+  Requested configuration:
+  Frequency: 433920000 Hz
+  Bandwidth: 58600 Hz
+  PA Power: 17 dBm
+  PA Ramp: 40 us
+  Payload Length: 0
+  CRC Enable: FALSE
+  Rx Start: TRUE
+[2026-12-22 15:36:13] [C][sx126x:246]:   Modulation: FSK
+  Deviation: 10000 Hz
+  Shaping: NONE
+  Preamble Size: 8
+  Preamble Detect: 0
+  Bitrate: 2400b/s
+[2026-12-22 15:36:13] [C][sx126x:273]:   Sync Value: 0x2dd4
+[2026-12-22 15:36:13] [C][sx126x:277]:   Whitening Enable: FALSE
+[2026-12-22 15:36:13] [C][network:052]: Network:
+  TCP send buffer: 5760 bytes
+[2026-12-22 15:36:13] [C][captive_portal:134]: Captive Portal:
+[2026-12-22 15:36:13] [C][wifi:1817]: WiFi:
+  Local MAC: <MAC>
+  Connected: YES
+[2026-12-22 15:36:13] [C][wifi:1504]:   IP Address: <IP>
+[2026-12-22 15:36:13] [C][wifi:1515]:   SSID: '<SSID>'
+  BSSID: <MAC>
+  Hostname: 'quietcool-lora-v3'
+  Signal strength: -58 dB ▂▄▆█
+  Channel: 1
+  Subnet: 255.255.255.0
+  Gateway: <IP>
+  DNS1: <IP>
+  DNS2: 0.0.0.0
+[2026-12-22 15:36:13] [C][esphome.ota:132]: Over-The-Air updates:
+  Address: <IP>:3232
+  Version: 2
+  Encryption: required
+[2026-12-22 15:36:13] [C][safe_mode:058]: Safe Mode:
+  Successful after: 60s
+  Invoke after: 10 attempts
+  Duration: 300s
+[2026-12-22 15:36:13] [C][safe_mode:075]:   Bootloader rollback: support unknown
+[2026-12-22 15:36:13] [C][web_server.ota:244]: Web Server OTA
+[2026-12-22 15:36:13] [C][api:397]: Server:
+  Address: <IP>:6053
+  Listen backlog: 4
+  Max connections: 5
+[2026-12-22 15:36:13] [C][api:404]:   Noise encryption: YES
+[2026-12-22 15:36:13] [C][wifi_signal.sensor:017]: WiFi Signal 'WiFi Signal'
+  State Class: 'measurement'
+  Unit of Measurement: 'dBm'
+  Accuracy Decimals: 0
+[2026-12-22 15:36:13] [C][wifi_signal.sensor:222]:   Device Class: 'signal_strength'
+[2026-12-22 15:36:13] [C][mdns:336]: mDNS:
+  Hostname: quietcool-lora-v3
+[2026-12-22 15:36:13] [C][debug:017]: Debug component:
+[2026-12-22 15:36:13] [C][debug:017]:   Free space on heap 'Heap Free'
+    State Class: 'measurement'
+    Unit of Measurement: 'B'
+    Accuracy Decimals: 0
+[2026-12-22 15:36:13] [C][debug:214]:     Icon: 'mdi:counter'
+[2026-12-22 15:36:13] [D][debug:031]: ESPHome version 2026.12.2
+[2026-12-22 15:36:13] [D][debug:035]: Free Heap Size: 236092 bytes
+[2026-12-22 15:36:13] [D][debug:044]: Uptime: 0d 00h 03m 33s
+[2026-12-22 15:36:13] [D][debug:260]: ESP32 debug info:
+  Chip: ESP32-S3
+  Cores: 2
+  Revision: 2
+  CPU Frequency: 240 MHz
+  ESP-IDF Version: v6.1.1
+  EFuse MAC: <MAC>
+  Reset Reason: power-on event
+  Wakeup Cause: undefined
+[2026-12-22 15:36:13] [D][debug:280]:   Framework: ESP-IDF
+[2026-12-22 15:36:13] [C][debug:163]: Partition table:
+  Name         Type Subtype  Address    Size      
+[2026-12-22 15:36:13] [C][debug:170]:   otadata      1    0        0x00009000 0x00002000
+[2026-12-22 15:36:13] [C][debug:170]:   phy_init     1    1        0x0000B000 0x00001000
+[2026-12-22 15:36:13] [C][debug:170]:   app0         0    16       0x00010000 0x001C0000
+[2026-12-22 15:36:13] [C][debug:170]:   app1         0    17       0x001D0000 0x001C0000
+[2026-12-22 15:36:13] [C][debug:170]:   nvs          1    2        0x00390000 0x00070000
+[2026-12-22 15:36:13] [C][quietcool:164]: QuietCool confirmation controller
+[2026-12-22 15:36:20] [W][api.connection:2822]: ESPHome Logs 2026.12.2 (<IP>): Reading failed CONNECTION_CLOSED errno=128
+[2026-12-22 15:36:22] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-22 15:36:22] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-22 15:36:23] [D][api:352]: Accept <IP>
+[2026-12-22 15:36:23] [D][api.connection:2816]: ESPHome Logs 2026.12.2 (<IP>): connected
+[2026-12-22 15:36:23] [I][app:167]: ESPHome version 2026.12.2 compiled on 2026-12-21 14:51:03 -0700
+[2026-12-22 15:36:23] [I][app:174]: ESP32 Chip: ESP32-S3 rev0.2, 2 core(s)
+[2026-12-22 15:36:23] [W][app:192]: Set flash_chip: generic under esp32 > framework > advanced to save IRAM
+[2026-12-22 15:36:23] [C][logger:410]: Logger:
+  Max Level: DEBUG
+  Initial Level: DEBUG
+[2026-12-22 15:36:23] [C][logger:417]:   Log Baud Rate: 115200
+  Hardware UART: USB_SERIAL_JTAG
+[2026-12-22 15:36:23] [C][logger:426]:   Task Log Buffer Size: 768 bytes
+[2026-12-22 15:36:23] [C][i2c:174]: I2C Bus:
+[2026-12-22 15:36:23] [C][i2c:175]:   SDA Pin: GPIO17
+  SCL Pin: GPIO18
+  Frequency: 400000 Hz
+[2026-12-22 15:36:23] [C][i2c:191]:   Recovery: bus successfully recovered
+[2026-12-22 15:36:23] [C][i2c:040]: Results from bus scan:
+[2026-12-22 15:36:23] [C][i2c:049]: Found device at address 0x3C
+[2026-12-22 15:36:23] [C][spi:066]: SPI bus:
+[2026-12-22 15:36:23] [C][spi:184]:   CLK Pin: GPIO9
+[2026-12-22 15:36:23] [C][spi:184]:   SDI Pin: GPIO11
+[2026-12-22 15:36:23] [C][spi:184]:   SDO Pin: GPIO10
+[2026-12-22 15:36:23] [C][spi:077]:   Using HW SPI: SPI2_HOST
+[2026-12-22 15:36:23] [C][switch.gpio:107]: GPIO Switch 'vext_power'
+  Restore Mode: always ON
+[2026-12-22 15:36:23] [C][switch.gpio:184]:   Pin: GPIO36
+[2026-12-22 15:36:23] [C][switch.gpio:107]: GPIO Switch 'Test: VBAT ADC Enable (GPIO37)'
+  Restore Mode: always ON
+[2026-12-22 15:36:23] [C][switch.gpio:184]:   Pin: GPIO37
+[2026-12-22 15:36:23] [C][gpio.output:009]: Binary Output:
+[2026-12-22 15:36:23] [C][gpio.output:184]:   Pin: GPIO35
+[2026-12-22 15:36:23] [C][gpio.binary_sensor:206]: GPIO Binary Sensor 'Test: PRG Button (GPIO0)'
+[2026-12-22 15:36:23] [C][gpio.binary_sensor:184]:   Pin: GPIO0
+[2026-12-22 15:36:23] [C][gpio.binary_sensor:057]:   Mode: interrupt
+  Interrupt Type: ANY_EDGE
+[2026-12-22 15:36:23] [C][template.sensor:017]: Template Sensor 'Last RX RSSI'
+  State Class: 'measurement'
+  Unit of Measurement: 'dBm'
+  Accuracy Decimals: 1
+[2026-12-22 15:36:23] [C][template.sensor:222]:   Device Class: 'signal_strength'
+[2026-12-22 15:36:23] [C][template.sensor:368]:   Update Interval: 60.000s
+[2026-12-22 15:36:23] [C][template.sensor:017]: Template Sensor 'Last RX Length'
+  State Class: ''
+  Unit of Measurement: 'bytes'
+  Accuracy Decimals: 0
+[2026-12-22 15:36:23] [C][template.sensor:368]:   Update Interval: 60.000s
+[2026-12-22 15:36:23] [C][template.sensor:017]: Template Sensor 'Loop Stack Min Free'
+  State Class: ''
+  Unit of Measurement: 'B'
+  Accuracy Decimals: 0
+[2026-12-22 15:36:23] [C][template.sensor:368]:   Update Interval: 30.000s
+[2026-12-22 15:36:23] [C][uptime.sensor:017]: Uptime Sensor 'Uptime'
+  State Class: 'total_increasing'
+  Unit of Measurement: 's'
+  Accuracy Decimals: 0
+[2026-12-22 15:36:23] [C][uptime.sensor:222]:   Device Class: 'duration'
+[2026-12-22 15:36:23] [C][uptime.sensor:214]:   Icon: 'mdi:timer-outline'
+[2026-12-22 15:36:23] [C][uptime.sensor:019]:   Type: Seconds
+[2026-12-22 15:36:23] [C][light:106]: Light 'Test: Onboard LED (GPIO35, non-inverted)'
+[2026-12-22 15:36:23] [C][quietcool.fan:206]: QuietCool Confirmed Fan 'QuietCool Fan'
+[2026-12-22 15:36:23] [C][quietcool.fan:303]:   Speed: YES
+  Speed count: 2
+[2026-12-22 15:36:23] [C][quietcool.timer:012]: QuietCool Fan Timer
+[2026-12-22 15:36:23] [C][quietcool.timer:013]:   Every option transmits: a duration starts the fan (at LOW if stopped); None means run continuously and will restart a fan whose timer expired.
+[2026-12-22 15:36:23] [C][version.text_sensor:206]: Version Text Sensor 'ESPHome Version'
+[2026-12-22 15:36:23] [C][version.text_sensor:214]:   Icon: 'mdi:new-box'
+[2026-12-22 15:36:23] [C][wifi_info:206]: IP Address 'IP Address'
+[2026-12-22 15:36:23] [C][adc:017]: ADC Sensor 'Test: VBAT ADC Raw (GPIO1)'
+  State Class: 'measurement'
+  Unit of Measurement: 'V'
+  Accuracy Decimals: 3
+[2026-12-22 15:36:23] [C][adc:222]:   Device Class: 'voltage'
+[2026-12-22 15:36:23] [C][adc:184]:   Pin: GPIO1
+[2026-12-22 15:36:23] [C][adc:118]:   Channel:       0
+  Unit:          ADC1
+  Attenuation:   12 dB
+  Samples:       1
+  Sampling mode: average
+  Setup Status:
+    Handle Init:  OK
+    Config:       OK
+    Calibration:  OK
+    Overall Init: OK
+[2026-12-22 15:36:23] [C][adc:368]:   Update Interval: 10.000s
+[2026-12-22 15:36:23] [C][quietcool.button:206]: QuietCool Controller Button 'Refresh Fan State'
+[2026-12-22 15:36:23] [C][quietcool.button:206]: QuietCool Controller Button 'Learn Remote ID'
+[2026-12-22 15:36:23] [C][quietcool.button:206]: QuietCool Controller Button 'Forget Remote ID'
+[2026-12-22 15:36:23] [C][ssd1306_i2c:018]: I2C SSD1306
+  Rotations: 0 °
+  Dimensions: 128px x 64px
+[2026-12-22 15:36:23] [C][ssd1306_i2c:019]:   Model: SSD1306 128x64
+  External VCC: NO
+  Flip X: YES
+  Flip Y: YES
+  Offset X: 0
+  Offset Y: 0
+  Inverted Color: NO
+[2026-12-22 15:36:23] [C][ssd1306_i2c:029]:   Address: 0x3C
+[2026-12-22 15:36:23] [C][ssd1306_i2c:184]:   Reset Pin: GPIO21
+[2026-12-22 15:36:23] [C][ssd1306_i2c:368]:   Update Interval: 1.000s
+[2026-12-22 15:36:23] [C][sx126x:215]: SX126x:
+  Ready for operation: YES
+[2026-12-22 15:36:23] [C][sx126x:184]:   CS Pin: GPIO8
+[2026-12-22 15:36:23] [C][sx126x:184]:   BUSY Pin: GPIO13
+[2026-12-22 15:36:23] [C][sx126x:184]:   RST Pin: GPIO12
+[2026-12-22 15:36:23] [C][sx126x:184]:   DIO1 Pin: GPIO14
+[2026-12-22 15:36:23] [C][sx126x:221]:   HW Version: SX1261 V2D 2D02
+  Requested configuration:
+  Frequency: 433920000 Hz
+  Bandwidth: 58600 Hz
+  PA Power: 17 dBm
+  PA Ramp: 40 us
+  Payload Length: 0
+  CRC Enable: FALSE
+  Rx Start: TRUE
+[2026-12-22 15:36:23] [C][sx126x:246]:   Modulation: FSK
+  Deviation: 10000 Hz
+  Shaping: NONE
+  Preamble Size: 8
+  Preamble Detect: 0
+  Bitrate: 2400b/s
+[2026-12-22 15:36:23] [C][sx126x:273]:   Sync Value: 0x2dd4
+[2026-12-22 15:36:23] [C][sx126x:277]:   Whitening Enable: FALSE
+[2026-12-22 15:36:23] [C][network:052]: Network:
+  TCP send buffer: 5760 bytes
+[2026-12-22 15:36:23] [C][captive_portal:134]: Captive Portal:
+[2026-12-22 15:36:23] [C][wifi:1817]: WiFi:
+  Local MAC: <MAC>
+  Connected: YES
+[2026-12-22 15:36:23] [C][wifi:1504]:   IP Address: <IP>
+[2026-12-22 15:36:23] [C][wifi:1515]:   SSID: '<SSID>'
+  BSSID: <MAC>
+  Hostname: 'quietcool-lora-v3'
+  Signal strength: -60 dB ▂▄▆█
+  Channel: 1
+  Subnet: 255.255.255.0
+  Gateway: <IP>
+  DNS1: <IP>
+  DNS2: 0.0.0.0
+[2026-12-22 15:36:23] [C][esphome.ota:132]: Over-The-Air updates:
+  Address: <IP>:3232
+  Version: 2
+  Encryption: required
+[2026-12-22 15:36:23] [C][safe_mode:058]: Safe Mode:
+  Successful after: 60s
+  Invoke after: 10 attempts
+  Duration: 300s
+[2026-12-22 15:36:23] [C][safe_mode:075]:   Bootloader rollback: support unknown
+[2026-12-22 15:36:23] [C][web_server.ota:244]: Web Server OTA
+[2026-12-22 15:36:23] [C][api:397]: Server:
+  Address: <IP>:6053
+  Listen backlog: 4
+  Max connections: 5
+[2026-12-22 15:36:23] [C][api:404]:   Noise encryption: YES
+[2026-12-22 15:36:24] [C][wifi_signal.sensor:017]: WiFi Signal 'WiFi Signal'
+  State Class: 'measurement'
+  Unit of Measurement: 'dBm'
+  Accuracy Decimals: 0
+[2026-12-22 15:36:24] [C][wifi_signal.sensor:222]:   Device Class: 'signal_strength'
+[2026-12-22 15:36:24] [C][mdns:336]: mDNS:
+  Hostname: quietcool-lora-v3
+[2026-12-22 15:36:24] [C][debug:017]: Debug component:
+[2026-12-22 15:36:24] [C][debug:017]:   Free space on heap 'Heap Free'
+    State Class: 'measurement'
+    Unit of Measurement: 'B'
+    Accuracy Decimals: 0
+[2026-12-22 15:36:24] [C][debug:214]:     Icon: 'mdi:counter'
+[2026-12-22 15:36:24] [D][debug:031]: ESPHome version 2026.12.2
+[2026-12-22 15:36:24] [D][debug:035]: Free Heap Size: 233148 bytes
+[2026-12-22 15:36:24] [D][debug:044]: Uptime: 0d 00h 03m 43s
+[2026-12-22 15:36:24] [D][debug:260]: ESP32 debug info:
+  Chip: ESP32-S3
+  Cores: 2
+  Revision: 2
+  CPU Frequency: 240 MHz
+  ESP-IDF Version: v6.1.1
+  EFuse MAC: <MAC>
+  Reset Reason: power-on event
+  Wakeup Cause: undefined
+[2026-12-22 15:36:24] [D][debug:280]:   Framework: ESP-IDF
+[2026-12-22 15:36:24] [C][debug:163]: Partition table:
+  Name         Type Subtype  Address    Size      
+[2026-12-22 15:36:24] [C][debug:170]:   otadata      1    0        0x00009000 0x00002000
+[2026-12-22 15:36:24] [C][debug:170]:   phy_init     1    1        0x0000B000 0x00001000
+[2026-12-22 15:36:24] [C][debug:170]:   app0         0    16       0x00010000 0x001C0000
+[2026-12-22 15:36:24] [C][debug:170]:   app1         0    17       0x001D0000 0x001C0000
+[2026-12-22 15:36:24] [C][debug:170]:   nvs          1    2        0x00390000 0x00070000
+[2026-12-22 15:36:24] [C][quietcool:164]: QuietCool confirmation controller
+[2026-12-22 15:36:31] [W][api.connection:2822]: ESPHome Logs 2026.12.2 (<IP>): Reading failed CONNECTION_CLOSED errno=128
+[2026-12-22 15:36:32] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-22 15:36:32] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-22 15:36:42] [STATE] Heap Free = 244240.0
+[2026-12-22 15:36:42] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-22 15:36:42] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-22 15:36:44] [STATE] Uptime = 243.75
+[2026-12-22 15:37:12] [STATE] Heap Free = 244204.0
+[2026-12-22 15:37:12] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-22 15:37:12] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-22 15:37:22] [I][qc.rx:212]: RX #5: 255 bytes rssi=-108.0 dBm snr=nan dB: 5A.CB.2B.03.34.1B.AB.A7.5E.59.42.8B.91.AE.FB.BA.8D.97.AB.E8.FA.95.97.25.4C.6B.7F.E9.43.DD.9F.DE.21.9A.B3.7D.45.CE.8E.CD.69.12.75.D6.5A.A3.74.D9.DF.CE.14.F5.65.C7.86.56.BA.AD.61.D4.D9.A8.A3.49.46.F2.FA.A8.BE.97.48.B4.4C.77.C6.61.34.72.ED.BE.23.DF.7D.5A.CF.E4.E5.2A.91.22.72.C8.F4.2C.08.90.AF.A6.E5.DB.D2.C1.DE.25.B2.9B.CD.30.56.CB.EC.B9.B7.D6.B5.55.C9.0C.D5.4F.53.8A.4A.76.75.DA.2B.BD.52.B9.4C.38.5D.21.EB.E7.1D.9B.DC.F8.8B.36.55.E5.C9.32.C
+[2026-12-22 15:37:22] [STATE] Battery Voltage (x4.9) = 0.005
+[2026-12-22 15:37:22] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.001
+[2026-12-22 15:37:22] [STATE] Last RX RSSI = -108.0
+[2026-12-22 15:37:22] [STATE] Last RX Length = 255.0
+[2026-12-22 15:37:23] [STATE] RX Rejected Count = 2.0

@@ -1,0 +1,1060 @@
+[2026-12-22 15:40:32] ### connected to quietcool-lora-v3 (ESPHome 2026.12.2, compiled 2026-12-21 14:51:03 -0700)
+[2026-12-22 15:40:32] [I][app:167]: ESPHome version 2026.12.2 compiled on 2026-12-21 14:51:03 -0700
+[2026-12-22 15:40:32] [I][app:174]: ESP32 Chip: ESP32-S3 rev0.2, 2 core(s)
+[2026-12-22 15:40:32] [W][app:192]: Set flash_chip: generic under esp32 > framework > advanced to save IRAM
+[2026-12-22 15:40:32] [C][logger:410]: Logger:
+  Max Level: DEBUG
+  Initial Level: DEBUG
+[2026-12-22 15:40:32] [C][logger:417]:   Log Baud Rate: 115200
+  Hardware UART: USB_SERIAL_JTAG
+[2026-12-22 15:40:32] [C][logger:426]:   Task Log Buffer Size: 768 bytes
+[2026-12-22 15:40:32] [C][i2c:174]: I2C Bus:
+[2026-12-22 15:40:32] [C][i2c:175]:   SDA Pin: GPIO17
+  SCL Pin: GPIO18
+  Frequency: 400000 Hz
+[2026-12-22 15:40:32] [C][i2c:191]:   Recovery: bus successfully recovered
+[2026-12-22 15:40:32] [C][i2c:040]: Results from bus scan:
+[2026-12-22 15:40:32] [C][i2c:049]: Found device at address 0x3C
+[2026-12-22 15:40:32] [C][spi:066]: SPI bus:
+[2026-12-22 15:40:32] [C][spi:184]:   CLK Pin: GPIO9
+[2026-12-22 15:40:32] [C][spi:184]:   SDI Pin: GPIO11
+[2026-12-22 15:40:32] [C][spi:184]:   SDO Pin: GPIO10
+[2026-12-22 15:40:32] [C][spi:077]:   Using HW SPI: SPI2_HOST
+[2026-12-22 15:40:32] [C][switch.gpio:107]: GPIO Switch 'vext_power'
+  Restore Mode: always ON
+[2026-12-22 15:40:32] [C][switch.gpio:184]:   Pin: GPIO36
+[2026-12-22 15:40:32] [C][switch.gpio:107]: GPIO Switch 'Test: VBAT ADC Enable (GPIO37)'
+  Restore Mode: always ON
+[2026-12-22 15:40:32] [C][switch.gpio:184]:   Pin: GPIO37
+[2026-12-22 15:40:32] [STATE] Fan State Known = True
+[2026-12-22 15:40:32] [STATE] Timer State Known = True
+[2026-12-22 15:40:32] [STATE] Fan Timer Remaining Known = False
+[2026-12-22 15:40:32] [STATE] Fan Confirmed Off = True
+[2026-12-22 15:40:32] [STATE] Controller Fault = False
+[2026-12-22 15:40:32] [STATE] Test: PRG Button (GPIO0) = False
+[2026-12-22 15:40:32] [STATE] QuietCool Fan = False
+[2026-12-22 15:40:32] [STATE] Test: Onboard LED (GPIO35, non-inverted) = False
+[2026-12-22 15:40:32] [STATE] Timer Remaining = nan
+[2026-12-22 15:40:32] [STATE] TX Count = 1.0
+[2026-12-22 15:40:32] [STATE] RX Valid Count = 3.0
+[2026-12-22 15:40:32] [STATE] RX Rejected Count = 3.0
+[2026-12-22 15:40:32] [STATE] Last RX RSSI = -110.5
+[2026-12-22 15:40:32] [STATE] Last RX Length = 37.0
+[2026-12-22 15:40:32] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:40:32] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:40:32] [STATE] Loop Stack Min Free = 10318.0
+[2026-12-22 15:40:32] [STATE] Heap Free = 243376.0
+[2026-12-22 15:40:32] [STATE] WiFi Signal = -43.0
+[2026-12-22 15:40:32] [STATE] Uptime = 423.75
+[2026-12-22 15:40:32] [STATE] Test: VBAT ADC Enable (GPIO37) = False
+[2026-12-22 15:40:32] [STATE] Command Confirmation Status = idle
+[2026-12-22 15:40:32] [STATE] Fan Evidence Source = boot_query
+[2026-12-22 15:40:32] [STATE] Last TX Command = <unknown>
+[2026-12-22 15:40:32] [STATE] Last Valid RX Frame = 0x90
+[2026-12-22 15:40:32] [STATE] Last Confirmed Fan State = off
+[2026-12-22 15:40:32] [STATE] Fan Speed Capability = 2
+[2026-12-22 15:40:32] [STATE] Remote Sender ID = 0xCB00E0C6
+[2026-12-22 15:40:32] [STATE] Diagnostic Timeline = 0.311 coff=0; 0.454 tx boot; 0.842 rx 90* x2; 0.973 coff=1; 1.102 rx 90
+[2026-12-22 15:40:32] [STATE] Fan Speed Band = capability 2, listed 2, step 50.00%
+[2026-12-22 15:40:32] [STATE] Reset Reason = power-on event
+[2026-12-22 15:40:32] [STATE] ESPHome Version = 2026.12.2 (config hash 0x34906522, built 2026-12-21 14:51:03 -0700)
+[2026-12-22 15:40:32] [STATE] Fan Timer = None
+[2026-12-22 15:40:32] [C][gpio.output:009]: Binary Output:
+[2026-12-22 15:40:32] [C][gpio.output:184]:   Pin: GPIO35
+[2026-12-22 15:40:32] [C][gpio.binary_sensor:206]: GPIO Binary Sensor 'Test: PRG Button (GPIO0)'
+[2026-12-22 15:40:32] [C][gpio.binary_sensor:184]:   Pin: GPIO0
+[2026-12-22 15:40:32] [C][gpio.binary_sensor:057]:   Mode: interrupt
+  Interrupt Type: ANY_EDGE
+[2026-12-22 15:40:32] [C][template.sensor:017]: Template Sensor 'Last RX RSSI'
+  State Class: 'measurement'
+  Unit of Measurement: 'dBm'
+  Accuracy Decimals: 1
+[2026-12-22 15:40:32] [C][template.sensor:222]:   Device Class: 'signal_strength'
+[2026-12-22 15:40:32] [C][template.sensor:368]:   Update Interval: 60.000s
+[2026-12-22 15:40:32] [C][template.sensor:017]: Template Sensor 'Last RX Length'
+  State Class: ''
+  Unit of Measurement: 'bytes'
+  Accuracy Decimals: 0
+[2026-12-22 15:40:32] [C][template.sensor:368]:   Update Interval: 60.000s
+[2026-12-22 15:40:32] [C][template.sensor:017]: Template Sensor 'Loop Stack Min Free'
+  State Class: ''
+  Unit of Measurement: 'B'
+  Accuracy Decimals: 0
+[2026-12-22 15:40:32] [C][template.sensor:368]:   Update Interval: 30.000s
+[2026-12-22 15:40:32] [C][uptime.sensor:017]: Uptime Sensor 'Uptime'
+  State Class: 'total_increasing'
+  Unit of Measurement: 's'
+  Accuracy Decimals: 0
+[2026-12-22 15:40:32] [C][uptime.sensor:222]:   Device Class: 'duration'
+[2026-12-22 15:40:32] [C][uptime.sensor:214]:   Icon: 'mdi:timer-outline'
+[2026-12-22 15:40:32] [C][uptime.sensor:019]:   Type: Seconds
+[2026-12-22 15:40:32] [C][light:106]: Light 'Test: Onboard LED (GPIO35, non-inverted)'
+[2026-12-22 15:40:32] [C][quietcool.fan:206]: QuietCool Confirmed Fan 'QuietCool Fan'
+[2026-12-22 15:40:32] [C][quietcool.fan:303]:   Speed: YES
+  Speed count: 2
+[2026-12-22 15:40:32] [C][quietcool.timer:012]: QuietCool Fan Timer
+[2026-12-22 15:40:32] [C][quietcool.timer:013]:   Every option transmits: a duration starts the fan (at LOW if stopped); None means run continuously and will restart a fan whose timer expired.
+[2026-12-22 15:40:32] [C][version.text_sensor:206]: Version Text Sensor 'ESPHome Version'
+[2026-12-22 15:40:32] [C][version.text_sensor:214]:   Icon: 'mdi:new-box'
+[2026-12-22 15:40:32] [C][wifi_info:206]: IP Address 'IP Address'
+[2026-12-22 15:40:32] [C][adc:017]: ADC Sensor 'Test: VBAT ADC Raw (GPIO1)'
+  State Class: 'measurement'
+  Unit of Measurement: 'V'
+  Accuracy Decimals: 3
+[2026-12-22 15:40:32] [C][adc:222]:   Device Class: 'voltage'
+[2026-12-22 15:40:32] [C][adc:184]:   Pin: GPIO1
+[2026-12-22 15:40:32] [C][adc:118]:   Channel:       0
+  Unit:          ADC1
+  Attenuation:   12 dB
+  Samples:       1
+  Sampling mode: average
+  Setup Status:
+    Handle Init:  OK
+    Config:       OK
+    Calibration:  OK
+    Overall Init: OK
+[2026-12-22 15:40:32] [C][adc:368]:   Update Interval: 10.000s
+[2026-12-22 15:40:32] [C][quietcool.button:206]: QuietCool Controller Button 'Refresh Fan State'
+[2026-12-22 15:40:32] [C][quietcool.button:206]: QuietCool Controller Button 'Learn Remote ID'
+[2026-12-22 15:40:32] [C][quietcool.button:206]: QuietCool Controller Button 'Forget Remote ID'
+[2026-12-22 15:40:32] [C][ssd1306_i2c:018]: I2C SSD1306
+  Rotations: 0 °
+  Dimensions: 128px x 64px
+[2026-12-22 15:40:32] [C][ssd1306_i2c:019]:   Model: SSD1306 128x64
+  External VCC: NO
+  Flip X: YES
+  Flip Y: YES
+  Offset X: 0
+  Offset Y: 0
+  Inverted Color: NO
+[2026-12-22 15:40:32] [C][ssd1306_i2c:029]:   Address: 0x3C
+[2026-12-22 15:40:32] [C][ssd1306_i2c:184]:   Reset Pin: GPIO21
+[2026-12-22 15:40:32] [C][ssd1306_i2c:368]:   Update Interval: 1.000s
+[2026-12-22 15:40:32] [C][sx126x:215]: SX126x:
+  Ready for operation: YES
+[2026-12-22 15:40:32] [C][sx126x:184]:   CS Pin: GPIO8
+[2026-12-22 15:40:32] [C][sx126x:184]:   BUSY Pin: GPIO13
+[2026-12-22 15:40:32] [C][sx126x:184]:   RST Pin: GPIO12
+[2026-12-22 15:40:32] [C][sx126x:184]:   DIO1 Pin: GPIO14
+[2026-12-22 15:40:32] [C][sx126x:221]:   HW Version: SX1261 V2D 2D02
+  Requested configuration:
+  Frequency: 433920000 Hz
+  Bandwidth: 58600 Hz
+  PA Power: 17 dBm
+  PA Ramp: 40 us
+  Payload Length: 0
+  CRC Enable: FALSE
+  Rx Start: TRUE
+[2026-12-22 15:40:32] [C][sx126x:246]:   Modulation: FSK
+  Deviation: 10000 Hz
+  Shaping: NONE
+  Preamble Size: 8
+  Preamble Detect: 0
+  Bitrate: 2400b/s
+[2026-12-22 15:40:32] [C][sx126x:273]:   Sync Value: 0x2dd4
+[2026-12-22 15:40:32] [C][sx126x:277]:   Whitening Enable: FALSE
+[2026-12-22 15:40:32] [C][network:052]: Network:
+  TCP send buffer: 5760 bytes
+[2026-12-22 15:40:32] [STATE] Battery Voltage (x4.9) = 4.091
+[2026-12-22 15:40:32] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.835
+[2026-12-22 15:40:33] [C][captive_portal:134]: Captive Portal:
+[2026-12-22 15:40:33] [C][wifi:1817]: WiFi:
+  Local MAC: <MAC>
+  Connected: YES
+[2026-12-22 15:40:33] [C][wifi:1504]:   IP Address: <IP>
+[2026-12-22 15:40:33] [C][wifi:1515]:   SSID: '<SSID>'
+  BSSID: <MAC>
+  Hostname: 'quietcool-lora-v3'
+  Signal strength: -43 dB ▂▄▆█
+  Channel: 11
+  Subnet: 255.255.255.0
+  Gateway: <IP>
+  DNS1: <IP>
+  DNS2: 0.0.0.0
+[2026-12-22 15:40:33] [C][esphome.ota:132]: Over-The-Air updates:
+  Address: <IP>:3232
+  Version: 2
+  Encryption: required
+[2026-12-22 15:40:33] [C][safe_mode:058]: Safe Mode:
+  Successful after: 60s
+  Invoke after: 10 attempts
+  Duration: 300s
+[2026-12-22 15:40:33] [C][safe_mode:075]:   Bootloader rollback: support unknown
+[2026-12-22 15:40:33] [C][web_server.ota:244]: Web Server OTA
+[2026-12-22 15:40:33] [C][api:397]: Server:
+  Address: <IP>:6053
+  Listen backlog: 4
+  Max connections: 5
+[2026-12-22 15:40:33] [C][api:404]:   Noise encryption: YES
+[2026-12-22 15:40:33] [C][wifi_signal.sensor:017]: WiFi Signal 'WiFi Signal'
+  State Class: 'measurement'
+  Unit of Measurement: 'dBm'
+  Accuracy Decimals: 0
+[2026-12-22 15:40:33] [C][wifi_signal.sensor:222]:   Device Class: 'signal_strength'
+[2026-12-22 15:40:33] [C][mdns:336]: mDNS:
+  Hostname: quietcool-lora-v3
+[2026-12-22 15:40:33] [C][debug:017]: Debug component:
+[2026-12-22 15:40:33] [C][debug:017]:   Free space on heap 'Heap Free'
+    State Class: 'measurement'
+    Unit of Measurement: 'B'
+    Accuracy Decimals: 0
+[2026-12-22 15:40:33] [C][debug:214]:     Icon: 'mdi:counter'
+[2026-12-22 15:40:33] [D][debug:031]: ESPHome version 2026.12.2
+[2026-12-22 15:40:33] [D][debug:035]: Free Heap Size: 239504 bytes
+[2026-12-22 15:40:33] [D][debug:044]: Uptime: 0d 00h 07m 52s
+[2026-12-22 15:40:33] [D][debug:260]: ESP32 debug info:
+  Chip: ESP32-S3
+  Cores: 2
+  Revision: 2
+  CPU Frequency: 240 MHz
+  ESP-IDF Version: v6.1.1
+  EFuse MAC: <MAC>
+  Reset Reason: power-on event
+  Wakeup Cause: undefined
+[2026-12-22 15:40:33] [D][debug:280]:   Framework: ESP-IDF
+[2026-12-22 15:40:33] [C][debug:163]: Partition table:
+  Name         Type Subtype  Address    Size      
+[2026-12-22 15:40:33] [C][debug:170]:   otadata      1    0        0x00009000 0x00002000
+[2026-12-22 15:40:33] [C][debug:170]:   phy_init     1    1        0x0000B000 0x00001000
+[2026-12-22 15:40:33] [C][debug:170]:   app0         0    16       0x00010000 0x001C0000
+[2026-12-22 15:40:33] [C][debug:170]:   app1         0    17       0x001D0000 0x001C0000
+[2026-12-22 15:40:33] [C][debug:170]:   nvs          1    2        0x00390000 0x00070000
+[2026-12-22 15:40:33] [C][quietcool:164]: QuietCool confirmation controller
+[2026-12-22 15:40:42] [STATE] Heap Free = 243232.0
+[2026-12-22 15:40:42] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:40:42] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:40:44] [STATE] Uptime = 483.75
+[2026-12-22 15:41:42] [STATE] Heap Free = 243204.0
+[2026-12-22 15:41:44] [STATE] Uptime = 543.75
+[2026-12-22 15:41:45] [STATE] WiFi Signal = -44.0
+[2026-12-22 15:42:03] [STATE] Battery Voltage (x4.9) = 4.091
+[2026-12-22 15:42:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.835
+[2026-12-22 15:42:12] [STATE] Heap Free = 243168.0
+[2026-12-22 15:42:12] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:42:12] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:42:28] [D][quietcool.timeline:679]: 587.760 tx hb
+[2026-12-22 15:42:28] [STATE] TX Count = 2.0
+[2026-12-22 15:42:28] [STATE] Diagnostic Timeline = 0.311 coff=0; 0.454 tx boot; 0.842 rx 90* x2; 0.973 coff=1; 1.102 rx 90; 587.760 tx hb
+[2026-12-22 15:42:28] [I][qc.rx:212]: RX #7: 6 bytes rssi=-61.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 15:42:28] [D][quietcool.timeline:679]: 588.152 rx 90*
+[2026-12-22 15:42:28] [STATE] Last RX RSSI = -61.5
+[2026-12-22 15:42:28] [STATE] Last RX Length = 6.0
+[2026-12-22 15:42:28] [STATE] Diagnostic Timeline = 0.311 coff=0; 0.454 tx boot; 0.842 rx 90* x2; 0.973 coff=1; 1.102 rx 90; 587.760 tx hb; 588.152 rx 90*
+[2026-12-22 15:42:28] [STATE] RX Valid Count = 4.0
+[2026-12-22 15:42:28] [I][qc.rx:212]: RX #8: 6 bytes rssi=-61.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 15:42:28] [D][quietcool.timeline:679]: 588.152 rx 90* x2
+[2026-12-22 15:42:28] [STATE] Timer Remaining = nan
+[2026-12-22 15:42:28] [STATE] Fan Evidence Source = heartbeat_query
+[2026-12-22 15:42:28] [STATE] Diagnostic Timeline = 0.311 coff=0; 0.454 tx boot; 0.842 rx 90* x2; 0.973 coff=1; 1.102 rx 90; 587.760 tx hb; 588.152 rx 90* x2
+[2026-12-22 15:42:28] [I][qc.rx:212]: RX #9: 6 bytes rssi=-61.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 15:42:28] [D][quietcool.timeline:679]: 588.412 rx 90
+[2026-12-22 15:42:28] [STATE] Diagnostic Timeline = 0.311 coff=0; 0.454 tx boot; 0.842 rx 90* x2; 0.973 coff=1; 1.102 rx 90; 587.760 tx hb; 588.152 rx 90* x2; 588.412 rx 90
+[2026-12-22 15:42:29] [STATE] RX Valid Count = 6.0
+[2026-12-22 15:42:32] [STATE] Battery Voltage (x4.9) = 4.091
+[2026-12-22 15:42:32] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.835
+[2026-12-22 15:42:42] [STATE] Heap Free = 243236.0
+[2026-12-22 15:42:42] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:42:42] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:42:44] [STATE] Uptime = 603.75
+[2026-12-22 15:42:45] [STATE] WiFi Signal = -43.0
+[2026-12-22 15:42:49] [D][wifi:2861]: Roam check skipped, signal good (-43 dBm, attempt 1/3)
+[2026-12-22 15:43:12] [STATE] Heap Free = 243272.0
+[2026-12-22 15:43:32] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 15:43:32] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 15:43:42] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:43:42] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:43:44] [STATE] Uptime = 663.75
+[2026-12-22 15:44:12] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 15:44:12] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 15:44:22] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:44:22] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:44:44] [STATE] Uptime = 723.75
+[2026-12-22 15:44:45] [STATE] WiFi Signal = -44.0
+[2026-12-22 15:45:22] [STATE] Battery Voltage (x4.9) = 4.091
+[2026-12-22 15:45:22] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.835
+[2026-12-22 15:45:32] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:45:32] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:45:44] [STATE] Uptime = 783.75
+[2026-12-22 15:45:45] [STATE] WiFi Signal = -43.0
+[2026-12-22 15:46:44] [STATE] Uptime = 843.75
+[2026-12-22 15:46:45] [STATE] WiFi Signal = -44.0
+[2026-12-22 15:46:52] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 15:46:52] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 15:47:02] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:47:02] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:47:12] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 15:47:12] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 15:47:23] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:47:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:47:44] [STATE] Uptime = 903.75
+[2026-12-22 15:47:49] [D][wifi:2861]: Roam check skipped, signal good (-44 dBm, attempt 2/3)
+[2026-12-22 15:48:03] [STATE] Battery Voltage (x4.9) = 4.091
+[2026-12-22 15:48:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.835
+[2026-12-22 15:48:12] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:48:12] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:48:32] [STATE] Battery Voltage (x4.9) = 4.091
+[2026-12-22 15:48:32] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.835
+[2026-12-22 15:48:42] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:48:42] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:48:44] [STATE] Uptime = 963.75
+[2026-12-22 15:48:52] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 15:48:52] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 15:49:03] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:49:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:49:32] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 15:49:32] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 15:49:42] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:49:42] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:49:44] [STATE] Uptime = 1023.75
+[2026-12-22 15:50:42] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 15:50:42] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 15:50:44] [STATE] Uptime = 1083.75
+[2026-12-22 15:50:45] [STATE] WiFi Signal = -42.0
+[2026-12-22 15:51:02] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:51:02] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:51:44] [STATE] Uptime = 1143.75
+[2026-12-22 15:51:45] [STATE] WiFi Signal = -45.0
+[2026-12-22 15:51:52] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 15:51:52] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 15:52:02] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:52:02] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:52:33] [D][quietcool.timeline:679]: 1193.416 tx hb
+[2026-12-22 15:52:33] [STATE] TX Count = 3.0
+[2026-12-22 15:52:33] [STATE] Diagnostic Timeline = 0.311 coff=0; 0.454 tx boot; 0.842 rx 90* x2; 0.973 coff=1; 1.102 rx 90; 587.760 tx hb; 588.152 rx 90* x2; 588.412 rx 90; 1193.416 tx hb
+[2026-12-22 15:52:34] [I][qc.rx:212]: RX #10: 6 bytes rssi=-61.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 15:52:34] [D][quietcool.timeline:679]: 1193.808 rx 90*
+[2026-12-22 15:52:34] [STATE] Diagnostic Timeline = 0.311 coff=0; 0.454 tx boot; 0.842 rx 90* x2; 0.973 coff=1; 1.102 rx 90; 587.760 tx hb; 588.152 rx 90* x2; 588.412 rx 90; 1193.416 tx hb; 1193.808 rx 90*
+[2026-12-22 15:52:34] [STATE] RX Valid Count = 7.0
+[2026-12-22 15:52:34] [I][qc.rx:212]: RX #11: 6 bytes rssi=-62.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 15:52:34] [D][quietcool.timeline:679]: 1193.808 rx 90* x2
+[2026-12-22 15:52:34] [STATE] Last RX RSSI = -62.0
+[2026-12-22 15:52:34] [STATE] Timer Remaining = nan
+[2026-12-22 15:52:34] [STATE] Diagnostic Timeline = 0.311 coff=0; 0.454 tx boot; 0.842 rx 90* x2; 0.973 coff=1; 1.102 rx 90; 587.760 tx hb; 588.152 rx 90* x2; 588.412 rx 90; 1193.416 tx hb; 1193.808 rx 90* x2
+[2026-12-22 15:52:34] [I][qc.rx:212]: RX #12: 6 bytes rssi=-61.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 15:52:34] [D][quietcool.timeline:679]: 1194.068 rx 90
+[2026-12-22 15:52:34] [STATE] Last RX RSSI = -61.0
+[2026-12-22 15:52:34] [STATE] Diagnostic Timeline = 0.311 coff=0; 0.454 tx boot; 0.842 rx 90* x2; 0.973 coff=1; 1.102 rx 90; 587.760 tx hb; 588.152 rx 90* x2; 588.412 rx 90; 1193.416 tx hb; 1193.808 rx 90* x2; 1194.068 rx 90
+[2026-12-22 15:52:35] [STATE] RX Valid Count = 9.0
+[2026-12-22 15:52:42] [STATE] Heap Free = 243152.0
+[2026-12-22 15:52:44] [STATE] Uptime = 1203.75
+[2026-12-22 15:52:45] [STATE] WiFi Signal = -44.0
+[2026-12-22 15:52:49] [D][wifi:2861]: Roam check skipped, signal good (-44 dBm, attempt 3/3)
+[2026-12-22 15:53:13] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 15:53:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 15:53:33] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:53:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:53:43] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 15:53:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 15:53:44] [STATE] Uptime = 1263.75
+[2026-12-22 15:53:45] [STATE] WiFi Signal = -43.0
+[2026-12-22 15:53:53] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 15:53:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 15:54:02] [STATE] Battery Voltage (x4.9) = 4.091
+[2026-12-22 15:54:02] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.835
+[2026-12-22 15:54:13] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:54:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:54:33] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 15:54:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 15:54:43] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:54:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:54:44] [STATE] Uptime = 1323.75
+[2026-12-22 15:54:45] [STATE] WiFi Signal = -44.0
+[2026-12-22 15:55:07] [I][qc.rx:212]: RX #13: 200 bytes rssi=-109.5 dBm snr=nan dB: 61.DC.14.35.0A.26.89.19.DC.7E.<IP>.E3.B9.C7.9E.8D.AA.DB.45.77.66.CF.35.BE.EF.F6.1A.E7.E1.A5.AE.75.EB.2A.AA.AD.9D.AE.BF.FA.E1.96.99.BB.86.97.8D.5D.8F.3D.08.D9.95.0B.A9.E7.63.34.A4.BE.E5.E3.5E.4A.CF.6F.65.36.55.EC.DC.65.5E.FC.08.B2.90.0F.32.1A.BA.E5.A4.5B.B5.27.ED.7F.6C.C6.AD.09.35.F6.03.9E.70.CC.59.C2.<IP>.B8.9E.1F.F7.4D.55.0E.BC.7F.E3.7F.17.15.57.EF.E5.9E.71.BA.41.6A.1E.7A.8A.21.CB.89.4E.D4.25.D6.B2.29.5D.9A.0E.C9.AF.45.
+[2026-12-22 15:55:07] [STATE] Last RX RSSI = -109.5
+[2026-12-22 15:55:07] [STATE] Last RX Length = 200.0
+[2026-12-22 15:55:07] [STATE] RX Rejected Count = 4.0
+[2026-12-22 15:55:33] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 15:55:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 15:55:39] [I][qc.rx:212]: RX #14: 126 bytes rssi=-106.0 dBm snr=nan dB: 67.D7.F6.8C.B6.AD.66.EE.B4.A1.E7.F6.72.67.D9.C3.F3.91.CB.B9.FD.B3.56.94.FB.44.C4.C8.E6.D1.CE.66.67.D0.D2.A3.8F.76.C4.2A.25.F5.A8.C8.00.60.9E.05.D0.88.41.BE.0E.81.C5.2C.E2.AE.75.72.6F.E7.E0.63.38.1B.DB.E8.6B.51.3A.D0.56.D4.62.D5.1A.14.4E.8C.0C.02.C9.B3.2A.4E.AB.39.5A.CA.D2.55.3B.78.73.77.1D.5E.AF.16.9E.DE.6B.1F.95.A9.E0.ED.E4.9F.48.C0.22.FB.4B.51.43.C5.25.BA.57.A2.88.A4.2E.33 (126)
+[2026-12-22 15:55:39] [STATE] Last RX RSSI = -106.0
+[2026-12-22 15:55:39] [STATE] Last RX Length = 126.0
+[2026-12-22 15:55:39] [STATE] RX Rejected Count = 5.0
+[2026-12-22 15:55:43] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:55:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:55:44] [STATE] Uptime = 1383.75
+[2026-12-22 15:55:53] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 15:55:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 15:56:03] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:56:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:56:13] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 15:56:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 15:56:33] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:56:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:56:44] [STATE] Uptime = 1443.75
+[2026-12-22 15:57:13] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 15:57:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 15:57:23] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:57:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:57:42] [STATE] Heap Free = 243116.0
+[2026-12-22 15:57:43] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 15:57:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 15:57:44] [STATE] Uptime = 1503.75
+[2026-12-22 15:57:45] [STATE] WiFi Signal = -45.0
+[2026-12-22 15:57:53] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:57:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:58:03] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 15:58:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 15:58:12] [STATE] Heap Free = 243152.0
+[2026-12-22 15:58:13] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:58:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:58:32] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 15:58:32] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 15:58:43] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:58:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:58:44] [STATE] Uptime = 1563.75
+[2026-12-22 15:58:45] [STATE] WiFi Signal = -43.0
+[2026-12-22 15:59:03] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 15:59:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 15:59:13] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 15:59:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 15:59:33] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 15:59:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 15:59:43] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 15:59:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 15:59:44] [STATE] Uptime = 1623.75
+[2026-12-22 15:59:45] [STATE] WiFi Signal = -45.0
+[2026-12-22 15:59:53] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 15:59:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:00:13] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:00:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:00:16] [I][qc.rx:212]: RX #15: 0 bytes rssi=-106.0 dBm snr=nan dB: 
+[2026-12-22 16:00:16] [STATE] Last RX Length = 0.0
+[2026-12-22 16:00:16] [STATE] RX Rejected Count = 6.0
+[2026-12-22 16:00:23] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:00:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:00:44] [STATE] Uptime = 1683.75
+[2026-12-22 16:00:45] [STATE] WiFi Signal = -44.0
+[2026-12-22 16:00:53] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 16:00:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 16:01:03] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:01:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:01:13] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:01:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:01:23] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:01:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:01:33] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 16:01:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 16:01:43] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:01:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:01:44] [STATE] Uptime = 1743.75
+[2026-12-22 16:01:45] [STATE] WiFi Signal = -43.0
+[2026-12-22 16:01:53] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 16:01:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 16:02:03] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:02:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:02:06] [D][quietcool.timeline:679]: 1765.937 tx hb
+[2026-12-22 16:02:06] [STATE] TX Count = 4.0
+[2026-12-22 16:02:06] [STATE] Diagnostic Timeline = 0.311 coff=0; 0.454 tx boot; 0.842 rx 90* x2; 0.973 coff=1; 1.102 rx 90; 587.760 tx hb; 588.152 rx 90* x2; 588.412 rx 90; 1193.416 tx hb; 1193.808 rx 90* x2; 1194.068 rx 90; 1765.937 tx hb
+[2026-12-22 16:02:06] [I][qc.rx:212]: RX #16: 6 bytes rssi=-61.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 16:02:06] [D][quietcool.timeline:679]: 1766.329 rx 90*
+[2026-12-22 16:02:06] [STATE] Last RX RSSI = -61.5
+[2026-12-22 16:02:06] [STATE] Last RX Length = 6.0
+[2026-12-22 16:02:06] [STATE] Diagnostic Timeline = 0.311 coff=0; 0.454 tx boot; 0.842 rx 90* x2; 0.973 coff=1; 1.102 rx 90; 587.760 tx hb; 588.152 rx 90* x2; 588.412 rx 90; 1193.416 tx hb; 1193.808 rx 90* x2; 1194.068 rx 90; 1765.937 tx hb; 1766.329 rx 90*
+[2026-12-22 16:02:06] [STATE] RX Valid Count = 10.0
+[2026-12-22 16:02:06] [I][qc.rx:212]: RX #17: 6 bytes rssi=-61.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 16:02:06] [D][quietcool.timeline:679]: 1766.329 rx 90* x2
+[2026-12-22 16:02:06] [STATE] Timer Remaining = nan
+[2026-12-22 16:02:06] [STATE] Diagnostic Timeline = 0.311 coff=0; 0.454 tx boot; 0.842 rx 90* x2; 0.973 coff=1; 1.102 rx 90; 587.760 tx hb; 588.152 rx 90* x2; 588.412 rx 90; 1193.416 tx hb; 1193.808 rx 90* x2; 1194.068 rx 90; 1765.937 tx hb; 1766.329 rx 90* x2
+[2026-12-22 16:02:06] [I][qc.rx:212]: RX #18: 6 bytes rssi=-61.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 16:02:06] [D][quietcool.timeline:679]: 1766.589 rx 90
+[2026-12-22 16:02:06] [STATE] Last RX RSSI = -61.0
+[2026-12-22 16:02:06] [STATE] Diagnostic Timeline = 0.311 coff=0; 0.454 tx boot; 0.842 rx 90* x2; 0.973 coff=1; 1.102 rx 90; 587.760 tx hb; 588.152 rx 90* x2; 588.412 rx 90; 1193.416 tx hb; 1193.808 rx 90* x2; 1194.068 rx 90; 1765.937 tx hb; 1766.329 rx 90* x2; 1766.589 rx 90
+[2026-12-22 16:02:07] [STATE] RX Valid Count = 12.0
+[2026-12-22 16:02:13] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:02:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:02:23] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:02:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:02:43] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:02:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:02:44] [STATE] Uptime = 1803.75
+[2026-12-22 16:02:53] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 16:02:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 16:03:03] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:03:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:03:23] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 16:03:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 16:03:33] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:03:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:03:43] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 16:03:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 16:03:44] [STATE] Uptime = 1863.75
+[2026-12-22 16:03:45] [STATE] WiFi Signal = -44.0
+[2026-12-22 16:03:53] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:03:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:04:03] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 16:04:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 16:04:13] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:04:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:04:23] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:04:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:04:33] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 16:04:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 16:04:43] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:04:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:04:44] [STATE] Uptime = 1923.75
+[2026-12-22 16:04:53] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:04:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:05:03] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 16:05:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 16:05:13] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:05:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:05:23] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:05:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:05:43] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 16:05:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 16:05:44] [STATE] Uptime = 1983.75
+[2026-12-22 16:05:45] [STATE] WiFi Signal = -43.0
+[2026-12-22 16:05:53] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:05:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:06:03] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:06:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:06:13] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 16:06:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 16:06:23] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:06:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:06:44] [STATE] Uptime = 2043.75
+[2026-12-22 16:07:03] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:07:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:07:06] [I][qc.rx:212]: RX #19: 249 bytes rssi=-110.5 dBm snr=nan dB: D1.F3.E0.55.5F.07.8D.39.48.8B.AF.91.4F.80.F3.7F.3A.13.83.9B.F5.61.E5.C5.40.B3.0D.F0.C3.E0.5B.35.55.B7.B7.F3.F3.EB.B3.FA.CC.46.9D.2A.6D.62.AC.8F.EA.FB.AA.93.90.2A.02.0F.<IP>.B3.D8.E3.F5.DC.F8.C0.BF.E9.A9.67.A4.B5.C8.AD.<IP>.54.A3.C7.FE.21.C4.53.AB.14.2A.4D.15.7B.2E.EA.DE.F5.64.37.8C.24.7E.CA.E4.30.91.13.2F.14.8B.A9.53.90.DC.DB.7F.7B.AB.A8.57.AA.2F.3A.9B.5C.3C.C4.B1.BC.E2.1D.21.35.6F.8A.2C.51.C8.AC.55.CC.34.F8.4B.46.0E.CD.
+[2026-12-22 16:07:06] [STATE] Last RX RSSI = -110.5
+[2026-12-22 16:07:06] [STATE] Last RX Length = 249.0
+[2026-12-22 16:07:06] [STATE] RX Rejected Count = 7.0
+[2026-12-22 16:07:13] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:07:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:07:23] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:07:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:07:33] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:07:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:07:44] [STATE] Uptime = 2103.75
+[2026-12-22 16:07:45] [STATE] WiFi Signal = -44.0
+[2026-12-22 16:08:44] [STATE] Uptime = 2163.75
+[2026-12-22 16:09:23] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:09:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:09:33] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 16:09:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 16:09:43] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:09:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:09:44] [STATE] Uptime = 2223.75
+[2026-12-22 16:09:45] [STATE] WiFi Signal = -45.0
+[2026-12-22 16:09:53] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:09:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:10:03] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:10:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:10:33] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:10:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:10:43] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:10:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:10:44] [STATE] Uptime = 2283.75
+[2026-12-22 16:10:53] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 16:10:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 16:11:03] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:11:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:11:33] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 16:11:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 16:11:42] [STATE] Heap Free = 243116.0
+[2026-12-22 16:11:43] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:11:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:11:44] [STATE] Uptime = 2343.75
+[2026-12-22 16:11:45] [STATE] WiFi Signal = -43.0
+[2026-12-22 16:12:12] [STATE] Heap Free = 243152.0
+[2026-12-22 16:12:27] [D][quietcool.timeline:679]: 2386.771 tx hb
+[2026-12-22 16:12:27] [STATE] TX Count = 5.0
+[2026-12-22 16:12:27] [STATE] Diagnostic Timeline = 0.311 coff=0; 0.454 tx boot; 0.842 rx 90* x2; 0.973 coff=1; 1.102 rx 90; 587.760 tx hb; 588.152 rx 90* x2; 588.412 rx 90; 1193.416 tx hb; 1193.808 rx 90* x2; 1194.068 rx 90; 1765.937 tx hb; 1766.329 rx 90* x2; 1766.589 rx 90; 2386.771 tx hb
+[2026-12-22 16:12:27] [I][qc.rx:212]: RX #20: 6 bytes rssi=-61.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 16:12:27] [D][quietcool.timeline:679]: 2387.166 rx 90*
+[2026-12-22 16:12:27] [STATE] Last RX RSSI = -61.0
+[2026-12-22 16:12:27] [STATE] Last RX Length = 6.0
+[2026-12-22 16:12:27] [STATE] Diagnostic Timeline = 0.454 tx boot; 0.842 rx 90* x2; 0.973 coff=1; 1.102 rx 90; 587.760 tx hb; 588.152 rx 90* x2; 588.412 rx 90; 1193.416 tx hb; 1193.808 rx 90* x2; 1194.068 rx 90; 1765.937 tx hb; 1766.329 rx 90* x2; 1766.589 rx 90; 2386.771 tx hb; 2387.166 rx 90*
+[2026-12-22 16:12:27] [STATE] RX Valid Count = 13.0
+[2026-12-22 16:12:27] [I][qc.rx:212]: RX #21: 6 bytes rssi=-61.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 16:12:27] [D][quietcool.timeline:679]: 2387.166 rx 90* x2
+[2026-12-22 16:12:27] [STATE] Timer Remaining = nan
+[2026-12-22 16:12:27] [STATE] Diagnostic Timeline = 0.454 tx boot; 0.842 rx 90* x2; 0.973 coff=1; 1.102 rx 90; 587.760 tx hb; 588.152 rx 90* x2; 588.412 rx 90; 1193.416 tx hb; 1193.808 rx 90* x2; 1194.068 rx 90; 1765.937 tx hb; 1766.329 rx 90* x2; 1766.589 rx 90; 2386.771 tx hb; 2387.166 rx 90* x2
+[2026-12-22 16:12:27] [I][qc.rx:212]: RX #22: 6 bytes rssi=-61.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 16:12:27] [D][quietcool.timeline:679]: 2387.424 rx 90
+[2026-12-22 16:12:27] [STATE] Diagnostic Timeline = 0.842 rx 90* x2; 0.973 coff=1; 1.102 rx 90; 587.760 tx hb; 588.152 rx 90* x2; 588.412 rx 90; 1193.416 tx hb; 1193.808 rx 90* x2; 1194.068 rx 90; 1765.937 tx hb; 1766.329 rx 90* x2; 1766.589 rx 90; 2386.771 tx hb; 2387.166 rx 90* x2; 2387.424 rx 90
+[2026-12-22 16:12:28] [STATE] RX Valid Count = 15.0
+[2026-12-22 16:12:38] [I][qc.rx:212]: RX #23: 128 bytes rssi=-109.5 dBm snr=nan dB: 09.CD.2E.B4.3E.BA.43.12.2B.31.5B.<IP>.1F.97.DF.33.25.FD.0A.77.C5.69.6F.38.1E.06.2E.49.8C.CC.33.AD.9B.15.5F.81.33.F9.7B.44.FB.D0.92.6D.82.FB.51.D7.6E.69.AD.E9.8D.BF.3F.38.B0.66.C5.E2.75.72.EF.E8.97.92.E7.54.02.52.C9.B5.2A.86.BB.18.22.ED.6E.91.24.C3.6A.ED.AA.<IP>.D8.B8.0A.06.92.78.1D.76.A6.A3.59.FF.FB.95.34.D6.5F.39.39.F1.C3.3D.32.67.B9.C0.A8.CE.A4.22.28.6D.73.13.07.C7 (128)
+[2026-12-22 16:12:38] [STATE] Last RX RSSI = -109.5
+[2026-12-22 16:12:38] [STATE] Last RX Length = 128.0
+[2026-12-22 16:12:38] [STATE] RX Rejected Count = 8.0
+[2026-12-22 16:12:42] [STATE] Heap Free = 242872.0
+[2026-12-22 16:12:43] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 16:12:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 16:12:44] [STATE] Uptime = 2403.75
+[2026-12-22 16:12:45] [STATE] WiFi Signal = -46.0
+[2026-12-22 16:12:53] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:12:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:13:12] [STATE] Heap Free = 242908.0
+[2026-12-22 16:13:23] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:13:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:13:33] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 16:13:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 16:13:43] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:13:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:13:44] [STATE] Uptime = 2463.75
+[2026-12-22 16:13:45] [STATE] WiFi Signal = -44.0
+[2026-12-22 16:13:53] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:13:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:14:03] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:14:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:14:13] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:14:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:14:43] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 16:14:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 16:14:44] [STATE] Uptime = 2523.75
+[2026-12-22 16:14:45] [STATE] WiFi Signal = -43.0
+[2026-12-22 16:14:53] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:14:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:15:03] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 16:15:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 16:15:13] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:15:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:15:23] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 16:15:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 16:15:25] [I][qc.rx:212]: RX #24: 207 bytes rssi=-109.5 dBm snr=nan dB: E7.F6.73.CC.AD.F5.<IP>.3C.ED.2C.3C.64.F9.89.BA.AB.58.69.7B.33.91.F5.66.1B.2A.BA.6D.1D.C8.B3.6D.85.CD.69.F8.2A.78.68.2E.D9.74.46.EC.8C.3B.4F.8B.52.8E.CE.81.CD.2C.FC.52.B9.A7.DB.ED.9E.CF.20.46.43.A0.30.6C.7A.<IP>.E8.15.FB.4D.6C.34.ED.E7.7D.66.AE.8A.44.AC.EB.67.68.72.CF.1E.0D.17.60.E9.33.73.A1.F1.65.FD.0C.BC.5D.5D.34.26.89.5B.5F.36.5C.E4.70.DF.D7.D1.55.0F.9F.33.E3.4E.B4.34.D1.8C.18.38.C9.A1.E5.93.F3.4E.7A.5B.15.D1.DA.FA.6F.
+[2026-12-22 16:15:25] [STATE] Last RX Length = 207.0
+[2026-12-22 16:15:25] [STATE] RX Rejected Count = 9.0
+[2026-12-22 16:15:33] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:15:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:15:43] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:15:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:15:44] [STATE] Uptime = 2583.75
+[2026-12-22 16:15:53] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:15:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:15:58] [I][qc.rx:212]: RX #25: 163 bytes rssi=-107.0 dBm snr=nan dB: 30.A7.1A.F3.88.0F.DF.94.A2.71.8B.31.07.94.F5.AC.<IP>.82.6A.AC.81.68.24.CA.57.04.A7.84.FE.11.A1.63.5D.27.20.7A.1F.D2.EE.DF.8C.04.2A.24.23.71.BA.45.A6.5A.3A.02.3B.9C.FA.E6.15.58.90.FC.37.E7.57.05.0B.D8.A0.D3.71.2A.79.DF.3D.04.97.EB.A5.36.DA.17.5F.DB.A4.9F.30.4D.5D.CC.AB.8C.21.65.9A.EB.95.0C.54.81.9B.00.CB.56.63.8E.65.44.C5.66.84.CD.E5.22.9A.50.62.3B.2F.95.6A.B2.27.A6.20.CB.E3.98.33.77.4E.AE.3E.CF.3E.26.37.61.FE.50.CB.<IP>.
+[2026-12-22 16:15:59] [STATE] Last RX RSSI = -107.0
+[2026-12-22 16:15:59] [STATE] Last RX Length = 163.0
+[2026-12-22 16:15:59] [STATE] RX Rejected Count = 10.0
+[2026-12-22 16:16:23] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:16:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:16:33] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:16:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:16:44] [STATE] Uptime = 2643.75
+[2026-12-22 16:16:45] [STATE] WiFi Signal = -44.0
+[2026-12-22 16:17:37] [D][quietcool.timeline:679]: 2696.949 tx hb
+[2026-12-22 16:17:37] [STATE] TX Count = 6.0
+[2026-12-22 16:17:37] [STATE] Diagnostic Timeline = 0.973 coff=1; 1.102 rx 90; 587.760 tx hb; 588.152 rx 90* x2; 588.412 rx 90; 1193.416 tx hb; 1193.808 rx 90* x2; 1194.068 rx 90; 1765.937 tx hb; 1766.329 rx 90* x2; 1766.589 rx 90; 2386.771 tx hb; 2387.166 rx 90* x2; 2387.424 rx 90; 2696.949 tx hb
+[2026-12-22 16:17:37] [I][qc.rx:212]: RX #26: 6 bytes rssi=-61.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 16:17:37] [D][quietcool.timeline:679]: 2697.341 rx 90*
+[2026-12-22 16:17:37] [STATE] Last RX RSSI = -61.0
+[2026-12-22 16:17:37] [STATE] Last RX Length = 6.0
+[2026-12-22 16:17:37] [STATE] Diagnostic Timeline = 1.102 rx 90; 587.760 tx hb; 588.152 rx 90* x2; 588.412 rx 90; 1193.416 tx hb; 1193.808 rx 90* x2; 1194.068 rx 90; 1765.937 tx hb; 1766.329 rx 90* x2; 1766.589 rx 90; 2386.771 tx hb; 2387.166 rx 90* x2; 2387.424 rx 90; 2696.949 tx hb; 2697.341 rx 90*
+[2026-12-22 16:17:37] [STATE] RX Valid Count = 16.0
+[2026-12-22 16:17:37] [I][qc.rx:212]: RX #27: 6 bytes rssi=-61.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 16:17:37] [D][quietcool.timeline:679]: 2697.341 rx 90* x2
+[2026-12-22 16:17:37] [STATE] Timer Remaining = nan
+[2026-12-22 16:17:37] [STATE] Diagnostic Timeline = 1.102 rx 90; 587.760 tx hb; 588.152 rx 90* x2; 588.412 rx 90; 1193.416 tx hb; 1193.808 rx 90* x2; 1194.068 rx 90; 1765.937 tx hb; 1766.329 rx 90* x2; 1766.589 rx 90; 2386.771 tx hb; 2387.166 rx 90* x2; 2387.424 rx 90; 2696.949 tx hb; 2697.341 rx 90* x2
+[2026-12-22 16:17:37] [I][qc.rx:212]: RX #28: 6 bytes rssi=-61.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 16:17:37] [D][quietcool.timeline:679]: 2697.635 rx 90
+[2026-12-22 16:17:38] [STATE] Diagnostic Timeline = 587.760 tx hb; 588.152 rx 90* x2; 588.412 rx 90; 1193.416 tx hb; 1193.808 rx 90* x2; 1194.068 rx 90; 1765.937 tx hb; 1766.329 rx 90* x2; 1766.589 rx 90; 2386.771 tx hb; 2387.166 rx 90* x2; 2387.424 rx 90; 2696.949 tx hb; 2697.341 rx 90* x2; 2697.635 rx 90
+[2026-12-22 16:17:38] [STATE] RX Valid Count = 18.0
+[2026-12-22 16:17:44] [STATE] Uptime = 2703.75
+[2026-12-22 16:18:13] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:18:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:18:23] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:18:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:18:33] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:18:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:18:43] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:18:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:18:44] [STATE] Uptime = 2763.75
+[2026-12-22 16:18:45] [STATE] WiFi Signal = -45.0
+[2026-12-22 16:19:44] [STATE] Uptime = 2823.75
+[2026-12-22 16:19:45] [STATE] WiFi Signal = -43.0
+[2026-12-22 16:20:42] [STATE] Heap Free = 242872.0
+[2026-12-22 16:20:44] [STATE] Uptime = 2883.75
+[2026-12-22 16:20:45] [STATE] WiFi Signal = -44.0
+[2026-12-22 16:21:12] [STATE] Heap Free = 242908.0
+[2026-12-22 16:21:44] [STATE] Uptime = 2943.75
+[2026-12-22 16:21:53] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:21:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:22:13] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:22:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:22:44] [STATE] Uptime = 3003.75
+[2026-12-22 16:23:25] [I][qc.rx:212]: RX #29: 83 bytes rssi=-109.5 dBm snr=nan dB: CE.8B.46.70.FF.06.A7.A1.A9.1F.51.ED.D5.E3.F1.93.7A.FE.5C.F5.2E.AF.AB.7A.96.EA.7B.FD.76.B0.FE.<IP>.79.D4.97.E9.68.F1.3B.DE.6A.87.6F.B3.1C.7A.CE.C9.8F.80.B4.FD.84.81.1F.40.BE.D7.ED.B0.3E.DB.88.B6.CF.C5.F5.77.4F.14.F8.04.C0.E8.72.0F.AF.D1.20.17 (83)
+[2026-12-22 16:23:26] [STATE] Last RX RSSI = -109.5
+[2026-12-22 16:23:26] [STATE] Last RX Length = 83.0
+[2026-12-22 16:23:26] [STATE] RX Rejected Count = 11.0
+[2026-12-22 16:23:43] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:23:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:23:44] [STATE] Uptime = 3063.75
+[2026-12-22 16:23:53] [STATE] Battery Voltage (x4.9) = 4.101
+[2026-12-22 16:23:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.837
+[2026-12-22 16:24:03] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:24:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:24:29] [I][qc.rx:212]: RX #30: 80 bytes rssi=-111.0 dBm snr=nan dB: 8F.90.CA.BC.70.93.99.BC.5C.<IP>.C4.74.AC.1E.9B.4A.6F.28.CF.3D.24.A2.1F.57.37.F1.AF.1D.6D.FA.92.62.1B.6F.44.C2.76.CE.EC.49.7F.<IP>.56.E5.BA.58.92.D6.5E.56.50.C8.C1.<IP>.D1.39.6B.C6.C3.BC.FC.93.5A.66.4A.B9.5B.42.5F.EF.5D (80)
+[2026-12-22 16:24:29] [STATE] Last RX RSSI = -111.0
+[2026-12-22 16:24:29] [STATE] Last RX Length = 80.0
+[2026-12-22 16:24:29] [STATE] RX Rejected Count = 12.0
+[2026-12-22 16:24:44] [STATE] Uptime = 3123.75
+[2026-12-22 16:25:00] [I][qc.rx:212]: RX #31: 20 bytes rssi=-109.0 dBm snr=nan dB: BA.23.26.5D.61.4B.5C.96.DB.2E.E5.B5.64.A4.56.1F.C1.8B.14.73 (20)
+[2026-12-22 16:25:00] [STATE] Last RX RSSI = -109.0
+[2026-12-22 16:25:00] [STATE] Last RX Length = 20.0
+[2026-12-22 16:25:00] [STATE] RX Rejected Count = 13.0
+[2026-12-22 16:25:23] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:25:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:25:33] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:25:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:25:44] [STATE] Uptime = 3183.75
+[2026-12-22 16:25:45] [STATE] WiFi Signal = -45.0
+[2026-12-22 16:25:47] [I][qc.rx:212]: RX #32: 95 bytes rssi=-109.0 dBm snr=nan dB: 71.46.C4.07.D5.CA.F4.34.9E.EF.1A.93.9E.68.EA.18.F0.C8.4D.34.47.34.E1.60.57.9B.47.50.B8.61.C7.39.56.CE.91.8C.5B.12.F4.4B.EA.FA.F8.1C.46.B7.43.31.AF.CE.73.AE.25.B3.FA.A8.DB.1E.56.B5.<IP>.7C.8D.9E.D7.81.7D.E6.AB.3F.3A.85.7E.70.15.85.1C.58.91.06.FD.62.F4.40.FE.85.3F.0B.87.D0.50.E3 (95)
+[2026-12-22 16:25:47] [STATE] Last RX Length = 95.0
+[2026-12-22 16:25:47] [STATE] RX Rejected Count = 14.0
+[2026-12-22 16:26:42] [STATE] Heap Free = 242872.0
+[2026-12-22 16:26:43] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:26:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:26:44] [STATE] Uptime = 3243.75
+[2026-12-22 16:26:45] [STATE] WiFi Signal = -44.0
+[2026-12-22 16:26:53] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:26:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:27:12] [STATE] Heap Free = 242908.0
+[2026-12-22 16:27:42] [STATE] Heap Free = 242872.0
+[2026-12-22 16:27:43] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:27:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:27:44] [STATE] Uptime = 3303.75
+[2026-12-22 16:27:53] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:27:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:28:01] [D][quietcool.timeline:679]: 3321.531 tx hb
+[2026-12-22 16:28:01] [STATE] TX Count = 7.0
+[2026-12-22 16:28:01] [STATE] Diagnostic Timeline = 588.412 rx 90; 1193.416 tx hb; 1193.808 rx 90* x2; 1194.068 rx 90; 1765.937 tx hb; 1766.329 rx 90* x2; 1766.589 rx 90; 2386.771 tx hb; 2387.166 rx 90* x2; 2387.424 rx 90; 2696.949 tx hb; 2697.341 rx 90* x2; 2697.635 rx 90; 3321.531 tx hb
+[2026-12-22 16:28:02] [I][qc.rx:212]: RX #33: 6 bytes rssi=-60.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 16:28:02] [D][quietcool.timeline:679]: 3321.922 rx 90*
+[2026-12-22 16:28:02] [STATE] Last RX RSSI = -60.5
+[2026-12-22 16:28:02] [STATE] Last RX Length = 6.0
+[2026-12-22 16:28:02] [STATE] Diagnostic Timeline = 588.412 rx 90; 1193.416 tx hb; 1193.808 rx 90* x2; 1194.068 rx 90; 1765.937 tx hb; 1766.329 rx 90* x2; 1766.589 rx 90; 2386.771 tx hb; 2387.166 rx 90* x2; 2387.424 rx 90; 2696.949 tx hb; 2697.341 rx 90* x2; 2697.635 rx 90; 3321.531 tx hb; 3321.922 rx 90*
+[2026-12-22 16:28:02] [STATE] RX Valid Count = 19.0
+[2026-12-22 16:28:02] [I][qc.rx:212]: RX #34: 6 bytes rssi=-61.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 16:28:02] [D][quietcool.timeline:679]: 3321.922 rx 90* x2
+[2026-12-22 16:28:02] [STATE] Last RX RSSI = -61.0
+[2026-12-22 16:28:02] [STATE] Timer Remaining = nan
+[2026-12-22 16:28:02] [STATE] Diagnostic Timeline = 1193.416 tx hb; 1193.808 rx 90* x2; 1194.068 rx 90; 1765.937 tx hb; 1766.329 rx 90* x2; 1766.589 rx 90; 2386.771 tx hb; 2387.166 rx 90* x2; 2387.424 rx 90; 2696.949 tx hb; 2697.341 rx 90* x2; 2697.635 rx 90; 3321.531 tx hb; 3321.922 rx 90* x2
+[2026-12-22 16:28:02] [I][qc.rx:212]: RX #35: 6 bytes rssi=-60.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 16:28:02] [D][quietcool.timeline:679]: 3322.184 rx 90
+[2026-12-22 16:28:02] [STATE] Last RX RSSI = -60.5
+[2026-12-22 16:28:02] [STATE] Diagnostic Timeline = 1193.808 rx 90* x2; 1194.068 rx 90; 1765.937 tx hb; 1766.329 rx 90* x2; 1766.589 rx 90; 2386.771 tx hb; 2387.166 rx 90* x2; 2387.424 rx 90; 2696.949 tx hb; 2697.341 rx 90* x2; 2697.635 rx 90; 3321.531 tx hb; 3321.922 rx 90* x2; 3322.184 rx 90
+[2026-12-22 16:28:03] [STATE] RX Valid Count = 21.0
+[2026-12-22 16:28:12] [STATE] Heap Free = 242908.0
+[2026-12-22 16:28:44] [STATE] Uptime = 3363.75
+[2026-12-22 16:28:45] [STATE] WiFi Signal = -45.0
+[2026-12-22 16:29:03] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:29:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:29:23] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:29:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:29:43] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:29:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:29:44] [STATE] Uptime = 3423.75
+[2026-12-22 16:29:45] [STATE] WiFi Signal = -44.0
+[2026-12-22 16:29:53] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:29:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:30:33] [STATE] Battery Voltage (x4.9) = 4.106
+[2026-12-22 16:30:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.838
+[2026-12-22 16:30:43] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:30:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:30:44] [STATE] Uptime = 3483.75
+[2026-12-22 16:30:45] [STATE] WiFi Signal = -45.0
+[2026-12-22 16:31:23] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:31:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:31:33] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:31:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:31:43] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:31:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:31:44] [STATE] Uptime = 3543.75
+[2026-12-22 16:31:45] [STATE] WiFi Signal = -43.0
+[2026-12-22 16:31:53] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:31:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:32:02] [I][qc.rx:212]: RX #36: 20 bytes rssi=-108.5 dBm snr=nan dB: 68.B4.3E.BD.B8.E9.69.A5.6A.B1.DB.54.C3.D9.3E.E5.B4.C4.AB.62 (20)
+[2026-12-22 16:32:02] [STATE] Last RX RSSI = -108.5
+[2026-12-22 16:32:02] [STATE] Last RX Length = 20.0
+[2026-12-22 16:32:02] [STATE] RX Rejected Count = 15.0
+[2026-12-22 16:32:03] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:32:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:32:23] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:32:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:32:42] [STATE] Heap Free = 242888.0
+[2026-12-22 16:32:44] [STATE] Uptime = 3603.75
+[2026-12-22 16:32:45] [STATE] WiFi Signal = -44.0
+[2026-12-22 16:33:12] [STATE] Heap Free = 242908.0
+[2026-12-22 16:33:13] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:33:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:33:17] [I][qc.rx:212]: RX #37: 148 bytes rssi=-107.5 dBm snr=nan dB: 7F.1F.40.34.9B.D0.FD.BC.1B.BA.7D.27.2B.6A.B5.1C.63.57.2F.8B.1F.3A.82.4E.2F.35.39.B5.2D.A7.9D.EB.A5.47.E6.83.0A.AE.B6.68.CA.6D.90.D2.70.C6.FB.93.B6.3D.A4.6C.13.E8.C2.F6.E7.2D.AA.B6.23.EF.B9.83.7B.DF.93.99.FC.33.5F.53.52.F7.BE.15.A7.B8.1B.BF.FD.FD.7C.A2.8E.EC.E7.DE.72.0E.4E.CA.DB.EB.BF.75.9F.BB.27.45.79.A5.B5.F7.9A.57.B7.2E.4D.53.6F.77.79.4A.25.7B.9C.67.F6.56.B6.15.59.6F.B0.A7.72.AD.5E.E1.1C.5F.5C.55.0F.07.AB.27.AC.57.BE.7A.DF.3A.7B.7A.
+[2026-12-22 16:33:17] [STATE] Last RX RSSI = -107.5
+[2026-12-22 16:33:17] [STATE] Last RX Length = 148.0
+[2026-12-22 16:33:17] [STATE] RX Rejected Count = 16.0
+[2026-12-22 16:33:23] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:33:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:33:42] [STATE] Heap Free = 242888.0
+[2026-12-22 16:33:44] [STATE] Uptime = 3663.75
+[2026-12-22 16:34:12] [STATE] Heap Free = 242908.0
+[2026-12-22 16:34:43] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:34:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:34:44] [STATE] Uptime = 3723.75
+[2026-12-22 16:34:45] [STATE] WiFi Signal = -43.0
+[2026-12-22 16:34:53] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:34:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:35:03] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:35:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:35:13] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:35:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:35:44] [STATE] Uptime = 3783.75
+[2026-12-22 16:35:45] [STATE] WiFi Signal = -44.0
+[2026-12-22 16:35:53] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:35:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:36:13] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:36:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:36:42] [STATE] Heap Free = 242888.0
+[2026-12-22 16:36:44] [STATE] Uptime = 3843.75
+[2026-12-22 16:36:53] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:36:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:37:12] [STATE] Heap Free = 242908.0
+[2026-12-22 16:37:13] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:37:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:37:23] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:37:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:37:31] [D][quietcool.timeline:679]: 3891.322 tx hb
+[2026-12-22 16:37:31] [STATE] TX Count = 8.0
+[2026-12-22 16:37:31] [STATE] Diagnostic Timeline = 1194.068 rx 90; 1765.937 tx hb; 1766.329 rx 90* x2; 1766.589 rx 90; 2386.771 tx hb; 2387.166 rx 90* x2; 2387.424 rx 90; 2696.949 tx hb; 2697.341 rx 90* x2; 2697.635 rx 90; 3321.531 tx hb; 3321.922 rx 90* x2; 3322.184 rx 90; 3891.322 tx hb
+[2026-12-22 16:37:32] [I][qc.rx:212]: RX #38: 6 bytes rssi=-61.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 16:37:32] [D][quietcool.timeline:679]: 3891.714 rx 90*
+[2026-12-22 16:37:32] [STATE] Last RX RSSI = -61.0
+[2026-12-22 16:37:32] [STATE] Last RX Length = 6.0
+[2026-12-22 16:37:32] [STATE] Diagnostic Timeline = 1194.068 rx 90; 1765.937 tx hb; 1766.329 rx 90* x2; 1766.589 rx 90; 2386.771 tx hb; 2387.166 rx 90* x2; 2387.424 rx 90; 2696.949 tx hb; 2697.341 rx 90* x2; 2697.635 rx 90; 3321.531 tx hb; 3321.922 rx 90* x2; 3322.184 rx 90; 3891.322 tx hb; 3891.714 rx 90*
+[2026-12-22 16:37:32] [STATE] RX Valid Count = 22.0
+[2026-12-22 16:37:32] [I][qc.rx:212]: RX #39: 6 bytes rssi=-61.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 16:37:32] [D][quietcool.timeline:679]: 3891.714 rx 90* x2
+[2026-12-22 16:37:32] [STATE] Timer Remaining = nan
+[2026-12-22 16:37:32] [STATE] Diagnostic Timeline = 1765.937 tx hb; 1766.329 rx 90* x2; 1766.589 rx 90; 2386.771 tx hb; 2387.166 rx 90* x2; 2387.424 rx 90; 2696.949 tx hb; 2697.341 rx 90* x2; 2697.635 rx 90; 3321.531 tx hb; 3321.922 rx 90* x2; 3322.184 rx 90; 3891.322 tx hb; 3891.714 rx 90* x2
+[2026-12-22 16:37:32] [I][qc.rx:212]: RX #40: 6 bytes rssi=-61.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 16:37:32] [D][quietcool.timeline:679]: 3891.975 rx 90
+[2026-12-22 16:37:32] [STATE] Diagnostic Timeline = 1766.329 rx 90* x2; 1766.589 rx 90; 2386.771 tx hb; 2387.166 rx 90* x2; 2387.424 rx 90; 2696.949 tx hb; 2697.341 rx 90* x2; 2697.635 rx 90; 3321.531 tx hb; 3321.922 rx 90* x2; 3322.184 rx 90; 3891.322 tx hb; 3891.714 rx 90* x2; 3891.975 rx 90
+[2026-12-22 16:37:33] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:37:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:37:33] [STATE] RX Valid Count = 24.0
+[2026-12-22 16:37:42] [STATE] Heap Free = 242872.0
+[2026-12-22 16:37:43] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:37:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:37:44] [STATE] Uptime = 3903.75
+[2026-12-22 16:37:45] [STATE] WiFi Signal = -43.0
+[2026-12-22 16:37:53] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:37:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:38:12] [STATE] Heap Free = 242908.0
+[2026-12-22 16:38:13] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:38:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:38:33] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:38:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:38:43] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:38:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:38:44] [STATE] Uptime = 3963.75
+[2026-12-22 16:38:53] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:38:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:39:03] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:39:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:39:23] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:39:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:39:33] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:39:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:39:43] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:39:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:39:44] [STATE] Uptime = 4023.75
+[2026-12-22 16:40:03] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:40:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:40:33] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:40:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:40:42] [STATE] Heap Free = 242872.0
+[2026-12-22 16:40:43] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:40:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:40:44] [STATE] Uptime = 4083.75
+[2026-12-22 16:40:45] [STATE] WiFi Signal = -44.0
+[2026-12-22 16:41:12] [STATE] Heap Free = 242908.0
+[2026-12-22 16:41:42] [STATE] Heap Free = 242872.0
+[2026-12-22 16:41:44] [STATE] Uptime = 4143.75
+[2026-12-22 16:42:12] [STATE] Heap Free = 242908.0
+[2026-12-22 16:42:23] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:42:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:42:33] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:42:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:42:41] [D][quietcool.timeline:679]: 4201.118 tx hb
+[2026-12-22 16:42:41] [STATE] TX Count = 9.0
+[2026-12-22 16:42:41] [STATE] Diagnostic Timeline = 1766.589 rx 90; 2386.771 tx hb; 2387.166 rx 90* x2; 2387.424 rx 90; 2696.949 tx hb; 2697.341 rx 90* x2; 2697.635 rx 90; 3321.531 tx hb; 3321.922 rx 90* x2; 3322.184 rx 90; 3891.322 tx hb; 3891.714 rx 90* x2; 3891.975 rx 90; 4201.118 tx hb
+[2026-12-22 16:42:41] [I][qc.rx:212]: RX #41: 6 bytes rssi=-61.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 16:42:41] [D][quietcool.timeline:679]: 4201.510 rx 90*
+[2026-12-22 16:42:41] [STATE] Diagnostic Timeline = 1766.589 rx 90; 2386.771 tx hb; 2387.166 rx 90* x2; 2387.424 rx 90; 2696.949 tx hb; 2697.341 rx 90* x2; 2697.635 rx 90; 3321.531 tx hb; 3321.922 rx 90* x2; 3322.184 rx 90; 3891.322 tx hb; 3891.714 rx 90* x2; 3891.975 rx 90; 4201.118 tx hb; 4201.510 rx 90*
+[2026-12-22 16:42:41] [STATE] RX Valid Count = 25.0
+[2026-12-22 16:42:41] [I][qc.rx:212]: RX #42: 6 bytes rssi=-61.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 16:42:41] [D][quietcool.timeline:679]: 4201.510 rx 90* x2
+[2026-12-22 16:42:42] [STATE] Timer Remaining = nan
+[2026-12-22 16:42:42] [STATE] Diagnostic Timeline = 2386.771 tx hb; 2387.166 rx 90* x2; 2387.424 rx 90; 2696.949 tx hb; 2697.341 rx 90* x2; 2697.635 rx 90; 3321.531 tx hb; 3321.922 rx 90* x2; 3322.184 rx 90; 3891.322 tx hb; 3891.714 rx 90* x2; 3891.975 rx 90; 4201.118 tx hb; 4201.510 rx 90* x2
+[2026-12-22 16:42:42] [I][qc.rx:212]: RX #43: 6 bytes rssi=-61.0 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 16:42:42] [D][quietcool.timeline:679]: 4201.770 rx 90
+[2026-12-22 16:42:42] [STATE] Diagnostic Timeline = 2387.166 rx 90* x2; 2387.424 rx 90; 2696.949 tx hb; 2697.341 rx 90* x2; 2697.635 rx 90; 3321.531 tx hb; 3321.922 rx 90* x2; 3322.184 rx 90; 3891.322 tx hb; 3891.714 rx 90* x2; 3891.975 rx 90; 4201.118 tx hb; 4201.510 rx 90* x2; 4201.770 rx 90
+[2026-12-22 16:42:42] [STATE] Heap Free = 236548.0
+[2026-12-22 16:42:42] [STATE] RX Valid Count = 27.0
+[2026-12-22 16:42:43] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:42:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:42:44] [STATE] Uptime = 4203.75
+[2026-12-22 16:42:53] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:42:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:43:12] [STATE] Heap Free = 242908.0
+[2026-12-22 16:43:23] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:43:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:43:33] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:43:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:43:42] [I][qc.rx:212]: RX #44: 47 bytes rssi=-107.5 dBm snr=nan dB: 0F.C0.0F.07.93.50.4A.37.09.C2.22.6D.C0.B6.64.2E.11.66.1F.5A.EE.E8.16.76.9D.96.E3.12.DC.FF.6E.AA.B3.EF.B2.5B.7F.AD.67.F5.C6.F0.60.B3.77.1E.B0 (47)
+[2026-12-22 16:43:42] [STATE] Last RX RSSI = -107.5
+[2026-12-22 16:43:42] [STATE] Last RX Length = 47.0
+[2026-12-22 16:43:42] [STATE] RX Rejected Count = 17.0
+[2026-12-22 16:43:42] [STATE] Heap Free = 242872.0
+[2026-12-22 16:43:44] [STATE] Uptime = 4263.75
+[2026-12-22 16:43:45] [STATE] WiFi Signal = -43.0
+[2026-12-22 16:43:53] [STATE] Battery Voltage (x4.9) = 4.116
+[2026-12-22 16:43:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.84
+[2026-12-22 16:44:12] [STATE] Heap Free = 242908.0
+[2026-12-22 16:44:13] [STATE] Battery Voltage (x4.9) = 4.121
+[2026-12-22 16:44:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.841
+[2026-12-22 16:44:33] [STATE] Battery Voltage (x4.9) = 4.052
+[2026-12-22 16:44:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.827
+[2026-12-22 16:44:43] [STATE] Battery Voltage (x4.9) = 4.018
+[2026-12-22 16:44:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.82
+[2026-12-22 16:44:44] [STATE] Uptime = 4323.75
+[2026-12-22 16:44:53] [STATE] Battery Voltage (x4.9) = 4.038
+[2026-12-22 16:44:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.824
+[2026-12-22 16:45:03] [STATE] Battery Voltage (x4.9) = 4.033
+[2026-12-22 16:45:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.823
+[2026-12-22 16:45:13] [STATE] Battery Voltage (x4.9) = 4.018
+[2026-12-22 16:45:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.82
+[2026-12-22 16:45:23] [STATE] Battery Voltage (x4.9) = 4.028
+[2026-12-22 16:45:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.822
+[2026-12-22 16:45:31] [I][qc.rx:212]: RX #45: 93 bytes rssi=-109.5 dBm snr=nan dB: 32.18.7A.52.66.BB.CE.F6.EF.63.65.59.1B.D2.DB.3F.B4.2C.74.F9.50.81.AA.1A.F5.E5.3C.FE.34.6D.FD.C9.3F.8D.FD.3B.95.32.F8.ED.FA.26.55.39.AB.7F.28.5A.C4.39.FE.00.EE.61.10.4F.5A.B7.A8.F9.93.C6.A4.FC.C9.29.A8.F2.B0.C9.9C.A9.6B.AA.59.9D.C9.58.DA.24.A6.<IP>.DC.91.93.2F.13.15.07.0A (93)
+[2026-12-22 16:45:31] [STATE] Last RX RSSI = -109.5
+[2026-12-22 16:45:31] [STATE] Last RX Length = 93.0
+[2026-12-22 16:45:31] [STATE] RX Rejected Count = 18.0
+[2026-12-22 16:45:33] [STATE] Battery Voltage (x4.9) = 4.033
+[2026-12-22 16:45:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.823
+[2026-12-22 16:45:44] [STATE] Uptime = 4383.75
+[2026-12-22 16:45:48] [I][qc.rx:212]: RX #46: 84 bytes rssi=-112.0 dBm snr=nan dB: 19.FB.23.73.F3.1E.53.A1.6E.E7.FD.FF.FB.08.D0.72.00.0D.3A.2B.EB.67.29.77.F7.EF.1F.2E.B5.F3.2E.B8.9A.C7.D1.5C.9C.7B.DB.F7.ED.<IP>.5A.E4.C8.ED.A7.31.C8.FB.75.9E.34.9A.D6.20.2E.9A.A5.4A.9F.7A.55.BF.F7.BE.CC.AB.66.94.76.EC.56.AD.39.F0.4D.2E.44.F4.71 (84)
+[2026-12-22 16:45:48] [STATE] Last RX RSSI = -112.0
+[2026-12-22 16:45:48] [STATE] Last RX Length = 84.0
+[2026-12-22 16:45:48] [STATE] RX Rejected Count = 19.0
+[2026-12-22 16:45:52] [I][qc.rx:212]: RX #47: 95 bytes rssi=-106.5 dBm snr=nan dB: FD.77.C7.F1.9C.67.6B.8E.5F.FC.A7.FC.A1.CD.E7.7F.4F.DF.6C.DA.E6.D7.2D.96.CF.56.AC.16.F7.07.45.CC.AF.DE.7F.33.8C.8E.ED.5F.3C.F7.BB.6F.72.59.F0.D9.EB.BA.39.B6.FA.C3.3F.05.5B.CD.FA.9D.E6.76.DB.2E.BF.7B.9E.C7.B2.CF.6D.77.F7.AD.33.65.9F.FD.CB.0E.FE.76.DB.FF.86.FC.FC.96.FF.F9.56.4D.FF.A9.97 (95)
+[2026-12-22 16:45:53] [STATE] Last RX RSSI = -106.5
+[2026-12-22 16:45:53] [STATE] Last RX Length = 95.0
+[2026-12-22 16:45:53] [STATE] RX Rejected Count = 20.0
+[2026-12-22 16:45:53] [STATE] Battery Voltage (x4.9) = 3.998
+[2026-12-22 16:45:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.816
+[2026-12-22 16:46:03] [STATE] Battery Voltage (x4.9) = 4.033
+[2026-12-22 16:46:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.823
+[2026-12-22 16:46:13] [STATE] Battery Voltage (x4.9) = 4.028
+[2026-12-22 16:46:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.822
+[2026-12-22 16:46:44] [STATE] Uptime = 4443.75
+[2026-12-22 16:46:53] [STATE] Battery Voltage (x4.9) = 4.018
+[2026-12-22 16:46:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.82
+[2026-12-22 16:47:03] [STATE] Battery Voltage (x4.9) = 4.028
+[2026-12-22 16:47:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.822
+[2026-12-22 16:47:44] [STATE] Uptime = 4503.75
+[2026-12-22 16:48:23] [STATE] Battery Voltage (x4.9) = 4.018
+[2026-12-22 16:48:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.82
+[2026-12-22 16:48:43] [STATE] Battery Voltage (x4.9) = 4.028
+[2026-12-22 16:48:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.822
+[2026-12-22 16:48:44] [STATE] Uptime = 4563.75
+[2026-12-22 16:48:45] [STATE] WiFi Signal = -42.0
+[2026-12-22 16:48:53] [STATE] Battery Voltage (x4.9) = 4.018
+[2026-12-22 16:48:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.82
+[2026-12-22 16:49:22] [I][qc.rx:212]: RX #48: 94 bytes rssi=-108.0 dBm snr=nan dB: C9.39.71.6D.DD.93.3A.AC.86.78.9A.2D.04.3F.70.70.EF.4E.34.B2.A3.61.7F.CF.68.C2.02.5E.48.3C.F4.D0.6C.DD.D1.CB.6B.AB.76.15.9F.3F.3E.D1.28.FC.16.BE.B0.7F.B6.10.0A.A2.88.2D.A0.A0.87.C0.C0.5F.D4.BF.92.95.EF.BD.B7.A2.FC.D4.54.B6.C2.17.4C.9C.51.FA.60.2C.7F.03.FA.E3.77.73.FF.ED.6D.90.5C.51 (94)
+[2026-12-22 16:49:22] [STATE] Last RX RSSI = -108.0
+[2026-12-22 16:49:22] [STATE] Last RX Length = 94.0
+[2026-12-22 16:49:22] [STATE] RX Rejected Count = 21.0
+[2026-12-22 16:49:23] [STATE] Battery Voltage (x4.9) = 4.028
+[2026-12-22 16:49:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.822
+[2026-12-22 16:49:33] [STATE] Battery Voltage (x4.9) = 4.018
+[2026-12-22 16:49:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.82
+[2026-12-22 16:49:43] [STATE] Battery Voltage (x4.9) = 3.998
+[2026-12-22 16:49:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.816
+[2026-12-22 16:49:44] [STATE] Uptime = 4623.75
+[2026-12-22 16:49:45] [STATE] WiFi Signal = -43.0
+[2026-12-22 16:49:53] [STATE] Battery Voltage (x4.9) = 4.018
+[2026-12-22 16:49:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.82
+[2026-12-22 16:50:03] [STATE] Battery Voltage (x4.9) = 3.993
+[2026-12-22 16:50:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.815
+[2026-12-22 16:50:13] [STATE] Battery Voltage (x4.9) = 4.018
+[2026-12-22 16:50:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.82
+[2026-12-22 16:50:23] [STATE] Battery Voltage (x4.9) = 4.013
+[2026-12-22 16:50:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.819
+[2026-12-22 16:50:33] [STATE] Battery Voltage (x4.9) = 3.998
+[2026-12-22 16:50:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.816
+[2026-12-22 16:50:43] [STATE] Battery Voltage (x4.9) = 4.018
+[2026-12-22 16:50:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.82
+[2026-12-22 16:50:44] [STATE] Uptime = 4683.75
+[2026-12-22 16:51:03] [STATE] Battery Voltage (x4.9) = 3.998
+[2026-12-22 16:51:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.816
+[2026-12-22 16:51:33] [STATE] Battery Voltage (x4.9) = 4.018
+[2026-12-22 16:51:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.82
+[2026-12-22 16:51:44] [STATE] Uptime = 4743.75
+[2026-12-22 16:51:53] [STATE] Battery Voltage (x4.9) = 3.998
+[2026-12-22 16:51:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.816
+[2026-12-22 16:51:59] [I][qc.rx:212]: RX #49: 165 bytes rssi=-109.5 dBm snr=nan dB: D5.8F.DC.76.36.46.9E.85.8A.BD.C7.62.38.55.0B.B1.E9.A3.B4.C1.37.DD.AD.CF.3E.5A.9C.51.C4.FD.95.9B.2F.06.92.65.9E.A6.1E.77.AB.B0.2A.B0.3E.AA.2B.0D.E5.A1.49.4B.2D.C9.E4.58.36.AF.00.67.0A.21.E0.D4.43.C4.7A.27.2F.B6.3D.E8.56.2D.D7.68.4E.22.16.4D.48.E6.EB.49.E8.6B.DF.50.3B.D3.AE.E5.1C.7C.B2.29.F9.7B.A0.7C.15.11.69.BF.E3.AD.BA.11.2B.7E.B4.7D.2C.9D.65.6D.D5.D3.5D.FC.A7.DE.77.A2.9C.68.AB.D2.61.2E.DB.73.A6.14.EF.DF.85.BA.FF.<IP>.85.A4.30.
+[2026-12-22 16:51:59] [STATE] Last RX RSSI = -109.5
+[2026-12-22 16:51:59] [STATE] Last RX Length = 165.0
+[2026-12-22 16:51:59] [STATE] RX Rejected Count = 22.0
+[2026-12-22 16:52:01] [D][quietcool.timeline:679]: 4761.569 tx hb
+[2026-12-22 16:52:01] [STATE] TX Count = 10.0
+[2026-12-22 16:52:01] [STATE] Diagnostic Timeline = 2387.424 rx 90; 2696.949 tx hb; 2697.341 rx 90* x2; 2697.635 rx 90; 3321.531 tx hb; 3321.922 rx 90* x2; 3322.184 rx 90; 3891.322 tx hb; 3891.714 rx 90* x2; 3891.975 rx 90; 4201.118 tx hb; 4201.510 rx 90* x2; 4201.770 rx 90; 4761.569 tx hb
+[2026-12-22 16:52:02] [I][qc.rx:212]: RX #50: 6 bytes rssi=-58.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 16:52:02] [D][quietcool.timeline:679]: 4761.961 rx 90*
+[2026-12-22 16:52:02] [STATE] Last RX RSSI = -58.5
+[2026-12-22 16:52:02] [STATE] Last RX Length = 6.0
+[2026-12-22 16:52:02] [STATE] Diagnostic Timeline = 2387.424 rx 90; 2696.949 tx hb; 2697.341 rx 90* x2; 2697.635 rx 90; 3321.531 tx hb; 3321.922 rx 90* x2; 3322.184 rx 90; 3891.322 tx hb; 3891.714 rx 90* x2; 3891.975 rx 90; 4201.118 tx hb; 4201.510 rx 90* x2; 4201.770 rx 90; 4761.569 tx hb; 4761.961 rx 90*
+[2026-12-22 16:52:02] [STATE] RX Valid Count = 28.0
+[2026-12-22 16:52:02] [I][qc.rx:212]: RX #51: 6 bytes rssi=-58.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 16:52:02] [D][quietcool.timeline:679]: 4761.961 rx 90* x2
+[2026-12-22 16:52:02] [STATE] Timer Remaining = nan
+[2026-12-22 16:52:02] [STATE] Diagnostic Timeline = 2696.949 tx hb; 2697.341 rx 90* x2; 2697.635 rx 90; 3321.531 tx hb; 3321.922 rx 90* x2; 3322.184 rx 90; 3891.322 tx hb; 3891.714 rx 90* x2; 3891.975 rx 90; 4201.118 tx hb; 4201.510 rx 90* x2; 4201.770 rx 90; 4761.569 tx hb; 4761.961 rx 90* x2
+[2026-12-22 16:52:02] [I][qc.rx:212]: RX #52: 6 bytes rssi=-58.5 dBm snr=nan dB: CB.00.E0.C6.90.90 (6)
+[2026-12-22 16:52:02] [D][quietcool.timeline:679]: 4762.218 rx 90
+[2026-12-22 16:52:02] [STATE] Diagnostic Timeline = 2697.341 rx 90* x2; 2697.635 rx 90; 3321.531 tx hb; 3321.922 rx 90* x2; 3322.184 rx 90; 3891.322 tx hb; 3891.714 rx 90* x2; 3891.975 rx 90; 4201.118 tx hb; 4201.510 rx 90* x2; 4201.770 rx 90; 4761.569 tx hb; 4761.961 rx 90* x2; 4762.218 rx 90
+[2026-12-22 16:52:03] [STATE] RX Valid Count = 30.0
+[2026-12-22 16:52:43] [STATE] Battery Voltage (x4.9) = 3.993
+[2026-12-22 16:52:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.815
+[2026-12-22 16:52:44] [STATE] Uptime = 4803.75
+[2026-12-22 16:52:45] [STATE] WiFi Signal = -44.0
+[2026-12-22 16:53:03] [STATE] Battery Voltage (x4.9) = 3.998
+[2026-12-22 16:53:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.816
+[2026-12-22 16:53:22] [I][qc.rx:212]: RX #53: 135 bytes rssi=-108.5 dBm snr=nan dB: 16.C9.51.BA.2E.CF.E0.FD.9F.F1.16.DD.E8.C9.22.98.BF.DA.5E.B9.3F.FC.43.D9.8A.27.86.BA.B1.7C.0C.2B.8D.52.D1.<IP>.9F.D1.10.86.4D.86.A8.CD.50.36.CC.F3.AB.54.88.8A.70.AB.E0.DB.63.89.1B.62.91.43.D4.5B.5D.8B.8E.8B.98.6C.CF.7B.25.D2.3E.1C.5F.76.A1.FD.CF.FE.<IP>.F4.F0.32.05.8B.0A.FC.8C.52.52.01.6D.2D.EB.9E.51.D7.3B.3A.2D.D1.05.1A.D7.F1.E1.58.86.A7.29.B2.B0.6E.DD.C6.02.0B.8E.5A.B4.6C.DF.5B.3E.6E.98 (135)
+[2026-12-22 16:53:22] [STATE] Last RX RSSI = -108.5
+[2026-12-22 16:53:22] [STATE] Last RX Length = 135.0
+[2026-12-22 16:53:22] [STATE] RX Rejected Count = 23.0
+[2026-12-22 16:53:43] [STATE] Battery Voltage (x4.9) = 3.993
+[2026-12-22 16:53:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.815
+[2026-12-22 16:53:44] [STATE] Uptime = 4863.75
+[2026-12-22 16:53:53] [STATE] Battery Voltage (x4.9) = 3.998
+[2026-12-22 16:53:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.816
+[2026-12-22 16:54:03] [STATE] Battery Voltage (x4.9) = 3.993
+[2026-12-22 16:54:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.815
+[2026-12-22 16:54:13] [STATE] Battery Voltage (x4.9) = 3.998
+[2026-12-22 16:54:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.816
+[2026-12-22 16:54:23] [STATE] Battery Voltage (x4.9) = 3.993
+[2026-12-22 16:54:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.815
+[2026-12-22 16:54:33] [STATE] Battery Voltage (x4.9) = 4.018
+[2026-12-22 16:54:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.82
+[2026-12-22 16:54:43] [STATE] Battery Voltage (x4.9) = 3.998
+[2026-12-22 16:54:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.816
+[2026-12-22 16:54:44] [STATE] Uptime = 4923.75
+[2026-12-22 16:55:03] [STATE] Battery Voltage (x4.9) = 3.993
+[2026-12-22 16:55:03] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.815
+[2026-12-22 16:55:13] [STATE] Battery Voltage (x4.9) = 4.018
+[2026-12-22 16:55:13] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.82
+[2026-12-22 16:55:23] [STATE] Battery Voltage (x4.9) = 3.998
+[2026-12-22 16:55:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.816
+[2026-12-22 16:55:33] [STATE] Battery Voltage (x4.9) = 3.993
+[2026-12-22 16:55:33] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.815
+[2026-12-22 16:55:42] [STATE] Heap Free = 242872.0
+[2026-12-22 16:55:43] [STATE] Battery Voltage (x4.9) = 3.998
+[2026-12-22 16:55:43] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.816
+[2026-12-22 16:55:44] [STATE] Uptime = 4983.75
+[2026-12-22 16:55:53] [STATE] Battery Voltage (x4.9) = 3.993
+[2026-12-22 16:55:53] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.815
+[2026-12-22 16:56:12] [STATE] Heap Free = 242908.0
+[2026-12-22 16:56:23] [STATE] Battery Voltage (x4.9) = 3.998
+[2026-12-22 16:56:23] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.816
+[2026-12-22 16:56:44] [STATE] Uptime = 5043.75
+[2026-12-22 16:56:45] [STATE] WiFi Signal = -46.0
+[2026-12-22 16:57:12] [STATE] Heap Free = 242872.0

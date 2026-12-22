@@ -1,0 +1,11 @@
+[2026-12-22 15:37:40] [STATE] Controller Fault = False
+[2026-12-22 15:37:40] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-22 15:37:40] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-22 15:37:40] [STATE] Uptime = 243.75
+[2026-12-22 15:37:40] [STATE] Test: VBAT ADC Enable (GPIO37) = True
+[2026-12-22 15:37:42] [STATE] Battery Voltage (x4.9) = 0.0
+[2026-12-22 15:37:42] [STATE] Test: VBAT ADC Raw (GPIO1) = 0.0
+[2026-12-22 15:37:43] ### switch OFF (GPIO37 driven HIGH)
+[2026-12-22 15:37:43] [STATE] Test: VBAT ADC Enable (GPIO37) = False
+[2026-12-22 15:37:44] [STATE] Uptime = 303.75
+[2026-12-22 15:38:10] ### switch ON (GPIO37 driven LOW)
